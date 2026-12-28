@@ -3,6 +3,8 @@
 // Entram as 20 primeiras de cada ano. Só "linkado" leva o vídeo (campo y); as
 // outras mantêm o link de busca. i=1: internacional; g: gênero, conforme
 // dados/classificacao-generos.csv (uma linha por música do site).
+// MAIS leva o resto da base (1965 em diante, 50 por ano), sem gênero nem origem:
+// só a busca por artista usa, para não mudar as playlists.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { FILAS, ler } from './filas.mjs';
 
@@ -20,9 +22,14 @@ const musicas = FILAS.flatMap(ler).filter(l => +l.posicao <= 20)
     ...(classe.get(chave(l)).origem === 'internacional' && { i: 1 }),
     ...(l.status_link === 'linkado' && l.youtube_id && { y: l.youtube_id }) }));
 
+const BASE = ['musicas-1965-2018.csv', 'musicas-2019-2025.csv'].map(n => new URL(`./dados/${n}`, import.meta.url));
+const video = new Map(FILAS.flatMap(ler).filter(l => l.status_link === 'linkado' && l.youtube_id).map(l => [chave(l), l.youtube_id]));
+const mais = BASE.flatMap(ler).filter(l => +l.ano < 1985 || +l.posicao > 20)
+  .map(l => ({ a: +l.ano, p: +l.posicao, t: l.titulo, ar: l.artista, ...(video.has(chave(l)) && { y: video.get(chave(l)) }) }));
+
 const pagina = readFileSync(PAGINA, 'utf8');
 const bloco = /const D=\[.*?\];let T/s;
 if (!bloco.test(pagina)) throw new Error('Não achei o bloco de dados (const D=[...]) em docs/index.html.');
-const dados = JSON.stringify(musicas).replaceAll('</', '<\\/');
-writeFileSync(PAGINA, pagina.replace(bloco, () => `const D=${dados};let T`));
-console.log(`Site atualizado: ${musicas.length} músicas, ${musicas.filter(m => m.y).length} tocam na página.`);
+const json = l => JSON.stringify(l).replaceAll('</', '<\\/');
+writeFileSync(PAGINA, pagina.replace(bloco, () => `const D=${json(musicas)},\nMAIS=${json(mais)};let T`));
+console.log(`Site atualizado: ${musicas.length} músicas, ${musicas.filter(m => m.y).length} tocam na página; busca por artista em ${musicas.length + mais.length}.`);

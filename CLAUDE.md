@@ -58,3 +58,20 @@ Antes de mexer nos arquivos no PC, rode `git pull`.
 - Base tem nível de confiança por música (MEDIDO/RECONSTRUIDO/ESTIMATIVA)
   — não apagar essa informação.
 - Chave de API nunca em chat, print, commit ou arquivo versionado.
+
+## Regra do dono (28/12/2026): nada regredir
+Layout e regras já implementados estão aprovados. Daqui pra frente só
+ajustes finos pedidos pelo dono; nenhuma alteração anterior deve ser
+modificada ou removida. O robô do GitHub segue linkando sozinho.
+
+## Critérios de busca (28/12/2026)
+- Artista: busca em TODA a base (1965–2025, 50 por ano), nunca só na playlist
+  sugerida; maiores sucessos ano a ano (ex.: Ivete Sangalo).
+- Nacional e internacional sempre separados, também em "Tanto faz".
+- Ano + gênero: as 20 mais tocadas do gênero no ano.
+  Gênero sem ano: até 5 maiores sucessos de cada ano, ano a ano.
+- Gênero só existe para as 20 primeiras de cada ano desde 1985
+  (`dados/classificacao-generos.csv`).
+- Favoritos: coração em cada música, salvo no aparelho.
+- Playlist inicial: 12–25 anos, 3 por ano; "Tanto faz" intercala nacional e
+  internacional. Explorar um ano = 15 músicas.
