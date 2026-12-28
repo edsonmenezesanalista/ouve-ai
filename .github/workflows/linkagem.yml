@@ -1,0 +1,33 @@
+name: Linkagem diária YouTube
+on:
+  schedule:
+    - cron: "10 8 * * *"   # todo dia ~05:10 em São Paulo (cota renovada)
+  workflow_dispatch: {}     # botão manual na aba Actions
+permissions:
+  contents: write
+  pages: write
+concurrency: linkagem
+jobs:
+  linkar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Rodar lote do dia
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: node linkar.mjs 100
+      - name: Atualizar site e salvar progresso
+        if: always()
+        run: |
+          node gerar_site.mjs
+          git config user.name "ouve-ai-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add dados docs/index.html
+          git diff --cached --quiet || git commit -m "linkagem: lote $(date +%F)"
+          git push
+      # Commit feito pelo robô não republica o Pages sozinho; é preciso pedir.
+      - name: Publicar site
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

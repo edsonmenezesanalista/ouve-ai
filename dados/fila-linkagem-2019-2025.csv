@@ -1,0 +1,351 @@
+ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_link
+1,2025,1,P Do Pecado (Ao Vivo),"Grupo Menos É Mais, Simone Mendes",MEDIDO,,,pendente
+2,2024,1,Gosta De Rua (Ao Vivo),Felipe & Rodrigo,MEDIDO,,,pendente
+3,2023,1,Leão,Marília Mendonça,MEDIDO,,,pendente
+4,2022,1,Mal Feito (Ao Vivo),Hugo & Guilherme e Marília Mendonça,MEDIDO,,,pendente
+5,2021,1,Batom de Cereja (Ao Vivo),Israel & Rodolffo,MEDIDO,,,pendente
+6,2020,1,Liberdade Provisória (Ao Vivo),Henrique & Juliano,MEDIDO,,,pendente
+7,2019,1,Lençol Dobrado,João Gustavo & Murilo e Analaga,MEDIDO,,,pendente
+8,2025,2,Tubarões (Ao Vivo),Diego & Victor Hugo,MEDIDO,,,pendente
+9,2024,2,Me Leva Pra Casa / Escrito Nas Estrelas / Saudade (Ao Vivo),Lauana Prado,MEDIDO,,,pendente
+10,2023,2,Nosso Quadro,AgroPlay & Ana Castela,MEDIDO,,,pendente
+11,2022,2,Malvadão 3,"Xamã, Gustah & Neo Beats",MEDIDO,,,pendente
+12,2021,2,Facas (Ao Vivo),Diego & Victor Hugo e Bruno & Marrone,RECONSTRUIDO,,,pendente
+13,2020,2,A Gente Fez Amor (Ao Vivo),Gusttavo Lima,RECONSTRUIDO,,,pendente
+14,2019,2,Bebi Liguei (Ao Vivo),Marília Mendonça,RECONSTRUIDO,,,pendente
+15,2025,3,Coração Partido (Corazón Partío) (Ao Vivo),Grupo Menos É Mais,MEDIDO,,,pendente
+16,2024,3,Barulho Do Foguete (Ao Vivo),Zé Neto & Cristiano,MEDIDO,,,pendente
+17,2023,3,Erro Gostoso (Ao Vivo),Simone Mendes,MEDIDO,,,pendente
+18,2022,3,Vai Lá em Casa Hoje,George Henrique & Rodrigo feat. Marília Mendonça,MEDIDO,,,pendente
+19,2021,3,"Ele É Ele, Eu Sou Eu",Wesley Safadão e Os Barões da Pisadinha,RECONSTRUIDO,,,pendente
+20,2020,3,Graveto (Ao Vivo),Marília Mendonça,RECONSTRUIDO,,,pendente
+21,2019,3,Atrasadinha (Ao Vivo),Felipe Araújo e Ferrugem,RECONSTRUIDO,,,pendente
+22,2025,4,Apaga Apaga Apaga (Ao Vivo),Danilo & Davi,MEDIDO,,,pendente
+23,2024,4,The Box Medley Funk 2,"The Box, Mc Brinquedo, Mc Cebezinho, Mc Tuto & Mc Laranjinha",MEDIDO,,,pendente
+24,2023,4,Bombonzinho (Ao Vivo),"Israel & Rodolffo, Ana Castela",MEDIDO,,,pendente
+25,2022,4,Bloqueado (Ao Vivo),Gusttavo Lima,MEDIDO,,,pendente
+26,2021,4,Meu Pedaço de Pecado,João Gomes,RECONSTRUIDO,,,pendente
+27,2020,4,Volta por Baixo (Ao Vivo),Henrique & Juliano,RECONSTRUIDO,,,pendente
+28,2019,4,Cobaia,"Lauana Prado, Maiara & Maraisa",RECONSTRUIDO,,,pendente
+29,2025,5,Última Saudade (Ao Vivo),Henrique & Juliano,MEDIDO,,,pendente
+30,2024,5,Haverá Sinais (Ao Vivo),"Jorge & Mateus, Lauana Prado",MEDIDO,,,pendente
+31,2023,5,Seu Brilho Sumiu (Ao Vivo),"Israel & Rodolffo, Mari Fernandez",MEDIDO,,,pendente
+32,2022,5,Molhando o Volante,Jorge & Mateus,MEDIDO,,,pendente
+33,2021,5,Baby Me Atende,Matheus Fernandes e Dilsinho,RECONSTRUIDO,,,pendente
+34,2020,5,S de Saudade,Luíza & Maurílio e Zé Neto & Cristiano,RECONSTRUIDO,,,pendente
+35,2019,5,Notificação Preferida (Ao Vivo),Zé Neto & Cristiano,RECONSTRUIDO,,,pendente
+36,2025,6,Fui Mlk (Feat. Famouskyo),"Nilo, Dj Di Marques & Mc Paiva Zs",MEDIDO,,,pendente
+37,2024,6,Dois Tristes (Ao Vivo),Simone Mendes,MEDIDO,,,pendente
+38,2023,6,Oi Balde (Ao Vivo),Zé Neto & Cristiano,MEDIDO,,,pendente
+39,2022,6,Termina Comigo Antes,Gusttavo Lima,MEDIDO,,,pendente
+40,2021,6,Esquema Preferido,Os Barões da Pisadinha,RECONSTRUIDO,,,pendente
+41,2020,6,Litrão (Ao Vivo),Matheus & Kauan,RECONSTRUIDO,,,pendente
+42,2019,6,Vou Ter Que Superar (Ao Vivo),Matheus & Kauan e Marília Mendonça,RECONSTRUIDO,,,pendente
+43,2025,7,Famosinha,"Dj Caio Vieira, Mc Meno K, Mc Rodrigo Do Cn",MEDIDO,,,pendente
+44,2024,7,"Let’s Go 4 (Feat. Mc Davi, Mc Don Juan, Mc Kadu, Mc GH Do 7, Mc GP & TrapLaudo)","Mc IG, Mc PH, Mc Ryan SP & Mc Luki",MEDIDO,,,pendente
+45,2023,7,Lapada Dela (Ao Vivo),Grupo Menos É Mais & Matheus Fernandes,MEDIDO,,,pendente
+46,2022,7,Malvada,Zé Felipe,MEDIDO,,,pendente
+47,2021,7,Ficha Limpa,Gusttavo Lima,RECONSTRUIDO,,,pendente
+48,2020,7,Barzinho Aleatório (Ao Vivo),Zé Neto & Cristiano,RECONSTRUIDO,,,pendente
+49,2019,7,Todo Mundo Vai Sofrer (Ao Vivo),Marília Mendonça,RECONSTRUIDO,,,pendente
+50,2025,8,"Oh Garota Eu Quero Você Só Pra Mim (Feat. Dj Lc Da Roça, Mc K9, Mc Rodrigo Do Cn & Mc Pl Alves)","Oruam, Zé Felipe, Mc Tuto",MEDIDO,,,pendente
+51,2024,8,Anestesiado (Ao Vivo),Murilo Huff,MEDIDO,,,pendente
+52,2023,8,Tá Ok,Dennis & MC Kevin o Chris,MEDIDO,,,pendente
+53,2022,8,Balanço da Rede,Matheus Fernandes & Xand Avião,MEDIDO,,,pendente
+54,2021,8,Morena,Luan Santana,RECONSTRUIDO,,,pendente
+55,2020,8,Don't Start Now,Dua Lipa,RECONSTRUIDO,,,pendente
+56,2019,8,Solteiro Não Trai (Ao Vivo),Gustavo Mioto,RECONSTRUIDO,,,pendente
+57,2025,9,Ilusão De Ótica (Ao Vivo),"Matheus & Kauan, Ana Castela",MEDIDO,,,pendente
+58,2024,9,Lapada Dela (Ao Vivo),Grupo Menos É Mais & Matheus Fernandes,MEDIDO,,,pendente
+59,2023,9,Traumatizei (Ao Vivo),Henrique & Juliano,MEDIDO,,,pendente
+60,2022,9,A Maior Saudade (Ao Vivo),Henrique & Juliano,MEDIDO,,,pendente
+61,2021,9,Despedida de Casal,Gustavo Mioto,RECONSTRUIDO,,,pendente
+62,2020,9,Cheirosa (Ao Vivo),Jorge & Mateus,RECONSTRUIDO,,,pendente
+63,2019,9,Cem Mil (Ao Vivo),Gusttavo Lima,RECONSTRUIDO,,,pendente
+64,2025,10,Cópia Proibida,Léo Foguete,MEDIDO,,,pendente
+65,2024,10,Vazou Na Braquiara (Ao Vivo),Hugo & Guilherme,MEDIDO,,,pendente
+66,2023,10,Duas Três,"Guilherme & Benuto, Ana Castela & Adriano Rhod",MEDIDO,,,pendente
+67,2022,10,Sentadona S2,"Davi Kneip, MC Frog, DJ Gabriel do Borel & Luísa Sonza",MEDIDO,,,pendente
+68,2021,10,Sigilo,Guilherme & Benuto,RECONSTRUIDO,,,pendente
+69,2020,10,Sentadão,"Pedro Sampaio, Felipe Original e JS o Mão de Ouro",RECONSTRUIDO,,,pendente
+70,2019,10,Tijolão (Ao Vivo),Jorge & Mateus,RECONSTRUIDO,,,pendente
+71,2025,11,Saudade Burra (Ao Vivo),Lauana Prado & Simone Mendes,MEDIDO,,,pendente
+72,2024,11,Quem Não Quer Sou Eu,"Seu Jorge, Mc Leozin, Mc G15 & Dj Topo",MEDIDO,,,pendente
+73,2023,11,Não Vitalício (Nunca Mais) (Ao Vivo),"Matheus & Kauan, Mari Fernandez",MEDIDO,,,pendente
+74,2022,11,Arranhão (Ao Vivo),Henrique & Juliano,MEDIDO,,,pendente
+75,2021,11,Troca de Calçada,Marília Mendonça,RECONSTRUIDO,,,pendente
+76,2020,11,Com ou Sem Mim,Gustavo Mioto,RECONSTRUIDO,,,pendente
+77,2019,11,Ciumeira (Ao Vivo),Marília Mendonça,RECONSTRUIDO,,,pendente
+78,2025,12,Posso Até Não Te Dar Flores (Feat. Dj Davi Dogdog),"Dj Japa Nk, Mc Meno K, Mc Ryan Sp, Mc Jacaré",MEDIDO,,,pendente
+79,2024,12,Quero Te Encontrar,"Dj Lg Prod, Dj Jz & Mc Mininin",MEDIDO,,,pendente
+80,2023,12,Eu Gosto Assim (Ao Vivo),Gustavo Mioto & Mari Fernandez,MEDIDO,,,pendente
+81,2022,12,Haja Colírio (Ao Vivo),Guilherme & Benuto feat. Hugo & Guilherme,MEDIDO,,,pendente
+82,2021,12,Foi Pá Pum,Simone & Simaria,RECONSTRUIDO,,,pendente
+83,2020,12,Oh Juliana,MC Niack,RECONSTRUIDO,,,pendente
+84,2019,12,Terremoto,Anitta e Kevinho,RECONSTRUIDO,,,pendente
+85,2025,13,Ama Um Maloqueiro,"Rafa & Junior, Hugo & Guilherme, Dj Ari Sl",MEDIDO,,,pendente
+86,2024,13,Canudinho (Ao Vivo),Gusttavo Lima & Ana Castela,MEDIDO,,,pendente
+87,2023,13,Coração de Gelo,WIU,MEDIDO,,,pendente
+88,2022,13,Pipoco,"Ana Castela, Melody & DJ Chris No Beat",MEDIDO,,,pendente
+89,2021,13,Tapão na Raba,Raí Saia Rodada,RECONSTRUIDO,,,pendente
+90,2020,13,Pot-Pourri: Melhor Eu Ir / Ligando os Fatos / Sonho de Amor / Deixa Eu Te Querer (Ao Vivo),Grupo Menos É Mais,RECONSTRUIDO,,,pendente
+91,2019,13,Ela É do Tipo,MC Kevin o Chris,RECONSTRUIDO,,,pendente
+92,2025,14,Die With A Smile,Lady Gaga & Bruno Mars,MEDIDO,,,pendente
+93,2024,14,Coração Partido (Corazón Partío) (Ao Vivo),Grupo Menos É Mais,MEDIDO,,,pendente
+94,2023,14,A Culpa É Nossa (Ao Vivo),Maiara & Maraisa,MEDIDO,,,pendente
+95,2022,14,No Ouvidinho,Felipe Amorim,MEDIDO,,,pendente
+96,2021,14,Bipolar,"MC Don Juan, MC Davi e MC Pedrinho",RECONSTRUIDO,,,pendente
+97,2020,14,Dance Monkey,Tones and I,RECONSTRUIDO,,,pendente
+98,2019,14,Bola Rebola,"Tropkillaz, J Balvin e Anitta feat. MC Zaac",RECONSTRUIDO,,,pendente
+99,2025,15,Mãe Solteira (Feat. Mc G15),"Dg E Batidão Stronda, Mc Davi, J. Eskine",MEDIDO,,,pendente
+100,2024,15,Quase Algo (Ao Vivo),Henrique & Juliano,MEDIDO,,,pendente
+101,2023,15,Love Gostosinho (Ao Vivo),Felipe Amorim & Nattan,MEDIDO,,,pendente
+102,2022,15,Dançarina,Pedro Sampaio & MC Pedrinho,MEDIDO,,,pendente
+103,2021,15,Volta Comigo BB,Zé Vaqueiro,RECONSTRUIDO,,,pendente
+104,2020,15,Água com Açúcar,Luan Santana,RECONSTRUIDO,,,pendente
+105,2019,15,Milu,Gusttavo Lima,RECONSTRUIDO,,,pendente
+106,2025,16,Seja Ex (Ao Vivo),Henrique & Juliano,MEDIDO,,,pendente
+107,2024,16,Pocpoc,Pedro Sampaio,MEDIDO,,,pendente
+108,2023,16,Novo Balanço,"Veigh, Bvga Beatz, Prod Malax & Supernova Ent",MEDIDO,,,pendente
+109,2022,16,Esqueça-Me Se For Capaz,"Marília Mendonça, Maiara & Maraisa",MEDIDO,,,pendente
+110,2021,16,Meia Noite (Você Tem Meu Whatsapp),Tarcísio do Acordeon,RECONSTRUIDO,,,pendente
+111,2020,16,Amoreco,Simone & Simaria,RECONSTRUIDO,,,pendente
+112,2019,16,Estado Decadente,Zé Neto & Cristiano,RECONSTRUIDO,,,pendente
+113,2025,17,Baqueado (Ao Vivo),"Panda, Ícaro & Gilmar",MEDIDO,,,pendente
+114,2024,17,Daqui Pra Sempre,Manu & Simone Mendes,MEDIDO,,,pendente
+115,2023,17,Solteiro Forçado,Ana Castela,MEDIDO,,,pendente
+116,2022,17,Parada Louca,Mari Fernandez & Marcynho Sensação,MEDIDO,,,pendente
+117,2021,17,Arranhão,Henrique & Juliano,RECONSTRUIDO,,,pendente
+118,2020,17,Aí Eu Bebo,Maiara & Maraisa,RECONSTRUIDO,,,pendente
+119,2019,17,Jenifer,Gabriel Diniz,RECONSTRUIDO,,,pendente
+120,2025,18,Entregador De Flor (Ao Vivo),Diego & Victor Hugo,MEDIDO,,,pendente
+121,2024,18,Bênçãos Que Não Têm Fim (Counting My Blessings),Isadora Pompeo,MEDIDO,,,pendente
+122,2023,18,Zona de Perigo,Leo Santana,MEDIDO,,,pendente
+123,2022,18,Abalo Emocional (Ao Vivo),Luan Santana,MEDIDO,,,pendente
+124,2021,18,Último Beijo,Bruno & Marrone e Wesley Safadão,RECONSTRUIDO,,,pendente
+125,2020,18,Declaração Pro Bar,Guilherme & Benuto,RECONSTRUIDO,,,pendente
+126,2019,18,Quando a Bad Bater,Luan Santana,RECONSTRUIDO,,,pendente
+127,2025,19,Amigo Da Minha Saudade (Ao Vivo),Henrique & Juliano,MEDIDO,,,pendente
+128,2024,19,Triplex (Ao Vivo),"Matheus Fernandes, Matheus & Kauan",MEDIDO,,,pendente
+129,2023,19,Manda Um Oi (Ao Vivo),Guilherme & Benuto & Simone Mendes,MEDIDO,,,pendente
+130,2022,19,Cê Tá Preparada (Ao Vivo),Tayrone feat. Marília Mendonça,MEDIDO,,,pendente
+131,2021,19,Moça do Caixa,Raffa Torres,RECONSTRUIDO,,,pendente
+132,2020,19,Na Cama Que Eu Paguei,Wesley Safadão e Zé Neto & Cristiano,RECONSTRUIDO,,,pendente
+133,2019,19,Gaiola É o Troco,MC Du Black,RECONSTRUIDO,,,pendente
+134,2025,20,Resenha Do Arrocha,"J. Eskine, Alef Donk",MEDIDO,,,pendente
+135,2024,20,Morena De Goiânia (Ao Vivo),"Hugo & Guilherme, Maiara & Maraisa",MEDIDO,,,pendente
+136,2023,20,Quando Apaga a Luz (Ao Vivo),Gustavo Mioto & MC Don Juan,MEDIDO,,,pendente
+137,2022,20,Ai Preto,"L7NNON, DJ Biel do Furduncinho & Bianca",MEDIDO,,,pendente
+138,2021,20,Desbloqueado,Diego & Victor Hugo,RECONSTRUIDO,,,pendente
+139,2020,20,Mentira,Felipe Araújo,RECONSTRUIDO,,,pendente
+140,2019,20,Surtada,"Dadá Boladão, Tati Zaqui e Oik",RECONSTRUIDO,,,pendente
+141,2025,21,Saudade De Quem Eu Sou (Ao Vivo),Henrique & Juliano,MEDIDO,,,pendente
+142,2024,21,Erro Gostoso (Ao Vivo),Simone Mendes,MEDIDO,,,pendente
+143,2023,21,Faz Um Vuk Vuk (Teto Espelhado),MC Kevin o Chris & DJ NK da Serra,MEDIDO,,,pendente
+144,2022,21,Pandora,"DJ Matt D, Menor MC, MC GP & Vulgo FK",MEDIDO,,,pendente
+145,2021,21,Coração na Cama,Hugo & Guilherme,RECONSTRUIDO,,,pendente
+146,2020,21,Recairei (Ao Vivo),Os Barões da Pisadinha,RECONSTRUIDO,,,pendente
+147,2019,21,Combatchy,"Anitta, Lexa e Luísa Sonza feat. MC Rebecca",RECONSTRUIDO,,,pendente
+148,2025,22,Apaguei Pra Todos (Ao Vivo),Ferrugem & Sorriso Maroto,MEDIDO,,,pendente
+149,2024,22,Dia De Fluxo,"AgroPlay, Ana Castela & Ludmilla",MEDIDO,,,pendente
+150,2023,22,Haja Colírio (Ao Vivo),Guilherme & Benuto feat. Hugo & Guilherme,MEDIDO,,,pendente
+151,2022,22,212,Chefin & Mainstreet,MEDIDO,,,pendente
+152,2021,22,Você Beberia ou Não Beberia?,Zé Neto & Cristiano,RECONSTRUIDO,,,pendente
+153,2020,22,Basta Você Me Ligar,Os Barões da Pisadinha e Xand Avião,RECONSTRUIDO,,,pendente
+154,2019,22,Bem Pior Que Eu (Ao Vivo),Marília Mendonça,RECONSTRUIDO,,,pendente
+155,2025,23,Saudade Proibida (Ao Vivo),Simone Mendes,MEDIDO,,,pendente
+156,2024,23,Digitando,Gustavo Moura & Rafael,MEDIDO,,,pendente
+157,2023,23,Palhaça (Ao Vivo),Naiara Azevedo & Ana Castela,MEDIDO,,,pendente
+158,2022,23,Comunicação Falhou (Ao Vivo),Mari Fernandez & Nattan,MEDIDO,,,pendente
+159,2021,23,Alô Ambev (Segue Sua Vida),Zé Neto & Cristiano,RECONSTRUIDO,,,pendente
+160,2020,23,Ainda Tô Aí,Eduardo Costa,RECONSTRUIDO,,,pendente
+161,2019,23,Infarto,Diego & Victor Hugo,RECONSTRUIDO,,,pendente
+162,2025,24,Eu Me Apaixonei,Vitinho Imperador,MEDIDO,,,pendente
+163,2024,24,Barbie,Mc Tuto & Dj Glenner,MEDIDO,,,pendente
+164,2023,24,Pactos (Ao Vivo),"Matheus & Kauan, Jorge & Mateus",MEDIDO,,,pendente
+165,2022,24,Vampiro,"Matuê, WIU & Teto",MEDIDO,,,pendente
+166,2021,24,Rita,Tierry,RECONSTRUIDO,,,pendente
+167,2020,24,Viva Voz,Lauana Prado,RECONSTRUIDO,,,pendente
+168,2019,24,Quem Tem o Dom,Jerry Smith e Wesley Safadão,RECONSTRUIDO,,,pendente
+169,2025,25,Eu Vou Na Sua Casa,"Felipe Amorim, Malibu, Vitão, Bin",MEDIDO,,,pendente
+170,2024,25,Tenho Que Me Decidir,"Mc PH, Borges, Wiu, Pedro Lotto & Wey",MEDIDO,,,pendente
+171,2023,25,Roça em Mim,"Zé Felipe, Ana Castela & Luan Pereira",MEDIDO,,,pendente
+172,2022,25,Casei Com a Putaria,MC Paiva ZS & MC Ryan SP,MEDIDO,,,pendente
+173,2021,25,Modo Turbo,"Luísa Sonza, Anitta e Pabllo Vittar",RECONSTRUIDO,,,pendente
+174,2020,25,Segunda Taça,João Bosco & Vinícius e Matheus,RECONSTRUIDO,,,pendente
+175,2019,25,Bebaça,Marília Mendonça e Maiara & Maraisa,RECONSTRUIDO,,,pendente
+176,2025,26,Última Noite,Léo Foguete,MEDIDO,,,pendente
+177,2024,26,Forró E Desmantelo,Dj Sv & Doug Hits,MEDIDO,,,pendente
+178,2023,26,Saudade da Minha Vida (Ao Vivo),Gusttavo Lima,MEDIDO,,,pendente
+179,2022,26,Presepada,"Marília Mendonça, Maiara & Maraisa",MEDIDO,,,pendente
+180,2021,26,"Não, Não Vou",Mari Fernandez,RECONSTRUIDO,,,pendente
+181,2020,26,Saudade em Gotas,Yasmin Santos e Wesley Safadão,RECONSTRUIDO,,,pendente
+182,2019,26,Quarta Cadeira (Ao Vivo),Matheus & Kauan e Jorge & Mateus,RECONSTRUIDO,,,pendente
+183,2025,27,Pela Última Vez (Ao Vivo),"Grupo Menos É Mais, Nattan",MEDIDO,,,pendente
+184,2024,27,Fronteira (Ao Vivo),Ana Castela & Gustavo Mioto,MEDIDO,,,pendente
+185,2023,27,Pátio do Posto (Ao Vivo),Zé Neto & Cristiano,MEDIDO,,,pendente
+186,2022,27,Erro Planejado (Ao Vivo),"Luan Santana, Henrique & Juliano",MEDIDO,,,pendente
+187,2021,27,Eu Tenho a Senha,João Gomes,RECONSTRUIDO,,,pendente
+188,2020,27,Pisadinha,Diego & Victor Hugo e Raí Saia Rodada,RECONSTRUIDO,,,pendente
+189,2019,27,Algo Mais,Xand Avião e Gusttavo Lima,RECONSTRUIDO,,,pendente
+190,2025,28,Barbie,Mc Tuto & Dj Glenner,MEDIDO,,,pendente
+191,2024,28,Deja Vu,Luan Santana & Ana Castela,MEDIDO,,,pendente
+192,2023,28,Dona de Mim,Ana Castela,MEDIDO,,,pendente
+193,2022,28,Envolver,Anitta,MEDIDO,,,pendente
+194,2021,28,Aquelas Coisas,João Gomes,RECONSTRUIDO,,,pendente
+195,2020,28,Te Prometo,Dennis DJ e MC Don Juan,RECONSTRUIDO,,,pendente
+196,2019,28,Perfeitinha,Enzo Rabelo,RECONSTRUIDO,,,pendente
+197,2025,29,Cantada Boba (Ao Vivo),Jorge & Mateus,MEDIDO,,,pendente
+198,2024,29,Aquariano Nato,"Mc Saci, Complexo Dos Hits, Dj Sammer & Mc Pretchako",MEDIDO,,,pendente
+199,2023,29,Melhor Só,"KayBlack, Baco Exu do Blues & Marquinho No Beat",MEDIDO,,,pendente
+200,2022,29,Acordo (Ao Vivo),Henrique & Juliano,MEDIDO,,,pendente
+201,2021,29,Coração Cachorro,Ávine Vinny e Matheus Fernandes,RECONSTRUIDO,,,pendente
+202,2020,29,Braba,Luísa Sonza,RECONSTRUIDO,,,pendente
+203,2019,29,Shallow,Lady Gaga e Bradley Cooper,RECONSTRUIDO,,,pendente
+204,2025,30,Pilantra E Meio (Ao Vivo),Eric Land & Natanzinho Lima,MEDIDO,,,pendente
+205,2024,30,Manda Um Oi (Ao Vivo),Guilherme & Benuto & Simone Mendes,MEDIDO,,,pendente
+206,2023,30,Let's Go 4,"MC IG, MC PH, MC Ryan SP & MC Luki feat. MC Davi, MC Don Juan, MC Kadu, MC GH do 7, MC GP & TrapLaudo",MEDIDO,,,pendente
+207,2022,30,Tchuco Nela,MC Rogerinho & Wesley Safadão,MEDIDO,,,pendente
+208,2021,30,Só Tem Eu,Zé Felipe,RECONSTRUIDO,,,pendente
+209,2020,30,Blinding Lights,The Weeknd,RECONSTRUIDO,,,pendente
+210,2019,30,Old Town Road (Remix),Lil Nas X e Billy Ray Cyrus,RECONSTRUIDO,,,pendente
+211,2025,31,Opa Cadê Eu (Ao Vivo),Clayton & Romário,MEDIDO,,,pendente
+212,2024,31,Baby Eu Tava Na Rua Da Água (Feat. Tropa Da W&S),TR & Mc Menor Rv,MEDIDO,,,pendente
+213,2023,31,Toca o Trompete,Felipe Amorim,MEDIDO,,,pendente
+214,2022,31,Todo Seu (Ao Vivo),Jorge & Mateus,MEDIDO,,,pendente
+215,2021,31,Figurinha,Douglas & Vinícius e MC Bruninho,RECONSTRUIDO,,,pendente
+216,2020,31,Desce pro Play (PA PA PA),"Tyga, MC Zaac e Anitta",RECONSTRUIDO,,,pendente
+217,2019,31,Señorita,Shawn Mendes e Camila Cabello,RECONSTRUIDO,,,pendente
+218,2025,32,Me Ama Ou Me Larga (Ao Vivo),Simone Mendes,MEDIDO,,,pendente
+219,2024,32,Foi Intenso (Ao Vivo),Zé Neto & Cristiano & Ana Castela,MEDIDO,,,pendente
+220,2023,32,Barulho do Foguete (Ao Vivo),Zé Neto & Cristiano,MEDIDO,,,pendente
+221,2022,32,Toma Toma Vapo Vapo,Zé Felipe & MC Danny,MEDIDO,,,pendente
+222,2021,32,Lance Individual,Jorge & Mateus,RECONSTRUIDO,,,pendente
+223,2020,32,Na Raba Toma Tapão,MC Niack,RECONSTRUIDO,,,pendente
+224,2019,32,Cidade Vizinha,Henrique & Juliano,RECONSTRUIDO,,,pendente
+225,2025,33,Sequência Feiticeira (Feat. Mc Nito),"Pedro Sampaio, Mc Gw, Mc Jhey, Mc Rodrigo Do Cn",MEDIDO,,,pendente
+226,2024,33,"Melhor Vibe (Feat. Caio Luccas, Dallass & Rocco)","Mc Ryan SP, Filipe Ret & Chefin",MEDIDO,,,pendente
+227,2023,33,Novidade na Área,MC Livinho & DJ Matt D,MEDIDO,,,pendente
+228,2022,33,Ameaça,"Paulo Pires, MC Danny & Marcynho Sensação",MEDIDO,,,pendente
+229,2021,33,Paradigmas,Jorge & Mateus,RECONSTRUIDO,,,pendente
+230,2020,33,Contatinho,Léo Santana e Anitta,RECONSTRUIDO,,,pendente
+231,2019,33,Igual Ela Só Uma,Wesley Safadão,RECONSTRUIDO,,,pendente
+232,2025,34,Gosta De Rua (Ao Vivo),Felipe & Rodrigo,MEDIDO,,,pendente
+233,2024,34,Dois Fugitivos (Ao Vivo),Simone Mendes,MEDIDO,,,pendente
+234,2023,34,Felina,WIU & MC Ryan SP,MEDIDO,,,pendente
+235,2022,34,Botadinha Saliente,MC Rogerinho,MEDIDO,,,pendente
+236,2021,34,Expectativa x Realidade,Matheus & Kauan,RECONSTRUIDO,,,pendente
+237,2020,34,Some Que Ele Vem Atrás,Anitta e Marília Mendonça,RECONSTRUIDO,,,pendente
+238,2019,34,Nem Tchum,Maiara & Maraisa,RECONSTRUIDO,,,pendente
+239,2025,35,Última Noite,Nattan & Léo Foguete,MEDIDO,,,pendente
+240,2024,35,Leão,Marília Mendonça,MEDIDO,,,pendente
+241,2023,35,Namorando ou Não (Ao Vivo),"Clayton & Romário, Luan Santana",MEDIDO,,,pendente
+242,2022,35,As It Was,Harry Styles,MEDIDO,,,pendente
+243,2021,35,Hackearam-Me,Tierry e Marília Mendonça,RECONSTRUIDO,,,pendente
+244,2020,35,Supera,Marília Mendonça,RECONSTRUIDO,,,pendente
+245,2019,35,Espaçosa Demais,Felipe Araújo,RECONSTRUIDO,,,pendente
+246,2025,36,Mtg Na Imaginação,Dj Topo & Mc Livinho,MEDIDO,,,pendente
+247,2024,36,Não Recomendo (Ao Vivo),Matheus & Kauan,MEDIDO,,,pendente
+248,2023,36,Canudinho (Ao Vivo),Gusttavo Lima & Ana Castela,MEDIDO,,,pendente
+249,2022,36,Eu Gosto Assim (Ao Vivo),Gustavo Mioto & Mari Fernandez,MEDIDO,,,pendente
+250,2021,36,Todo Mundo Menos Você,Marília Mendonça e Maiara & Maraisa,ESTIMATIVA,,,pendente
+251,2020,36,Bebi Minha Bicicleta,Zé Neto & Cristiano,ESTIMATIVA,,,pendente
+252,2019,36,Vingança,Luan Santana e MC Kekel,ESTIMATIVA,,,pendente
+253,2025,37,Escondendo O Ouro (Ao Vivo),Zé Neto & Cristiano,MEDIDO,,,pendente
+254,2024,37,Nosso Primeiro Beijo (Ao Vivo),Gloria Groove,MEDIDO,,,pendente
+255,2023,37,Halls na Língua,Kadu Martins,MEDIDO,,,pendente
+256,2022,37,Fim de Semana no Rio,Teto,MEDIDO,,,pendente
+257,2021,37,Você Não Vale,Felipe Araújo,ESTIMATIVA,,,pendente
+258,2020,37,Quem Falou Mentiu,Michel Teló,ESTIMATIVA,,,pendente
+259,2019,37,Surto de Amor,Bruno & Marrone,ESTIMATIVA,,,pendente
+260,2025,38,Bebe E Vem Me Procurar / Pra Você Acreditar (Ao Vivo),Turma Do Pagode & Grupo Menos É Mais,MEDIDO,,,pendente
+261,2024,38,Deu Moral (Ao Vivo),Zé Neto & Cristiano,MEDIDO,,,pendente
+262,2023,38,Ela Pirou na Dodge Ram,Luan Pereira & MC Ryan SP,MEDIDO,,,pendente
+263,2022,38,Fala Mal de Mim (Ao Vivo),Gusttavo Lima,MEDIDO,,,pendente
+264,2021,38,Chega e Senta,John Amplificado,ESTIMATIVA,,,pendente
+265,2020,38,Asas,Luan Santana,ESTIMATIVA,,,pendente
+266,2019,38,Aperte o Play (Ao Vivo),Simone & Simaria,ESTIMATIVA,,,pendente
+267,2025,39,Veneno (Ao Vivo),"Murilo Huff, Zé Neto & Cristiano",MEDIDO,,,pendente
+268,2024,39,Apaguei Pra Todos (Ao Vivo),Ferrugem & Sorriso Maroto,MEDIDO,,,pendente
+269,2023,39,Perdoou Nada (Ao Vivo),"Israel & Rodolffo, Jorge & Mateus",MEDIDO,,,pendente
+270,2022,39,Eu Já Tava Bem (Ao Vivo),Wesley Safadão,MEDIDO,,,pendente
+271,2021,39,Amando Individual,Felipe Araújo e Gusttavo Lima,ESTIMATIVA,,,pendente
+272,2020,39,@Isa,Marcos & Belutti,ESTIMATIVA,,,pendente
+273,2019,39,Ouvi Dizer,Melim,ESTIMATIVA,,,pendente
+274,2025,40,Tu Es + Águas Purificadoras (Ao Vivo),"Fhop Music, Débora Rabelo & Hamilton Rabelo",MEDIDO,,,pendente
+275,2024,40,"Diz Aí Qual É O Plano? (Feat. Mc Gh Do 7, Mc GP, Mc Nego Micha, Mc Ph, Mc Luki, Mc Poze Do Rodo, Murillo E LT No Beat & TrapLaudo)","Mc IG, Mc Ryan SP & Oruam",MEDIDO,,,pendente
+276,2023,40,Mágica (Ao Vivo),Hugo & Guilherme,MEDIDO,,,pendente
+277,2022,40,Dengo,João Gomes,MEDIDO,,,pendente
+278,2021,40,Blinding Lights,The Weeknd,ESTIMATIVA,,,pendente
+279,2020,40,Alô Ex-Amor,João Bosco & Gabriel,ESTIMATIVA,,,pendente
+280,2019,40,Meu Abrigo,Melim,ESTIMATIVA,,,pendente
+281,2025,41,12 Horas / Pra Você Acreditar (Ao Vivo),"Panda, Humberto & Ronaldo, Ícaro & Gilmar",MEDIDO,,,pendente
+282,2024,41,Lua (Feat. Alok),Ana Castela & Hungria Hip Hop,MEDIDO,,,pendente
+283,2023,41,Mala dos Porta-Mala (Ao Vivo),"Gusttavo Lima, Matheus & Kauan",MEDIDO,,,pendente
+284,2022,41,Meu Número (Ao Vivo),"Hugo & Guilherme, Jorge & Mateus",MEDIDO,,,pendente
+285,2021,41,Watermelon Sugar,Harry Styles,ESTIMATIVA,,,pendente
+286,2020,41,Plateia,Fernando & Sorocaba,ESTIMATIVA,,,pendente
+287,2019,41,Happier,Marshmello e Bastille,ESTIMATIVA,,,pendente
+288,2025,42,Aquele Lugar (Ao Vivo),Grupo Menos É Mais,MEDIDO,,,pendente
+289,2024,42,Torre Eiffel (Ao Vivo),"Manu, Guilherme & Benuto",MEDIDO,,,pendente
+290,2023,42,Sem Aliança no Dedo,MC Xenon & Os Gêmeos da Putaria,MEDIDO,,,pendente
+291,2022,42,Gatilho (Ao Vivo),Matheus & Kauan,MEDIDO,,,pendente
+292,2021,42,Positions,Ariana Grande,ESTIMATIVA,,,pendente
+293,2020,42,Áudio,Diego & Victor Hugo,ESTIMATIVA,,,pendente
+294,2019,42,"thank u, next",Ariana Grande,ESTIMATIVA,,,pendente
+295,2025,43,Romântico (Ao Vivo),Henrique & Juliano,MEDIDO,,,pendente
+296,2024,43,Nosso Quadro,AgroPlay & Ana Castela,MEDIDO,,,pendente
+297,2023,43,Flowers,Miley Cyrus,MEDIDO,,,pendente
+298,2022,43,Vermelho,Gloria Groove,MEDIDO,,,pendente
+299,2021,43,Save Your Tears,The Weeknd,ESTIMATIVA,,,pendente
+300,2020,43,Vendinha,Thaeme & Thiago e Jorge,ESTIMATIVA,,,pendente
+301,2019,43,bad guy,Billie Eilish,ESTIMATIVA,,,pendente
+302,2025,44,Mentira Estampada,Wesley Safadão & Natanzinho Lima,MEDIDO,,,pendente
+303,2024,44,A Danada Me Ligando,"Mc Cebezinho, Mc Kako, Mc Tuto & Dj Oreia",MEDIDO,,,pendente
+304,2023,44,Ballena,"Vulgo FK, MC PH & Veigh feat. Pedro Lotto & Fepache",MEDIDO,,,pendente
+305,2022,44,Imagina a Sentada (Ao Vivo),Matheus & Kauan,MEDIDO,,,pendente
+306,2021,44,Levitating,Dua Lipa,ESTIMATIVA,,,pendente
+307,2020,44,A Fila Anda,Thiaguinho,ESTIMATIVA,,,pendente
+308,2019,44,Só Pra Castigar,Wesley Safadão,ESTIMATIVA,,,pendente
+309,2025,45,Sei Que Tu Me Odeia,"Anitta, Mc Danny, Hitmaker",MEDIDO,,,pendente
+310,2024,45,Sagrado Profano,Luísa Sonza & KayBlack,MEDIDO,,,pendente
+311,2023,45,Meio Termo (Ao Vivo),Luan Santana,MEDIDO,,,pendente
+312,2022,45,Me Sinto Abençoado,"MC Poze do Rodo, Filipe Ret & Mainstreet feat. Ajaxx",MEDIDO,,,pendente
+313,2021,45,Girl from Rio,Anitta,ESTIMATIVA,,,pendente
+314,2020,45,200 Reais,Cleber & Cauan,ESTIMATIVA,,,pendente
+315,2019,45,Casal Raiz,Xand Avião,ESTIMATIVA,,,pendente
+316,2025,46,Descer Pra Bc,"Brenno & Matheus, Dj Ari Sl",MEDIDO,,,pendente
+317,2024,46,Beautiful Things,Benson Boone,MEDIDO,,,pendente
+318,2023,46,Um Mês e Pouco (Ao Vivo),Zé Neto & Cristiano,MEDIDO,,,pendente
+319,2022,46,Melhor Ser Uma Saudade,Zé Neto & Cristiano,MEDIDO,,,pendente
+320,2021,46,Disco Arranhado,Malu e DJ Lucas Beat,ESTIMATIVA,,,pendente
+321,2020,46,Investe em Mim,Jonas Esticado,ESTIMATIVA,,,pendente
+322,2019,46,Não Abro Mão,Maiara & Maraisa,ESTIMATIVA,,,pendente
+323,2025,47,Ordinary,Alex Warren,MEDIDO,,,pendente
+324,2024,47,Última Saudade (Ao Vivo),Henrique & Juliano,MEDIDO,,,pendente
+325,2023,47,5 Regras (Ao Vivo),Jorge & Mateus,MEDIDO,,,pendente
+326,2022,47,Galopa,Pedro Sampaio,MEDIDO,,,pendente
+327,2021,47,Se Joga no Passinho,Brisa Star e Thiago Jhonathan,ESTIMATIVA,,,pendente
+328,2020,47,Medalha de Prata,Zé Felipe e Maiara & Maraisa,ESTIMATIVA,,,pendente
+329,2019,47,Ferida Curada,Zé Neto & Cristiano,ESTIMATIVA,,,pendente
+330,2025,48,Lose Control,Teddy Swims,MEDIDO,,,pendente
+331,2024,48,Eu Sou Teu Pai (Ao Vivo),Valesca Mayssa,MEDIDO,,,pendente
+332,2023,48,Luz do Luar,MC Tato & DJ AK Beats,MEDIDO,,,pendente
+333,2022,48,Bandido,Zé Felipe & MC Mari,MEDIDO,,,pendente
+334,2021,48,Coração Gelado 2,DJ Boy e MCs,ESTIMATIVA,,,pendente
+335,2020,48,Alô Ambev (Segue Sua Vida),Zé Neto & Cristiano,ESTIMATIVA,,,pendente
+336,2019,48,Zé da Recaída,Gusttavo Lima,ESTIMATIVA,,,pendente
+337,2025,49,Arruma Um Bão,Israel & Rodolffo,MEDIDO,,,pendente
+338,2024,49,Aquela Pessoa (Ao Vivo),Henrique & Juliano,MEDIDO,,,pendente
+339,2023,49,085 (Ao Vivo),MC Rogerinho,MEDIDO,,,pendente
+340,2022,49,Áudio Que Te Entrega,"Leo Santana, MC Don Juan & Mari Fernandez",MEDIDO,,,pendente
+341,2021,49,Vida Louca,MC Poze do Rodo,ESTIMATIVA,,,pendente
+342,2020,49,Pulei na Piscina,Guilherme & Benuto,ESTIMATIVA,,,pendente
+343,2019,49,Tonelada de Solidão,Marcos & Belutti e Ferrugem,ESTIMATIVA,,,pendente
+344,2025,50,Malvadinho,Mc Luuky & Dj Jb Mix,MEDIDO,,,pendente
+345,2024,50,Die With A Smile,Lady Gaga & Bruno Mars,MEDIDO,,,pendente
+346,2023,50,Dentro da Hilux,"Luan Pereira, MC Ryan SP & MC Daniel",MEDIDO,,,pendente
+347,2022,50,Todo Mundo Menos Você,"Marília Mendonça, Maiara & Maraisa",MEDIDO,,,pendente
+348,2021,50,Esqueça-Me Se For Capaz,Marília Mendonça e Maiara & Maraisa,ESTIMATIVA,,,pendente
+349,2020,50,Deixa Pra Amanhã,Dilsinho,ESTIMATIVA,,,pendente
+350,2019,50,Péssimo Negócio,Dilsinho,ESTIMATIVA,,,pendente

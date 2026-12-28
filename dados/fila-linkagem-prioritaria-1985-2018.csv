@@ -3,10 +3,10 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 2,2017,1,Shape of You,Ed Sheeran,MEDIDO,JGwWNGJdvx8,Ed Sheeran,linkado
 3,2016,1,Seu Polícia,Zé Neto & Cristiano,MEDIDO,IxwzgGtfU80,7clouds Brazil,revisar
 4,2015,1,Escreve Aí,Luan Santana,MEDIDO,ysZP--fcgnc,Luan Santana,linkado
-5,2014,1,Domingo de Manhã,Marcos & Belutti,MEDIDO,vuiAcTC8o88,Marcos e Belutti,revisar
+5,2014,1,Domingo de Manhã,Marcos & Belutti,MEDIDO,vuiAcTC8o88,Marcos e Belutti,linkado
 6,2013,1,Vidro Fumê,Bruno & Marrone,MEDIDO,q07QQFKQ3hg,Bruno & Marrone,linkado
 7,2012,1,Humilde Residência,Michel Teló,MEDIDO,ogD8UDiMe1g,Michel Teló,linkado
-8,2011,1,Pra Você,Paula Fernandes,MEDIDO,-ypIzdy1Bkc,PaulaFernandesVEVO,revisar
+8,2011,1,Pra Você,Paula Fernandes,MEDIDO,wn-7jpGEa9U,PaulaFernandesVEVO,linkado
 9,2010,1,I Want to Know What Love Is,Mariah Carey,MEDIDO,gCadlN8fexk,MariahCareyVEVO,linkado
 10,2009,1,Halo,Beyoncé,MEDIDO,bnVUHWCynig,BeyoncéVEVO,linkado
 11,2008,1,Boa Sorte / Good Luck,Vanessa da Mata part. Ben Harper,MEDIDO,v4k6JgC7UVA,VanessadaMataVEVO,linkado
@@ -33,10 +33,10 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 32,1987,1,Livin' on a Prayer,Bon Jovi,RECONSTRUIDO,lDK9QqIzhwk,BonJoviVEVO,linkado
 33,1986,1,Greatest Love of All,Whitney Houston,RECONSTRUIDO,IYzlVDlE72w,whitneyhoustonVEVO,linkado
 34,1985,1,We Are the World,USA for Africa,RECONSTRUIDO,9AjkUyX0rVw,USAforAfricaVEVO,linkado
-35,2018,2,Vai Malandra,"Anitta, MC Zaac & Maejor feat. Tropkillaz & DJ Yuri Martins",MEDIDO,kDhptBT_-VI,Anitta,revisar
-36,2017,2,Hear Me Now,"Alok, Bruno Martini & Zeeba",MEDIDO,JVpTp8IHdEg,Spinnin' Records,revisar
+35,2018,2,Vai Malandra,"Anitta, MC Zaac & Maejor feat. Tropkillaz & DJ Yuri Martins",MEDIDO,kDhptBT_-VI,Anitta,linkado
+36,2017,2,Hear Me Now,"Alok, Bruno Martini & Zeeba",MEDIDO,JVpTp8IHdEg,Spinnin' Records,linkado
 37,2016,2,Infiel,Marília Mendonça,MEDIDO,eCyMh-mZ1B0,Marília Mendonça,linkado
-38,2015,2,Suíte 14,Henrique & Diego feat. MC Guimê,MEDIDO,gmvFLIuVAbA,HenriqueeDiegoVEVO,revisar
+38,2015,2,Suíte 14,Henrique & Diego feat. MC Guimê,MEDIDO,gmvFLIuVAbA,HenriqueeDiegoVEVO,linkado
 39,2014,2,Cê Topa,Luan Santana,MEDIDO,QcZNV0HVo9Y,Luan Santana,linkado
 40,2013,2,Te Esperando,Luan Santana,MEDIDO,Z5pWz_OR5Sg,Luan Santana,linkado
 41,2012,2,Assim Você Mata o Papai,Sorriso Maroto,MEDIDO,iNYl2Po5pBM,Sorriso Maroto,linkado
@@ -67,8 +67,8 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 66,1987,2,Que País É Esse,Legião Urbana,RECONSTRUIDO,CqttYsSYA3k,fiquinho01,linkado
 67,1986,2,Take My Breath Away,Berlin,RECONSTRUIDO,Bx51eegLTY8,BerlinVEVO,linkado
 68,1985,2,Dona,Roupa Nova,RECONSTRUIDO,jq5RvVNT50E,Roupa Nova - Topic,linkado
-69,2018,3,Ao Vivo e a Cores,Matheus & Kauan feat. Anitta,MEDIDO,iyI9RMkEzbQ,MatheusKauanVEVO,revisar
-70,2017,3,Vidinha de Balada,Henrique & Juliano,MEDIDO,TFmVP7T90JE,DM EletroFunk Oficial,revisar
+69,2018,3,Ao Vivo e a Cores,Matheus & Kauan feat. Anitta,MEDIDO,iyI9RMkEzbQ,MatheusKauanVEVO,linkado
+70,2017,3,Vidinha de Balada,Henrique & Juliano,MEDIDO,PnAMEe0GGG8,Henrique e Juliano,linkado
 71,2016,3,Sorry,Justin Bieber,MEDIDO,8ELbX5CMomE,JustinBieberVEVO,linkado
 72,2015,3,Mudando de Assunto,Henrique & Juliano,MEDIDO,l1YNmYOWb8s,Festeja - O Melhor Festival de Música do Brasil,revisar
 73,2014,3,Os 10 Mandamentos do Amor,Eduardo Costa,MEDIDO,0LlSGZtf1ok,Eduardo Costa,linkado
@@ -87,104 +87,104 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 86,2001,3,Malandragem,Cássia Eller,RECONSTRUIDO,TlGZai-wge4,CassiaEllerVEVO,linkado
 87,2000,3,Tô Te Filmando,Os Travessos,MEDIDO,RIYQq3B15SU,Os Travessos - Topic,linkado
 88,1999,3,I Want It That Way,Backstreet Boys,MEDIDO,4fndeDfaWCg,BackstreetBoysVEVO,linkado
-89,1998,3,Liberar Geral,Terra Samba,RECONSTRUIDO,,,pendente
-90,1997,3,Lovefool,The Cardigans,RECONSTRUIDO,,,pendente
-91,1996,3,Estou Apaixonado (Estoy Enamorado),João Paulo & Daniel,RECONSTRUIDO,,,pendente
-92,1995,3,Pelados em Santos,Mamonas Assassinas,RECONSTRUIDO,,,pendente
-93,1994,3,The Sign,Ace of Base,RECONSTRUIDO,,,pendente
-94,1993,3,Dreamlover,Mariah Carey,RECONSTRUIDO,,,pendente
-95,1992,3,O Canto da Cidade,Daniela Mercury,RECONSTRUIDO,,,pendente
-96,1991,3,É o Amor,Zezé Di Camargo & Luciano,RECONSTRUIDO,,,pendente
-97,1990,3,Another Day in Paradise,Phil Collins,RECONSTRUIDO,,,pendente
-98,1989,3,Entre Tapas e Beijos,Leandro & Leonardo,RECONSTRUIDO,,,pendente
-99,1988,3,(I've Had) The Time of My Life,Bill Medley & Jennifer Warnes,RECONSTRUIDO,,,pendente
-100,1987,3,The Lady in Red,Chris de Burgh,RECONSTRUIDO,,,pendente
-101,1986,3,Demais,Verônica Sabino,RECONSTRUIDO,,,pendente
-102,1985,3,Um Dia de Domingo,Gal Costa & Tim Maia,RECONSTRUIDO,,,pendente
-103,2018,4,Coladinha em Mim,Gustavo Mioto,MEDIDO,,,pendente
-104,2017,4,Te Assumi pro Brasil,Matheus & Kauan,MEDIDO,,,pendente
-105,2016,4,Work,Rihanna feat. Drake,RECONSTRUIDO,,,pendente
-106,2015,4,10 Minutos Longe de Você,Victor & Leo feat. Henrique & Juliano,MEDIDO,,,pendente
-107,2014,4,O Tempo Não Apaga,Victor & Leo,MEDIDO,,,pendente
-108,2013,4,Vagalumes,Pollo & Ivo Mozart,MEDIDO,,,pendente
-109,2012,4,Camaro Amarelo,Munhoz & Mariano,MEDIDO,,,pendente
-110,2011,4,Mentes Tão Bem,Zezé Di Camargo & Luciano,MEDIDO,,,pendente
-111,2010,4,TiK ToK,Kesha,MEDIDO,,,pendente
-112,2009,4,If I Were a Boy,Beyoncé,RECONSTRUIDO,,,pendente
-113,2008,4,With You,Chris Brown,RECONSTRUIDO,,,pendente
-114,2007,4,Eu Sei,Papas da Língua,MEDIDO,,,pendente
-115,2006,4,O Sol,Jota Quest,RECONSTRUIDO,,,pendente
-116,2005,4,Vamos Fugir,Skank,MEDIDO,,,pendente
-117,2004,4,Você Me Vira a Cabeça (Me Tira do Sério),Alcione,MEDIDO,,,pendente
-118,2003,4,Dilemma,Nelly part. Kelly Rowland,RECONSTRUIDO,,,pendente
-119,2002,4,Festa,Ivete Sangalo,MEDIDO,,,pendente
-120,2001,4,Lady Marmalade,"Christina Aguilera, Lil' Kim, Mýa & Pink",RECONSTRUIDO,,,pendente
-121,2000,4,Deixaria Tudo,Leonardo,MEDIDO,,,pendente
-122,1999,4,Mina de Fé,Os Morenos,MEDIDO,,,pendente
-123,1998,4,Torn,Natalie Imbruglia,RECONSTRUIDO,,,pendente
-124,1997,4,Depois do Prazer,Só Pra Contrariar,RECONSTRUIDO,,,pendente
-125,1996,4,Macarena (Bayside Boys Mix),Los del Río,RECONSTRUIDO,,,pendente
-126,1995,4,Have You Ever Really Loved a Woman?,Bryan Adams,RECONSTRUIDO,,,pendente
-127,1994,4,Linger,The Cranberries,RECONSTRUIDO,,,pendente
-128,1993,4,Tô Legal,Grupo Raça,RECONSTRUIDO,,,pendente
-129,1992,4,Save the Best for Last,Vanessa Williams,RECONSTRUIDO,,,pendente
-130,1991,4,Noite Preta,Vange Leonel,RECONSTRUIDO,,,pendente
-131,1990,4,Prefixo de Verão,Banda Mel,RECONSTRUIDO,,,pendente
-132,1989,4,Don't Wanna Lose You,Gloria Estefan,RECONSTRUIDO,,,pendente
-133,1988,4,Piano in the Dark,Brenda Russell,RECONSTRUIDO,,,pendente
-134,1987,4,Um Certo Alguém,Lulu Santos,RECONSTRUIDO,,,pendente
-135,1986,4,Eduardo e Mônica,Legião Urbana,RECONSTRUIDO,,,pendente
-136,1985,4,Careless Whisper,George Michael,RECONSTRUIDO,,,pendente
-137,2018,5,Largado às Traças,Zé Neto & Cristiano,MEDIDO,,,pendente
-138,2017,5,Sua Cara,Major Lazer feat. Anitta & Pabllo Vittar,MEDIDO,,,pendente
-139,2016,5,One Dance,Drake feat. WizKid & Kyla,RECONSTRUIDO,,,pendente
-140,2015,5,Agora,Bruno & Marrone,MEDIDO,,,pendente
-141,2014,5,Mozão,Lucas Lucco,MEDIDO,,,pendente
-142,2013,5,Amor de Chocolate,Naldo Benny,MEDIDO,,,pendente
-143,2012,5,Someone Like You,Adele,MEDIDO,,,pendente
-144,2011,5,Ai Se Eu Te Pego,Michel Teló,MEDIDO,,,pendente
-145,2010,5,Fugidinha,Michel Teló,MEDIDO,,,pendente
-146,2009,5,Versos Simples,Chimarruts,RECONSTRUIDO,,,pendente
-147,2008,5,1 Minuto,D'Black part. Negra Li,RECONSTRUIDO,,,pendente
-148,2007,5,Natiruts Reggae Power,Natiruts,MEDIDO,,,pendente
-149,2006,5,É Isso Aí,Ana Carolina & Seu Jorge,RECONSTRUIDO,,,pendente
-150,2005,5,Os Amantes,Daniel,MEDIDO,,,pendente
-151,2004,5,Deixa,Bruno & Marrone,MEDIDO,,,pendente
-152,2003,5,Dois Rios,Skank,RECONSTRUIDO,,,pendente
-153,2002,5,Tanta Saudade (Heaven Came Down),Wanessa Camargo,MEDIDO,,,pendente
-154,2001,5,Love by Grace,Lara Fabian,RECONSTRUIDO,,,pendente
-155,2000,5,Pensando em Você,Maurício Manieri,MEDIDO,,,pendente
-156,1999,5,Deus Me Livre,Raça Negra,MEDIDO,,,pendente
-157,1998,5,Adia,Sarah McLachlan,RECONSTRUIDO,,,pendente
-158,1997,5,2 Become 1,Spice Girls,RECONSTRUIDO,,,pendente
-159,1996,5,One Sweet Day,Mariah Carey e Boyz II Men,RECONSTRUIDO,,,pendente
-160,1995,5,Kiss from a Rose,Seal,RECONSTRUIDO,,,pendente
-161,1994,5,Eu Só Penso em Você,Zezé Di Camargo & Luciano,RECONSTRUIDO,,,pendente
-162,1993,5,What's Up?,4 Non Blondes,RECONSTRUIDO,,,pendente
-163,1992,5,Don't Let the Sun Go Down on Me,George Michael e Elton John,RECONSTRUIDO,,,pendente
-164,1991,5,Rush Rush,Paula Abdul,RECONSTRUIDO,,,pendente
-165,1990,5,Nothing Compares 2 U,Sinéad O'Connor,RECONSTRUIDO,,,pendente
-166,1989,5,Straight Up,Paula Abdul,RECONSTRUIDO,,,pendente
-167,1988,5,Ideologia,Cazuza,RECONSTRUIDO,,,pendente
-168,1987,5,With or Without You,U2,RECONSTRUIDO,,,pendente
-169,1986,5,Quando Gira o Mundo,Fábio Jr.,RECONSTRUIDO,,,pendente
-170,1985,5,Louras Geladas,RPM,RECONSTRUIDO,,,pendente
-171,2018,6,Apelido Carinhoso,Gusttavo Lima,MEDIDO,,,pendente
-172,2017,6,K.O.,Pabllo Vittar,MEDIDO,,,pendente
-173,2016,6,Cheap Thrills,Sia feat. Sean Paul,RECONSTRUIDO,,,pendente
-174,2015,6,Aquele 1%,Marcos & Belutti feat. Wesley Safadão,MEDIDO,,,pendente
-175,2014,6,Happy,Pharrell Williams,MEDIDO,,,pendente
-176,2013,6,Don't You Worry Child,Swedish House Mafia feat. John Martin,MEDIDO,,,pendente
-177,2012,6,Já Não Sei Mais Nada,Bruno & Marrone,MEDIDO,,,pendente
-178,2011,6,Não Precisa,Paula Fernandes feat. Victor & Leo,MEDIDO,,,pendente
-179,2010,6,Tapa na Cara,Zezé Di Camargo & Luciano,RECONSTRUIDO,,,pendente
-180,2009,6,Borboletas,Victor & Leo,RECONSTRUIDO,,,pendente
-181,2008,6,Tem Que Ser Você,Victor & Leo,RECONSTRUIDO,,,pendente
-182,2007,6,Razões e Emoções,NX Zero,MEDIDO,,,pendente
-183,2006,6,Me Namora,Edu Ribeiro,RECONSTRUIDO,,,pendente
-184,2005,6,Festa no Apê,Latino,MEDIDO,,,pendente
-185,2004,6,Pra Sempre,Zezé Di Camargo & Luciano,MEDIDO,,,pendente
-186,2003,6,Amor Maior,Jota Quest,RECONSTRUIDO,,,pendente
+89,1998,3,Liberar Geral,Terra Samba,RECONSTRUIDO,IU4Bj_BYUZI,Terra Samba - Topic,linkado
+90,1997,3,Lovefool,The Cardigans,RECONSTRUIDO,NI6aOFI7hms,TheCardigansVEVO,linkado
+91,1996,3,Estou Apaixonado (Estoy Enamorado),João Paulo & Daniel,RECONSTRUIDO,GmQ-8REaHtw,João Paulo & Daniel - Topic,linkado
+92,1995,3,Pelados em Santos,Mamonas Assassinas,RECONSTRUIDO,,,nao_encontrado
+93,1994,3,The Sign,Ace of Base,RECONSTRUIDO,iqu132vTl5Y,Ace of Base,linkado
+94,1993,3,Dreamlover,Mariah Carey,RECONSTRUIDO,CqBtS6BIP1E,MariahCareyVEVO,linkado
+95,1992,3,O Canto da Cidade,Daniela Mercury,RECONSTRUIDO,oBK4pnLavlQ,DanielaMercuryVEVO,linkado
+96,1991,3,É o Amor,Zezé Di Camargo & Luciano,RECONSTRUIDO,Be6ROem9ms8,ZezeeLucianoVEVO,linkado
+97,1990,3,Another Day in Paradise,Phil Collins,RECONSTRUIDO,Qt2mbGP6vFI,Phil Collins,linkado
+98,1989,3,Entre Tapas e Beijos,Leandro & Leonardo,RECONSTRUIDO,Z3PkqpEuIik,Leandro & Leonardo - Topic,linkado
+99,1988,3,(I've Had) The Time of My Life,Bill Medley & Jennifer Warnes,RECONSTRUIDO,E7DU70UTI3Q,Bill Medley - Topic,linkado
+100,1987,3,The Lady in Red,Chris de Burgh,RECONSTRUIDO,T9Jcs45GhxU,ChrisDeBurghVEVO,linkado
+101,1986,3,Demais,Verônica Sabino,RECONSTRUIDO,YL1Hk5gondM,Verônica Sabino,linkado
+102,1985,3,Um Dia de Domingo,Gal Costa & Tim Maia,RECONSTRUIDO,obEdNZHHlP8,Gal Costa - DoVinilAoCD,linkado
+103,2018,4,Coladinha em Mim,Gustavo Mioto,MEDIDO,e5Ct8ZW_rcs,Gustavo Mioto,linkado
+104,2017,4,Te Assumi pro Brasil,Matheus & Kauan,MEDIDO,qL9VDKaSO_s,MatheusKauanVEVO,linkado
+105,2016,4,Work,Rihanna feat. Drake,RECONSTRUIDO,HL1UzIK-flA,RihannaVEVO,linkado
+106,2015,4,10 Minutos Longe de Você,Victor & Leo feat. Henrique & Juliano,MEDIDO,KUWmQAEyxdQ,Victor & Leo - Topic,linkado
+107,2014,4,O Tempo Não Apaga,Victor & Leo,MEDIDO,qTjjBequjGY,Victor e Leo,linkado
+108,2013,4,Vagalumes,Pollo & Ivo Mozart,MEDIDO,kszkoFI84JU,PEXERA COM,revisar
+109,2012,4,Camaro Amarelo,Munhoz & Mariano,MEDIDO,ZnS0aG1xrUM,Munhoz e Mariano,linkado
+110,2011,4,Mentes Tão Bem,Zezé Di Camargo & Luciano,MEDIDO,eLr1I3bF8V8,Zezé Di Camargo & Luciano - Topic,linkado
+111,2010,4,TiK ToK,Kesha,MEDIDO,iP6XpLQM2Cs,keshaVEVO,linkado
+112,2009,4,If I Were a Boy,Beyoncé,RECONSTRUIDO,AWpsOqh8q0M,BeyoncéVEVO,linkado
+113,2008,4,With You,Chris Brown,RECONSTRUIDO,nmjdaBaZe8Y,ChrisBrownVEVO,linkado
+114,2007,4,Eu Sei,Papas da Língua,MEDIDO,w5lg7NWfWB0,Papas Da Língua - Topic,linkado
+115,2006,4,O Sol,Jota Quest,RECONSTRUIDO,wPBFZldSsMI,JotaQuestVEVO,linkado
+116,2005,4,Vamos Fugir,Skank,MEDIDO,XLpdc_uVSgY,SkankVEVO,linkado
+117,2004,4,Você Me Vira a Cabeça (Me Tira do Sério),Alcione,MEDIDO,Zh-YpF3I7w8,Alcione - Topic,linkado
+118,2003,4,Dilemma,Nelly part. Kelly Rowland,RECONSTRUIDO,8WYHDfJDPDc,NellyVEVO,linkado
+119,2002,4,Festa,Ivete Sangalo,MEDIDO,h2xU3E6kePw,IveteSangaloVEVO,linkado
+120,2001,4,Lady Marmalade,"Christina Aguilera, Lil' Kim, Mýa & Pink",RECONSTRUIDO,RQa7SvVCdZk,CAguileraVEVO,linkado
+121,2000,4,Deixaria Tudo,Leonardo,MEDIDO,pX9WE_qxoao,LeonardoVEVO,linkado
+122,1999,4,Mina de Fé,Os Morenos,MEDIDO,qlIQzx6l6Og,Os Morenos - Topic,linkado
+123,1998,4,Torn,Natalie Imbruglia,RECONSTRUIDO,VV1XWJN3nJo,natalieimbrugliaVEVO,linkado
+124,1997,4,Depois do Prazer,Só Pra Contrariar,RECONSTRUIDO,xi80KRIqW7Y,SoPraContrariarVEVO,linkado
+125,1996,4,Macarena (Bayside Boys Mix),Los del Río,RECONSTRUIDO,zWaymcVmJ-A,LosDelRioVEVO,linkado
+126,1995,4,Have You Ever Really Loved a Woman?,Bryan Adams,RECONSTRUIDO,diKIYv8tMC8,Bryan Adams,linkado
+127,1994,4,Linger,The Cranberries,RECONSTRUIDO,G6Kspj3OO0s,TheCranberriesVEVO,linkado
+128,1993,4,Tô Legal,Grupo Raça,RECONSTRUIDO,xTBs56sXhqU,GrupoRacaVEVO,linkado
+129,1992,4,Save the Best for Last,Vanessa Williams,RECONSTRUIDO,5EdmHSTwmWY,VanessaWilliamsVEVO,linkado
+130,1991,4,Noite Preta,Vange Leonel,RECONSTRUIDO,mH6Slz0c6pg,Vange Leonel - Topic,linkado
+131,1990,4,Prefixo de Verão,Banda Mel,RECONSTRUIDO,_ce5qLSf5JM,Bamdamel - Topic,linkado
+132,1989,4,Don't Wanna Lose You,Gloria Estefan,RECONSTRUIDO,J1x1WGtePSE,GloriaEstefanVEVO,linkado
+133,1988,4,Piano in the Dark,Brenda Russell,RECONSTRUIDO,H7u5GtSIC5k,BrendaRussellVEVO,linkado
+134,1987,4,Um Certo Alguém,Lulu Santos,RECONSTRUIDO,bHHfzKYv32I,LuluSantosVEVO,linkado
+135,1986,4,Eduardo e Mônica,Legião Urbana,RECONSTRUIDO,5RC_buIlexc,Legiao Urbana - Topic,linkado
+136,1985,4,Careless Whisper,George Michael,RECONSTRUIDO,izGwDsrQ1eQ,georgemichaelVEVO,linkado
+137,2018,5,Largado às Traças,Zé Neto & Cristiano,MEDIDO,WcTRQXtXJPs,Zé Neto e Cristiano,linkado
+138,2017,5,Sua Cara,Major Lazer feat. Anitta & Pabllo Vittar,MEDIDO,2TzEALB4qP0,Major Lazer Official,linkado
+139,2016,5,One Dance,Drake feat. WizKid & Kyla,RECONSTRUIDO,FOqKN-ouAUE,Drake Media,linkado
+140,2015,5,Agora,Bruno & Marrone,MEDIDO,8xKlfkZhXds,BrunoEMarroneVEVO,linkado
+141,2014,5,Mozão,Lucas Lucco,MEDIDO,CMot9oCm8rY,Lucas Lucco,linkado
+142,2013,5,Amor de Chocolate,Naldo Benny,MEDIDO,wzS61Jennkw,Naldo Benny,linkado
+143,2012,5,Someone Like You,Adele,MEDIDO,hLQl3WQQoQ0,Adele,linkado
+144,2011,5,Ai Se Eu Te Pego,Michel Teló,MEDIDO,hcm55lU9knw,Michel Teló,linkado
+145,2010,5,Fugidinha,Michel Teló,MEDIDO,1zpJhEK-P5g,Michel Teló oficial ,linkado
+146,2009,5,Versos Simples,Chimarruts,RECONSTRUIDO,kc2MyOkFbuc,ChimarrutsVEVO,linkado
+147,2008,5,1 Minuto,D'Black part. Negra Li,RECONSTRUIDO,VUumCAPeE0w,DBlackVEVO,linkado
+148,2007,5,Natiruts Reggae Power,Natiruts,MEDIDO,95sIqFXh6j0,NatirutsVEVO,revisar
+149,2006,5,É Isso Aí,Ana Carolina & Seu Jorge,RECONSTRUIDO,YpDEkUSDCGw,SeuJorgeVEVO,linkado
+150,2005,5,Os Amantes,Daniel,MEDIDO,qZJmoCFePlM,DANIEL - Topic,linkado
+151,2004,5,Deixa,Bruno & Marrone,MEDIDO,5wDy9KAOJGE,BrunoEMarroneVEVO,linkado
+152,2003,5,Dois Rios,Skank,RECONSTRUIDO,PL53fH-x0rw,SkankVEVO,linkado
+153,2002,5,Tanta Saudade (Heaven Came Down),Wanessa Camargo,MEDIDO,3M8tPpeKpNg,Wanessa Camargo - Topic,linkado
+154,2001,5,Love by Grace,Lara Fabian,RECONSTRUIDO,je4X0N86sMc,Lara Fabian - Topic,linkado
+155,2000,5,Pensando em Você,Maurício Manieri,MEDIDO,AoC3Mabmh-Q,MauricioManieriVEVO,linkado
+156,1999,5,Deus Me Livre,Raça Negra,MEDIDO,HnfUc73BO3c,RacaNegraVEVO,linkado
+157,1998,5,Adia,Sarah McLachlan,RECONSTRUIDO,Q5wW8N4pt3U,sarahmclachlanVEVO,linkado
+158,1997,5,2 Become 1,Spice Girls,RECONSTRUIDO,FA5jsa1lR9c,SpiceGirlsVEVO,linkado
+159,1996,5,One Sweet Day,Mariah Carey e Boyz II Men,RECONSTRUIDO,UXxRyNvTPr8,MariahCareyVEVO,linkado
+160,1995,5,Kiss from a Rose,Seal,RECONSTRUIDO,hDd2G_V1rzc,Seal,linkado
+161,1994,5,Eu Só Penso em Você,Zezé Di Camargo & Luciano,RECONSTRUIDO,yOMVbPwCKUk,ZezeeLucianoVEVO,linkado
+162,1993,5,What's Up?,4 Non Blondes,RECONSTRUIDO,6NXnxTNIWkc,4NonBlondesVEVO,linkado
+163,1992,5,Don't Let the Sun Go Down on Me,George Michael e Elton John,RECONSTRUIDO,R9L1O426uF8,George Michael - Topic,linkado
+164,1991,5,Rush Rush,Paula Abdul,RECONSTRUIDO,yqyIaNWP0T0,PaulaAbdulVEVO,linkado
+165,1990,5,Nothing Compares 2 U,Sinéad O'Connor,RECONSTRUIDO,0-EF60neguk,SineadOConnorVEVO,linkado
+166,1989,5,Straight Up,Paula Abdul,RECONSTRUIDO,El1kgCqD7Xk,PaulaAbdulVEVO,linkado
+167,1988,5,Ideologia,Cazuza,RECONSTRUIDO,hfsxcebq5Rc,CazuzaVEVO,linkado
+168,1987,5,With or Without You,U2,RECONSTRUIDO,ujNeHIo7oTE,U2VEVO,linkado
+169,1986,5,Quando Gira o Mundo,Fábio Jr.,RECONSTRUIDO,amuUK8Enb-U,fabiojrVEVO,linkado
+170,1985,5,Louras Geladas,RPM,RECONSTRUIDO,3tr8Dnf9E7w,RPM - Topic,linkado
+171,2018,6,Apelido Carinhoso,Gusttavo Lima,MEDIDO,B9Mi1-qn_PQ,Gusttavo Lima Oficial,linkado
+172,2017,6,K.O.,Pabllo Vittar,MEDIDO,3L5D8by1AtI,Pabllo Vittar,linkado
+173,2016,6,Cheap Thrills,Sia feat. Sean Paul,RECONSTRUIDO,nYh-n7EOtMA,SiaVEVO,linkado
+174,2015,6,Aquele 1%,Marcos & Belutti feat. Wesley Safadão,MEDIDO,sp38GpNMdQo,Marcos & Belutti - Topic,linkado
+175,2014,6,Happy,Pharrell Williams,MEDIDO,ZbZSe6N_BXs,PharrellWilliamsVEVO,linkado
+176,2013,6,Don't You Worry Child,Swedish House Mafia feat. John Martin,MEDIDO,vRqbSgp8w38,Swedish House Mafia - Topic,linkado
+177,2012,6,Já Não Sei Mais Nada,Bruno & Marrone,MEDIDO,MKKOltqKF_o,BrunoEMarroneVEVO,linkado
+178,2011,6,Não Precisa,Paula Fernandes feat. Victor & Leo,MEDIDO,YBwuoIO2NNk,PaulaFernandesVEVO,linkado
+179,2010,6,Tapa na Cara,Zezé Di Camargo & Luciano,RECONSTRUIDO,onbyyiHnMkc,ZezeeLucianoVEVO,linkado
+180,2009,6,Borboletas,Victor & Leo,RECONSTRUIDO,JIrRp-1X9wo,victoreleoVEVO,linkado
+181,2008,6,Tem Que Ser Você,Victor & Leo,RECONSTRUIDO,aafi1bDxqHg,victoreleoVEVO,linkado
+182,2007,6,Razões e Emoções,NX Zero,MEDIDO,rh_lqF8kBwc,NXZeroVEVO,linkado
+183,2006,6,Me Namora,Edu Ribeiro,RECONSTRUIDO,YfQyib_nxtw,Edu Ribeiro Oficial,linkado
+184,2005,6,Festa no Apê,Latino,MEDIDO,tKZaeff3Tuo,LatinoVEVO,linkado
+185,2004,6,Pra Sempre,Zezé Di Camargo & Luciano,MEDIDO,jhTLeGpR1kc,ZezeeLucianoVEVO,linkado
+186,2003,6,Amor Maior,Jota Quest,RECONSTRUIDO,LA68bgpaRkI,JotaQuestVEVO,linkado
 187,2002,6,Love Never Fails,Sandy & Junior,MEDIDO,,,pendente
 188,2001,6,Acima do Sol,Skank,RECONSTRUIDO,,,pendente
 189,2000,6,Alô,Chitãozinho & Xororó,MEDIDO,,,pendente
