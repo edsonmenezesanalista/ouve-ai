@@ -1,7 +1,7 @@
 ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_link
 1,2018,1,Propaganda,Jorge & Mateus,MEDIDO,mQr7XemLs8s,Jorge & Mateus Oficial,linkado
 2,2017,1,Shape of You,Ed Sheeran,MEDIDO,JGwWNGJdvx8,Ed Sheeran,linkado
-3,2016,1,Seu Polícia,Zé Neto & Cristiano,MEDIDO,IxwzgGtfU80,7clouds Brazil,revisar
+3,2016,1,Seu Polícia,Zé Neto & Cristiano,MEDIDO,gR8mYPkhkvY,Zé Neto e Cristiano,linkado
 4,2015,1,Escreve Aí,Luan Santana,MEDIDO,ysZP--fcgnc,Luan Santana,linkado
 5,2014,1,Domingo de Manhã,Marcos & Belutti,MEDIDO,vuiAcTC8o88,Marcos e Belutti,linkado
 6,2013,1,Vidro Fumê,Bruno & Marrone,MEDIDO,q07QQFKQ3hg,Bruno & Marrone,linkado
@@ -14,7 +14,7 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 13,2006,1,Because of You,Kelly Clarkson,MEDIDO,Ra-Om7UMSJc,kellyclarksonVEVO,linkado
 14,2005,1,Fui Eu,Zezé Di Camargo & Luciano,MEDIDO,VCREDjzX_TQ,ZezeeLucianoVEVO,linkado
 15,2004,1,Nosso Amor é Ouro,Zezé Di Camargo & Luciano,MEDIDO,yXHSi2an-60,ZezeeLucianoVEVO,linkado
-16,2003,1,Velha Infância,Tribalistas,MEDIDO,ZkbuGPXJOPA,Jonathan Gomes Pereira,revisar
+16,2003,1,Velha Infância,Tribalistas,MEDIDO,zwqrmEMB0wc,TribalistasVEVO,linkado
 17,2002,1,Carla,LS Jack,MEDIDO,CVgXaEXCNK8,LS Jack,linkado
 18,2001,1,Quem de Nós Dois,Ana Carolina,MEDIDO,u0ol9HoqOy4,anacarolinaVEVO,linkado
 19,2000,1,Se Eu Não Te Amasse Tanto Assim,Ivete Sangalo,MEDIDO,euli4uSE_G4,Ivete Sangalo - Topic,linkado
@@ -28,7 +28,7 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 27,1992,1,The One,Elton John,MEDIDO,2EBUFQ38-lo,Elton John - Topic,linkado
 28,1991,1,(Everything I Do) I Do It for You,Bryan Adams,MEDIDO,Y0pdQU87dc8,Bryan Adams,linkado
 29,1990,1,Vision of Love,Mariah Carey,MEDIDO,tov22NtCMC4,MariahCareyVEVO,linkado
-30,1989,1,Bem Que Se Quis,Marisa Monte,RECONSTRUIDO,Jwl2efZPX8A,miffy25,revisar
+30,1989,1,Bem Que Se Quis,Marisa Monte,RECONSTRUIDO,ge3IhQKLU2Y,MarisaMonteVEVO,linkado
 31,1988,1,Faz Parte do Meu Show,Cazuza,RECONSTRUIDO,nonJx3Q0ZNo,Cazuza - Topic,linkado
 32,1987,1,Livin' on a Prayer,Bon Jovi,RECONSTRUIDO,lDK9QqIzhwk,BonJoviVEVO,linkado
 33,1986,1,Greatest Love of All,Whitney Houston,RECONSTRUIDO,IYzlVDlE72w,whitneyhoustonVEVO,linkado
@@ -41,7 +41,7 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 40,2013,2,Te Esperando,Luan Santana,MEDIDO,Z5pWz_OR5Sg,Luan Santana,linkado
 41,2012,2,Assim Você Mata o Papai,Sorriso Maroto,MEDIDO,iNYl2Po5pBM,Sorriso Maroto,linkado
 42,2011,2,Amar Não É Pecado,Luan Santana,MEDIDO,o_b9mQ9E5Yg,Luan Santana,linkado
-43,2010,2,Stereo Love,Edward Maya & Vika Jigulina,MEDIDO,Or-GhD9nZkg,DO IT YOURSELF,revisar
+43,2010,2,Stereo Love,Edward Maya & Vika Jigulina,MEDIDO,p-Z3YrHJ1sU,Spinnin' Records,linkado
 44,2009,2,"Chora, Me Liga",João Bosco & Vinícius,RECONSTRUIDO,uR5kdtyJWsA,João Bosco & Vinícius - Topic,linkado
 45,2008,2,Don't Stop the Music,Rihanna,RECONSTRUIDO,yd8jh9QYfEs,RihannaVEVO,linkado
 46,2007,2,Don't Matter,Akon,MEDIDO,JWA5hJl4Dv0,AkonVEVO,linkado
@@ -64,13 +64,13 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 63,1990,2,Evidências,Chitãozinho & Xororó,RECONSTRUIDO,Y59pC4FcBxM,Chitãozinho & Xororó - Topic,linkado
 64,1989,2,Deus Te Proteja de Mim,Wando,RECONSTRUIDO,wf8w9JNXYzs,Wando - Topic,linkado
 65,1988,2,One More Try,George Michael,RECONSTRUIDO,QUyr3JBoVCo,George Michael - Topic,linkado
-66,1987,2,Que País É Esse,Legião Urbana,RECONSTRUIDO,CqttYsSYA3k,fiquinho01,linkado
+66,1987,2,Que País É Esse,Legião Urbana,RECONSTRUIDO,kFpkyT_KPpc,Legiao Urbana - Topic,linkado
 67,1986,2,Take My Breath Away,Berlin,RECONSTRUIDO,Bx51eegLTY8,BerlinVEVO,linkado
 68,1985,2,Dona,Roupa Nova,RECONSTRUIDO,jq5RvVNT50E,Roupa Nova - Topic,linkado
 69,2018,3,Ao Vivo e a Cores,Matheus & Kauan feat. Anitta,MEDIDO,iyI9RMkEzbQ,MatheusKauanVEVO,linkado
 70,2017,3,Vidinha de Balada,Henrique & Juliano,MEDIDO,PnAMEe0GGG8,Henrique e Juliano,linkado
 71,2016,3,Sorry,Justin Bieber,MEDIDO,8ELbX5CMomE,JustinBieberVEVO,linkado
-72,2015,3,Mudando de Assunto,Henrique & Juliano,MEDIDO,l1YNmYOWb8s,Festeja - O Melhor Festival de Música do Brasil,revisar
+72,2015,3,Mudando de Assunto,Henrique & Juliano,MEDIDO,Yi4MQecGdfA,Henrique e Juliano,linkado
 73,2014,3,Os 10 Mandamentos do Amor,Eduardo Costa,MEDIDO,0LlSGZtf1ok,Eduardo Costa,linkado
 74,2013,3,Show das Poderosas,Anitta,MEDIDO,YWFCcltlH4U,Anitta,linkado
 75,2012,3,Set Fire to the Rain,Adele,MEDIDO,uJdu4Lfy8aI,Adele - Topic,linkado
@@ -80,9 +80,9 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 79,2008,3,No One,Alicia Keys,RECONSTRUIDO,eHlBrYz-PQc,Alicia Keys - Topic,linkado
 80,2007,3,Deixo,Ivete Sangalo,MEDIDO,9tTuG6o_ieM,IveteSangaloVEVO,linkado
 81,2006,3,Don't Cha,The Pussycat Dolls part. Busta Rhymes,RECONSTRUIDO,YNSxNsr4wmA,ThePussycatDollsVEVO,linkado
-82,2005,3,Coração,Rapazolla,MEDIDO,4-HRNz2fTJI,galerial3oficial,linkado
+82,2005,3,Coração,Rapazolla,MEDIDO,zuJJdf1Ebow,Rapazolla - Topic,linkado
 83,2004,3,Vou Deixar,Skank,MEDIDO,j9tAJ3ZyLMY,SkankVEVO,linkado
-84,2003,3,Mais Uma Vez,Renato Russo,RECONSTRUIDO,H_KHjeR2PUs,Musicalidade,linkado
+84,2003,3,Mais Uma Vez,Renato Russo,RECONSTRUIDO,gRvYjhf2O_M,Renato Russo,linkado
 85,2002,3,Epitáfio,Titãs,MEDIDO,7TunQUJdy1E,TITÃS,linkado
 86,2001,3,Malandragem,Cássia Eller,RECONSTRUIDO,TlGZai-wge4,CassiaEllerVEVO,linkado
 87,2000,3,Tô Te Filmando,Os Travessos,MEDIDO,RIYQq3B15SU,Os Travessos - Topic,linkado
@@ -90,7 +90,7 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 89,1998,3,Liberar Geral,Terra Samba,RECONSTRUIDO,IU4Bj_BYUZI,Terra Samba - Topic,linkado
 90,1997,3,Lovefool,The Cardigans,RECONSTRUIDO,NI6aOFI7hms,TheCardigansVEVO,linkado
 91,1996,3,Estou Apaixonado (Estoy Enamorado),João Paulo & Daniel,RECONSTRUIDO,GmQ-8REaHtw,João Paulo & Daniel - Topic,linkado
-92,1995,3,Pelados em Santos,Mamonas Assassinas,RECONSTRUIDO,,,nao_encontrado
+92,1995,3,Pelados em Santos,Mamonas Assassinas,RECONSTRUIDO,M0vEPlTv514,MamonasAssassinaVEVO,linkado
 93,1994,3,The Sign,Ace of Base,RECONSTRUIDO,iqu132vTl5Y,Ace of Base,linkado
 94,1993,3,Dreamlover,Mariah Carey,RECONSTRUIDO,CqBtS6BIP1E,MariahCareyVEVO,linkado
 95,1992,3,O Canto da Cidade,Daniela Mercury,RECONSTRUIDO,oBK4pnLavlQ,DanielaMercuryVEVO,linkado
@@ -106,7 +106,7 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 105,2016,4,Work,Rihanna feat. Drake,RECONSTRUIDO,HL1UzIK-flA,RihannaVEVO,linkado
 106,2015,4,10 Minutos Longe de Você,Victor & Leo feat. Henrique & Juliano,MEDIDO,KUWmQAEyxdQ,Victor & Leo - Topic,linkado
 107,2014,4,O Tempo Não Apaga,Victor & Leo,MEDIDO,qTjjBequjGY,Victor e Leo,linkado
-108,2013,4,Vagalumes,Pollo & Ivo Mozart,MEDIDO,kszkoFI84JU,PEXERA COM,revisar
+108,2013,4,Vagalumes,Pollo & Ivo Mozart,MEDIDO,kszkoFI84JU,PEXERA COM,linkado
 109,2012,4,Camaro Amarelo,Munhoz & Mariano,MEDIDO,ZnS0aG1xrUM,Munhoz e Mariano,linkado
 110,2011,4,Mentes Tão Bem,Zezé Di Camargo & Luciano,MEDIDO,eLr1I3bF8V8,Zezé Di Camargo & Luciano - Topic,linkado
 111,2010,4,TiK ToK,Kesha,MEDIDO,iP6XpLQM2Cs,keshaVEVO,linkado
@@ -146,7 +146,7 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 145,2010,5,Fugidinha,Michel Teló,MEDIDO,1zpJhEK-P5g,Michel Teló oficial ,linkado
 146,2009,5,Versos Simples,Chimarruts,RECONSTRUIDO,kc2MyOkFbuc,ChimarrutsVEVO,linkado
 147,2008,5,1 Minuto,D'Black part. Negra Li,RECONSTRUIDO,VUumCAPeE0w,DBlackVEVO,linkado
-148,2007,5,Natiruts Reggae Power,Natiruts,MEDIDO,95sIqFXh6j0,NatirutsVEVO,revisar
+148,2007,5,Natiruts Reggae Power,Natiruts,MEDIDO,UNNOHk60ojk,NatirutsVEVO,linkado
 149,2006,5,É Isso Aí,Ana Carolina & Seu Jorge,RECONSTRUIDO,YpDEkUSDCGw,SeuJorgeVEVO,linkado
 150,2005,5,Os Amantes,Daniel,MEDIDO,qZJmoCFePlM,DANIEL - Topic,linkado
 151,2004,5,Deixa,Bruno & Marrone,MEDIDO,5wDy9KAOJGE,BrunoEMarroneVEVO,linkado
