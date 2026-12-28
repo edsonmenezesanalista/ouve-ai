@@ -3,7 +3,8 @@
 //   node linkar.mjs 100
 // Chave: variável YOUTUBE_API_KEY, arquivo .env local ou secret do GitHub.
 // Só busca o que está "pendente": o que já foi buscado não gasta cota de novo.
-// Ordem: top 10 de cada ano, depois 11–20 (o que o site mostra), depois o resto.
+// Ordem: top 10 de cada ano, depois 11–20 (o que o site mostra), depois o resto;
+// dentro de cada etapa, a ordem_fila das duas filas (2019–2025 entra junto).
 import { pathToFileURL } from 'node:url';
 import { FILAS, ler, salvar } from './filas.mjs';
 
@@ -60,7 +61,7 @@ const etapa = l => (l.posicao > 10) + (l.posicao > 20);
 export async function rodar({ limite, chave, filas = FILAS, busca = buscar }) {
   const dados = filas.map(ler);
   const pendentes = dados.flatMap((linhas, f) => linhas.filter(l => l.status_link === 'pendente').map(l => ({ l, f })))
-    .sort((a, b) => etapa(a.l) - etapa(b.l));
+    .sort((a, b) => etapa(a.l) - etapa(b.l) || a.l.ordem_fila - b.l.ordem_fila);
   const total = {}; let erro = null;
   for (const [i, { l, f }] of pendentes.slice(0, limite).entries()) {
     let itens;
