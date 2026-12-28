@@ -93,7 +93,30 @@ body.tocando .tela{min-height:calc(100svh - 230px)}
 .fav{flex:none;margin-left:auto;width:44px;height:44px;border:0;background:none;font-size:22px;line-height:1;cursor:pointer}
 .filtros{display:grid;grid-template-columns:1.15fr .8fr 1fr;gap:8px;margin-bottom:10px}
 .filtros select{min-width:0;padding:10px 6px;border-radius:999px;font-size:14px;text-overflow:ellipsis}
-.oculto{display:none!important}
+/* transições: a tela que sai passa por cima e some; a nova chega em cascata, com a foto se aproximando.
+   As entradas rodam sozinhas sempre que o elemento deixa de estar oculto. */
+.tela{overflow:hidden}
+.saindo{position:fixed!important;left:0;right:0;width:100%;overflow:hidden;z-index:3;pointer-events:none;transform-origin:50% 45vh;animation:sair .34s cubic-bezier(.2,.6,.4,1) both}
+@keyframes sair{to{opacity:0;transform:scale(var(--sai,1.14))}}
+@keyframes entrar{from{opacity:0;transform:translateY(var(--vem,34px)) scale(.96)}}
+@keyframes foto{from{opacity:0;transform:scale(1.16)}}
+@keyframes deslizar{from{opacity:0;transform:translateX(46px)}}
+@keyframes subir{from{transform:translateY(100%)}}
+.volta{--sai:.9;--vem:-26px}
+.tela>:not(.opcoes),.tela>.opcoes>*,#res>:not(#grid){animation:entrar .6s cubic-bezier(.2,.9,.25,1.12) calc(.2s + var(--n,0)*.06s) backwards}
+.tela>:nth-child(2),#res>:nth-child(2){--n:1}.tela>:nth-child(3),#res>:nth-child(3){--n:2}
+.tela>:nth-child(4),.opcoes>:first-child{--n:3}.tela>:nth-child(5),.opcoes>:nth-child(2){--n:4}
+.tela>:nth-child(6),.opcoes>:nth-child(3){--n:5}.tela>:nth-child(n+7),.opcoes>:nth-child(n+4){--n:6}
+#tela1::before,#tela2::before{animation:foto 1.1s cubic-bezier(.2,.8,.3,1) backwards}
+#grid>*{animation:deslizar .5s cubic-bezier(.2,.9,.3,1) calc(.15s + var(--n,9)*.05s) backwards}
+#grid>:first-child{--n:0}#grid>:nth-child(2){--n:1}#grid>:nth-child(3){--n:2}#grid>:nth-child(4){--n:3}#grid>:nth-child(5){--n:4}#grid>:nth-child(6){--n:5}#grid>:nth-child(7){--n:6}#grid>:nth-child(8){--n:7}#grid>:nth-child(9){--n:8}
+#player{animation:subir .5s cubic-bezier(.2,.9,.3,1)}
+.opcoes button,.go{transition:scale .15s}.opcoes button:active,.go:active{scale:.96}
+/* onda de luz que nasce onde a pessoa tocou */
+#onda{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:4}
+#onda i{position:absolute;width:40vmax;height:40vmax;margin:-20vmax;border-radius:50%;opacity:0;background:radial-gradient(closest-side,transparent 66%,rgba(232,62,140,.5) 82%,rgba(255,122,61,.95) 93%,transparent)}
+@media(prefers-reduced-motion:reduce){*,::before{animation:none!important;transition:none!important}}
+.oculto:not(.saindo){display:none!important}
 </style></head><body>
 
 <div class="tela" id="tela1">
@@ -130,6 +153,7 @@ body.tocando .tela{min-height:calc(100svh - 230px)}
 <button class="voltar" onclick="voltar()">← montar outra</button></section>
 <footer>Ouve Aí — curadoria gratuita. Clipes gratuitos via player oficial do YouTube, sempre que possível dos canais dos artistas e gravadoras. <a href="creditos.html">Créditos e informações legais</a></footer>
 
+<div id="onda"><i></i></div>
 <div id="player"><div id="video"><div id="yt"></div></div>
 <div class="info"><b id="ptitulo"></b><small id="partista"></small>
 <div class="ctl"><button onclick="passo(-1)">⏮ Anterior</button> <button onclick="passo(1)">Próxima ⏭</button> <button onclick="fechar()">Fechar</button></div></div></div>
@@ -143,7 +167,24 @@ for(let a=2013;a>=1950;a--)el('nasc').add(new Option(a));
 anos.forEach(a=>{const b=document.createElement('button');b.textContent=a;b.onclick=()=>explorar(a);el('anos').appendChild(b)});
 
 // Três telas; o botão voltar do celular anda entre elas em vez de sair do site.
-function exibir(id){['tela1','tela2','res'].forEach(x=>el(x).classList.toggle('oculto',x!==id));scrollTo(0,0)}
+const TELAS=['tela1','tela2','res'],calmo=matchMedia('(prefers-reduced-motion:reduce)');
+function exibir(id){
+ const sai=TELAS.find(x=>!el(x).classList.contains('oculto')),troca=sai!==id&&!calmo.matches;
+ if(troca){
+  const volta=TELAS.indexOf(id)<TELAS.indexOf(sai),e=el(sai);
+  document.documentElement.classList.toggle('volta',volta);
+  e.style.top=-scrollY+'px';e.style.maxHeight=scrollY+innerHeight+'px';e.classList.add('saindo');
+  if(!volta)onda()}
+ limparSaida(el(id));
+ TELAS.forEach(x=>el(x).classList.toggle('oculto',x!==id));scrollTo(0,0)}
+function limparSaida(e){e.classList.remove('saindo');e.style.top=e.style.maxHeight=''}
+addEventListener('animationend',e=>{if(e.animationName==='sair')limparSaida(e.target)});
+let toque=null;
+addEventListener('click',e=>{toque=e.clientX||e.clientY?[e.clientX,e.clientY]:null},true);
+function onda(){
+ const o=el('onda').firstElementChild,[x,y]=toque||[innerWidth/2,innerHeight/2];
+ o.style.left=x+'px';o.style.top=y+'px';
+ o.animate([{transform:'scale(0)',opacity:.9},{opacity:.7,offset:.5},{transform:'scale(5.5)',opacity:0}],{duration:900,easing:'cubic-bezier(.35,.25,.6,1)'})}
 function mostrar(id){const nova=el(id).classList.contains('oculto');exibir(id);if(nova)history.pushState({tela:id},'')}
 history.replaceState({tela:'tela1'},'');
 addEventListener('popstate',e=>exibir(e.state?.tela||'tela1'));
