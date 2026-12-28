@@ -36,7 +36,8 @@ footer{padding:26px;text-align:center;opacity:.6;font-size:14px}footer a{color:#
 #tela1{position:relative;max-width:none;align-items:center;justify-content:flex-end;text-shadow:0 2px 14px rgba(13,10,26,.75)}
 #tela1::before{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:62svh;background:url(capa.webp) 80% 0/cover;-webkit-mask-image:linear-gradient(#000 50%,transparent);mask-image:linear-gradient(#000 50%,transparent)}
 #tela1>*{width:100%;max-width:512px}
-#tela1 .logo{position:absolute;top:22px;margin:0}
+#tela1 .logo{position:absolute;top:22px;margin:0;font-size:37px;line-height:1.15}
+#tela1 h1{font-size:clamp(32px,8vw,45px)}
 #tela1 .sub{margin:12px 0 22px}
 #tela1 .opcoes{gap:11px}
 #tela1 .opcoes button{padding:18px;background:rgba(45,30,82,.82)}
@@ -44,6 +45,7 @@ footer{padding:26px;text-align:center;opacity:.6;font-size:14px}footer a{color:#
  #tela1{align-items:flex-start;justify-content:center;text-align:left;padding:28px 7vw}
  #tela1::before{height:100%;background:linear-gradient(90deg,rgba(13,10,26,.88),rgba(13,10,26,.6) 38%,transparent 62%),url(capa.webp) 70% 25%/cover;-webkit-mask-image:none;mask-image:none}
  #tela1>*{max-width:480px}
+ #tela1 .logo{font-size:42px}
 }
 /* segunda tela: foto vertical ao fundo, campos na parte escura de baixo */
 #tela2{position:relative;max-width:none;align-items:center;justify-content:flex-end;padding:20px 20px 18px;text-shadow:0 2px 12px rgba(13,10,26,.9)}
@@ -72,7 +74,7 @@ footer{padding:26px;text-align:center;opacity:.6;font-size:14px}footer a{color:#
 /* compacto no celular */
 @media(max-width:640px){
  #tela1{padding:20px 20px 18px}
- #tela1 h1{font-size:clamp(25px,7.6vw,32px)}
+ #tela1 h1{font-size:clamp(22px,6.7vw,28px)}
  #tela1 .sub{font-size:16px;margin:8px 0 16px}
  #tela1 .opcoes{gap:9px}
  #tela1 .opcoes button{padding:14px;font-size:18px;border-radius:16px}
@@ -97,8 +99,8 @@ body.tocando .tela{min-height:calc(100svh - 230px)}
 <p class="sub">A sua melhor experiência para voltar no tempo.</p>
 <div class="opcoes" id="opcoes">
 <button onclick="escolher('nacional')">🇧🇷 Nacional</button>
-<button onclick="escolher('tudo')">✨ Tanto faz</button>
 <button onclick="escolher('internacional')">🌎 Internacional</button>
+<button onclick="escolher('tudo')">✨ Tanto faz</button>
 <button class="minha oculto" onclick="minhaLista()">↩ Minha lista</button>
 </div></div>
 
