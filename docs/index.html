@@ -90,20 +90,9 @@ footer{padding:26px;text-align:center;opacity:.6;font-size:14px}footer a{color:#
 body.tocando .tela{min-height:calc(100svh - 230px)}
 @media(max-width:640px){body.tocando .tela{min-height:calc(100svh - 320px)}}
 @media(max-width:899px){body.tocando #tela1::before{height:100%}}
-/* atalhos da abertura: menores que as três escolhas principais */
-.atalhos{display:flex;flex-wrap:wrap;gap:9px;margin-top:11px}
-.atalhos button{flex:1 1 40%;border:1px solid rgba(255,255,255,.22);background:rgba(13,10,26,.55);color:#fff;border-radius:999px;padding:11px 8px;font-size:15px;font-weight:700;cursor:pointer}
-.atalhos .largo{flex-basis:100%}
 .fav{flex:none;margin-left:auto;width:44px;height:44px;border:0;background:none;font-size:22px;line-height:1;cursor:pointer}
-/* busca por ano e gênero */
-#telaBusca .logo{margin-bottom:22px}
-#telaBusca h1{font-size:clamp(23px,6.8vw,34px)}
-#telaBusca .sub{font-size:16px;margin:6px 0 18px}
-#telaBusca select{padding:14px;font-size:18px;border-radius:16px;margin-top:10px}
-#telaBusca .go{padding:15px;font-size:18px;border-radius:16px}
-.origem{display:flex;gap:8px}
-.origem button{flex:1 1 auto;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff;border-radius:16px;padding:13px 6px;font-size:15px;font-weight:700;cursor:pointer}
-.origem [aria-pressed=true]{background:linear-gradient(90deg,#ff7a3d,#e83e8c)}
+.filtros{display:grid;grid-template-columns:1.15fr .8fr 1fr;gap:8px;margin-bottom:10px}
+.filtros select{min-width:0;padding:10px 6px;border-radius:999px;font-size:14px;text-overflow:ellipsis}
 .oculto{display:none!important}
 </style></head><body>
 
@@ -115,10 +104,6 @@ body.tocando .tela{min-height:calc(100svh - 230px)}
 <button onclick="escolher('nacional')">🇧🇷 Nacional</button>
 <button onclick="escolher('internacional')">🌎 Internacional</button>
 <button onclick="escolher('tudo')">✨ Tanto faz</button>
-</div>
-<div class="atalhos">
-<button class="largo" onclick="mostrar('telaBusca')">🔎 Buscar por ano e gênero</button>
-<button onclick="verFavoritos()">❤️ Meus favoritos</button>
 <button class="minha oculto" onclick="minhaLista()">↩ Minha lista</button>
 </div></div>
 
@@ -133,23 +118,14 @@ body.tocando .tela{min-height:calc(100svh - 230px)}
 <div class="anos" id="anos"></div>
 </div>
 
-<div class="tela oculto" id="telaBusca">
-<div class="logo">Ouve <span>Aí</span></div>
-<h1>Buscar por ano e gênero</h1>
-<p class="sub">Escolha um dos dois, ou os dois.</p>
-<div class="origem" id="origem">
-<button data-o="nacional" aria-pressed="false" onclick="buscaOrigem(this)">Nacional</button>
-<button data-o="internacional" aria-pressed="false" onclick="buscaOrigem(this)">Internacional</button>
-<button data-o="tudo" aria-pressed="true" onclick="buscaOrigem(this)">Tanto faz</button></div>
-<select id="buscaAno" aria-label="Ano"><option value="">Qualquer ano</option></select>
-<select id="buscaGenero" aria-label="Gênero"><option value="">Qualquer gênero</option></select>
-<button class="go" onclick="buscarAvancado()">Buscar</button>
-<button class="voltar" onclick="voltar()">← voltar</button>
-</div>
-
 <section id="res" class="oculto">
 <form class="busca" onsubmit="buscar();return false"><input id="busca" type="search" enterkeyhint="search" placeholder="Buscar artista…" aria-label="Buscar artista"><button>Buscar</button></form>
-<div class="chips"><button onclick="modo('festa')">🎉 Festa</button><button onclick="modo('jantar')">🍽️ Jantar</button><button onclick="modo('treino')">🏃 Treino</button><button onclick="mostrar('telaBusca')">🔎 Ano e gênero</button><button onclick="verFavoritos()">❤️ Favoritos</button><button onclick="compartilhar()">↗ Compartilhar</button><button class="minha oculto" onclick="minhaLista()">↩ Minha lista</button></div>
+<div class="filtros">
+<select id="buscaOrigem" aria-label="Nacional ou internacional"><option value="tudo">Tanto faz</option><option value="nacional">Nacional</option><option value="internacional">Internacional</option></select>
+<select id="buscaAno" aria-label="Ano"><option value="">Ano</option></select>
+<select id="buscaGenero" aria-label="Gênero"><option value="">Gênero</option></select>
+</div>
+<div class="chips"><button onclick="modo('festa')">🎉 Festa</button><button onclick="modo('jantar')">🍽️ Jantar</button><button onclick="modo('treino')">🏃 Treino</button><button onclick="verFavoritos()">❤️ Favoritos</button><button onclick="compartilhar()">↗ Compartilhar</button><button class="minha oculto" onclick="minhaLista()">↩ Minha lista</button></div>
 <h2 id="titulo" style="margin-top:16px">Para você</h2><div id="grid"></div>
 <button class="voltar" onclick="voltar()">← montar outra</button></section>
 <footer>Ouve Aí — curadoria gratuita. Clipes gratuitos via player oficial do YouTube, sempre que possível dos canais dos artistas e gravadoras. <a href="creditos.html">Créditos e informações legais</a></footer>
@@ -166,8 +142,8 @@ const passa=(d,t=T)=>t==='tudo'||(t==='internacional')===!!d.i;
 for(let a=2013;a>=1950;a--)el('nasc').add(new Option(a));
 anos.forEach(a=>{const b=document.createElement('button');b.textContent=a;b.onclick=()=>explorar(a);el('anos').appendChild(b)});
 
-// Quatro telas; o botão voltar do celular anda entre elas em vez de sair do site.
-function exibir(id){['tela1','tela2','telaBusca','res'].forEach(x=>el(x).classList.toggle('oculto',x!==id));scrollTo(0,0)}
+// Três telas; o botão voltar do celular anda entre elas em vez de sair do site.
+function exibir(id){['tela1','tela2','res'].forEach(x=>el(x).classList.toggle('oculto',x!==id));scrollTo(0,0)}
 function mostrar(id){const nova=el(id).classList.contains('oculto');exibir(id);if(nova)history.pushState({tela:id},'')}
 history.replaceState({tela:'tela1'},'');
 addEventListener('popstate',e=>exibir(e.state?.tela||'tela1'));
@@ -184,7 +160,7 @@ function doAno(a,n){
  while(r.length<n&&(nac.length||int.length)){const usaInt=vezInt?int.length>0:!nac.length;r.push((usaInt?int:nac).shift());vezInt=!usaInt}
  return r}
 function abrir(l,{titulo='Para você',porAno=true,toca=true,vazio='Nenhuma música desse tipo aqui. Volte e tente “Tanto faz”.'}={}){
- lista=l;el('titulo').textContent=titulo;if(toca)el('busca').value='';
+ lista=l;el('titulo').textContent=titulo;if(toca)limparBusca();
  el('grid').innerHTML=l.map((d,i)=>(!porAno||i&&l[i-1].a===d.a?'':`<h3 class="anohead">${d.a}</h3>`)+linha(d,i)).join('')||`<p>${vazio}</p>`;
  mostrar('res');marcar();
  const f=l.filter(d=>d.y);if(toca&&f.length){fila=f;play(0)}}
@@ -209,26 +185,25 @@ function modo(m){
  const l=D.filter(d=>d.a>=de&&d.a<=ate&&d.p<=10&&passa(d)).map(d=>[Math.random()*(d.y?3:1),d]).sort((x,y)=>y[0]-x[0]).slice(0,12).map(x=>x[1]);
  abrir(l,{titulo,porAno:false})}
 const simples=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-function buscar(){
- const q=simples(el('busca').value.trim());if(q.length<2)return;el('busca').blur();
- abrir(D.filter(d=>simples(d.ar).includes(q)),{titulo:'Resultado da busca',toca:false,vazio:'Nenhum artista encontrado com esse nome.'})}
-// Busca por ano e gênero.
+// Busca: artista, ano, gênero e origem, sozinhos ou combinados. Não interrompe o que está tocando.
 const GENEROS={axe:'Axé',eletronica:'Eletrônica',forro:'Forró',funk:'Funk',mpb:'MPB',pagode:'Pagode',pop:'Pop',rap:'Rap',rock:'Rock',romantico:'Romântico',samba:'Samba',sertanejo:'Sertanejo',outro:'Outros'};
 anos.forEach(a=>el('buscaAno').add(new Option(a)));
 Object.entries(GENEROS).forEach(([g,nome])=>el('buscaGenero').add(new Option(nome,g)));
-let origem='tudo';
-function buscaOrigem(b){origem=b.dataset.o;[...el('origem').children].forEach(x=>x.setAttribute('aria-pressed',x===b));opcoesBusca()}
-const acha=(a,g)=>D.filter(d=>(!a||d.a===+a)&&(!g||d.g===g)&&passa(d,origem));
+const acha=(o,a,g)=>D.filter(d=>(!a||d.a===+a)&&(!g||d.g===g)&&passa(d,o));
 // Desativa nos menus o que não daria nenhuma música com o resto da escolha.
 function opcoesBusca(){
- const a=el('buscaAno'),g=el('buscaGenero');
- for(const o of a.options)o.disabled=!!o.value&&!acha(o.value,g.value).length;
- for(const o of g.options)o.disabled=!!o.value&&!acha(a.value,o.value).length}
-el('buscaAno').onchange=el('buscaGenero').onchange=opcoesBusca;opcoesBusca();
-function buscarAvancado(){
- const a=+el('buscaAno').value,g=el('buscaGenero').value;
- if(!a&&!g){alert('Escolha um ano ou um gênero');return}
- abrir(acha(a,g),{titulo:[GENEROS[g],a||'',{nacional:'Nacional',internacional:'Internacional'}[origem]].filter(Boolean).join(' · '),porAno:!a,vazio:'Nenhuma música desse gênero nesse ano. Tente um ano vizinho.'})}
+ const [o,a,g]=['buscaOrigem','buscaAno','buscaGenero'].map(el);
+ for(const x of o.options)x.disabled=!acha(x.value,a.value,g.value).length;
+ for(const x of a.options)x.disabled=!!x.value&&!acha(o.value,x.value,g.value).length;
+ for(const x of g.options)x.disabled=!!x.value&&!acha(o.value,a.value,x.value).length}
+function limparBusca(){el('busca').value='';el('buscaOrigem').value='tudo';el('buscaAno').value=el('buscaGenero').value='';opcoesBusca()}
+['buscaOrigem','buscaAno','buscaGenero'].forEach(x=>el(x).onchange=()=>{opcoesBusca();buscar()});opcoesBusca();
+function buscar(){
+ const q=simples(el('busca').value.trim()),o=el('buscaOrigem').value,a=el('buscaAno').value,g=el('buscaGenero').value;
+ if(q.length<2&&!a&&!g&&o==='tudo')return;
+ el('busca').blur();
+ const nome=[GENEROS[g],a,{nacional:'Nacional',internacional:'Internacional'}[o]].filter(Boolean).join(' · ');
+ abrir(acha(o,a,g).filter(d=>q.length<2||simples(d.ar).includes(q)),{titulo:q.length<2?nome:'Resultado da busca',porAno:!a,toca:false,vazio:'Nenhuma música encontrada com essa busca.'})}
 
 // Favoritos ficam só neste aparelho; guarda a música, não o vídeo, para tocar sempre o link atual.
 const chave=d=>d.a+'|'+d.t+'|'+d.ar;
