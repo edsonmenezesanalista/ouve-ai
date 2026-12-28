@@ -21,8 +21,9 @@ Antes de mexer nos arquivos no PC, rode `git pull`.
   `.gitignore`). Se a variável não existir, peça ao dono para definir —
   nunca peça a chave em chat, print ou arquivo versionado.
 - Cota gratuita: ~100 buscas/dia. O script salva progresso em
-  `dados/fila-linkagem-prioritaria-1985-2018.csv` e
-  `dados/fila-linkagem-2019-2025.csv` e continua de onde parou. Status: `linkado` (oficial), `revisar` (conferir à mão),
+  `dados/fila-linkagem-prioritaria-1985-2018.csv`,
+  `dados/fila-linkagem-2019-2025.csv` e
+  `dados/fila-linkagem-1965-1984.csv` (sempre por último) e continua de onde parou. Status: `linkado` (oficial), `revisar` (conferir à mão),
   `pendente`, `nao_encontrado`.
 - Meta atual: fechar o lote de impacto (top 10/ano, 1985–2018 = 340).
   Depois vem o top 10 de 2019–2025

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Atualiza os dados de docs/index.html a partir das filas:  node gerar_site.mjs
-// Entram as 20 primeiras de cada ano. Só "linkado" leva o vídeo (campo y); as
+// Entram as 20 primeiras de cada ano, de 1985 em diante. Só "linkado" leva o vídeo (campo y); as
 // outras mantêm o link de busca. i=1: internacional; g: gênero, conforme
 // dados/classificacao-generos.csv (uma linha por música do site).
 // MAIS leva o resto da base (1965 em diante, 50 por ano), sem gênero nem origem:
@@ -12,10 +12,11 @@ const PAGINA = new URL('./docs/index.html', import.meta.url);
 const chave = l => `${l.ano}|${l.titulo}|${l.artista}`;
 const classe = new Map(ler(new URL('./dados/classificacao-generos.csv', import.meta.url)).map(l => [chave(l), l]));
 
-const semClasse = FILAS.flatMap(ler).filter(l => +l.posicao <= 20 && !classe.get(chave(l))?.genero);
+const doSite = FILAS.flatMap(ler).filter(l => +l.ano >= 1985 && +l.posicao <= 20);
+const semClasse = doSite.filter(l => !classe.get(chave(l))?.genero);
 if (semClasse.length) throw new Error(`Sem classificação: ${semClasse.map(chave).join('; ')}`);
 
-const musicas = FILAS.flatMap(ler).filter(l => +l.posicao <= 20)
+const musicas = doSite
   .sort((x, y) => x.ano - y.ano || x.posicao - y.posicao)
   .map(l => ({ a: +l.ano, p: +l.posicao, t: l.titulo, ar: l.artista,
     g: classe.get(chave(l)).genero,

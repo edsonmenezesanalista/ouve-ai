@@ -3,8 +3,9 @@
 //   node linkar.mjs 100
 // Chave: variável YOUTUBE_API_KEY, arquivo .env local ou secret do GitHub.
 // Só busca o que está "pendente": o que já foi buscado não gasta cota de novo.
-// Ordem: top 10 de cada ano, depois 11–20 (o que o site mostra), depois o resto;
-// dentro de cada etapa, a ordem_fila das duas filas (2019–2025 entra junto).
+// Ordem: top 10 de cada ano, depois 11–20 (o que o site mostra), depois o resto
+// e, por último, 1965–1984 (só aparecem na busca por artista); dentro de cada
+// etapa, a ordem_fila das filas (2019–2025 entra junto com 1985–2018).
 import { pathToFileURL } from 'node:url';
 import { FILAS, ler, salvar } from './filas.mjs';
 
@@ -55,8 +56,8 @@ async function buscar(chave, artista, titulo) {
     { cota: r.status === 429 || /quota|rateLimit/i.test(motivo) });
 }
 
-// 0 = top 10, 1 = posições 11–20 (completam o site), 2 = o resto
-const etapa = l => (l.posicao > 10) + (l.posicao > 20);
+// 0 = top 10, 1 = posições 11–20 (completam o site), 2 = o resto, 3 = 1965–1984
+const etapa = l => l.ano < 1985 ? 3 : (l.posicao > 10) + (l.posicao > 20);
 
 export async function rodar({ limite, chave, filas = FILAS, busca = buscar }) {
   const dados = filas.map(ler);
