@@ -3,7 +3,7 @@
 // Entram as 20 primeiras de cada ano, de 1985 em diante. Só "linkado" leva o vídeo (campo y); as
 // outras mantêm o link de busca. i=1: internacional; g: gênero, conforme
 // dados/classificacao-generos.csv (uma linha por música do site).
-// MAIS leva o resto da base (1965 em diante, 50 por ano) e os funks de 1989–2013
+// MAIS leva o resto da base (1965 em diante, 50 por ano) e os funks e freestyles das buscas
 // (p acima de 100: fora da parada). Só as buscas usam, para não mudar as playlists;
 // a de gênero mostra os que têm g.
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -28,7 +28,7 @@ const BASE = ['musicas-1965-2018.csv', 'musicas-2019-2025.csv'].map(n => new URL
 const video = new Map(FILAS.flatMap(ler).filter(l => l.status_link === 'linkado' && l.youtube_id).map(l => [chave(l), l.youtube_id]));
 const mais = [...BASE.flatMap(ler).filter(l => +l.ano < 1985 || +l.posicao > 20), ...FILAS.flatMap(ler).filter(l => l.genero)]
   .map(l => ({ l, g: l.genero || classe.get(chave(l))?.genero }))
-  .map(({ l, g }) => ({ a: +l.ano, p: +l.posicao + (l.genero ? 100 : 0), t: l.titulo, ar: l.artista, ...(g && { g }), ...(video.has(chave(l)) && { y: video.get(chave(l)) }) }));
+  .map(({ l, g }) => ({ a: +l.ano, p: +l.posicao + (l.genero ? 100 : 0), t: l.titulo, ar: l.artista, ...(g && { g }), ...(l.origem === 'internacional' && { i: 1 }), ...(video.has(chave(l)) && { y: video.get(chave(l)) }) }));
 
 const pagina = readFileSync(PAGINA, 'utf8');
 const bloco = /const D=\[.*?\];let T/s;
