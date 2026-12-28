@@ -17,7 +17,7 @@ input,select{padding:13px 18px;border-radius:999px;border:1px solid rgba(255,255
 section{padding:32px 28px;max-width:1020px;margin:auto}h2{font-size:27px;margin-bottom:16px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
 .song{background:#1a1533;border:1px solid #2b2350;border-top:4px solid var(--c,#ff7a3d);border-radius:16px;overflow:hidden;cursor:pointer}
-.song.on{outline:2px solid #ff7a3d}.song:focus-visible{outline:2px solid #fff}
+.song.on,.linha.on{outline:2px solid #ff7a3d}.song:focus-visible,.linha:focus-visible{outline:2px solid #fff}
 .song img,.song .sem{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#241c47}
 .song .sem{display:grid;place-items:center;color:#ffb37a;font-weight:700;font-size:14px}
 .song .txt{padding:13px 15px}.song b{display:block;margin-bottom:3px}.song small{opacity:.7}
@@ -26,14 +26,19 @@ section{padding:32px 28px;max-width:1020px;margin:auto}h2{font-size:27px;margin-
 #video{flex:none;width:356px;height:200px;background:#000;border-radius:12px;overflow:hidden}
 #video iframe{display:block;width:100%;height:100%;border:0}
 #player .info{flex:1;min-width:0}#player .info b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.anohead{margin:22px 0 10px;font-size:19px}
+.linha{display:flex;gap:14px;align-items:center;background:#1a1533;border:1px solid #2b2350;border-left:4px solid var(--c);border-radius:14px;padding:10px 14px;margin-bottom:9px;cursor:pointer}
+.linha img,.linha .sem{flex:none;width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:9px;background:#241c47}
+.linha .sem{display:grid;place-items:center;color:#ffb37a;font-weight:700;font-size:11px}
+.linha .txt{min-width:0}.linha b{display:block}.linha small{opacity:.7}
 @media(max-width:640px){.card{padding:16px}.card .row button{padding:11px 15px;font-size:14px}#player{flex-direction:column;align-items:stretch;gap:8px;padding:8px}#video{width:100%}#player button{flex:1;padding:10px}#player .row{margin-bottom:0}body.tocando{padding-bottom:320px}}
 footer{padding:28px;text-align:center;opacity:.6;font-size:14px}footer a{color:#ffb37a}
 </style></head><body>
 <header class="hero"><div class="logo">Ouve <span>Aí</span></div>
 <h1>As músicas da sua vida, num toque.</h1><p class="sub">Escolha o clima. A gente cuida do resto.</p>
 <div class="card">
-<div class="row" id="tipos"><button class="sel" onclick="tipo(this,'nacional')">🇧🇷 Nacional</button><button onclick="tipo(this,'internacional')">🌎 Internacional</button><button onclick="tipo(this,'tudo')">✨ Tanto faz</button></div>
-<div class="row"><input id="idade" type="number" min="10" max="100" placeholder="Sua idade" style="width:140px">
+<div class="row" id="tipos"><button class="sel" onclick="tipo(this,'nacional')">🇧🇷 Nacional</button><button onclick="tipo(this,'tudo')">✨ Tanto faz</button><button onclick="tipo(this,'internacional')">🌎 Internacional</button></div>
+<div class="row"><select id="nasc" aria-label="Ano de nascimento"><option value="">Ano de nascimento</option></select>
 <select id="ano"><option value="">Ou um ano…</option></select>
 <input id="busca" type="search" enterkeyhint="search" placeholder="Buscar artista…" style="flex:1;min-width:160px" onchange="buscar()"></div>
 <div class="row"><button onclick="modo('festa')">🎉 Festa</button><button onclick="modo('jantar')">🍽️ Jantar</button><button onclick="modo('treino')">🏃 Treino</button>
@@ -55,6 +60,7 @@ const passa=d=>T==='tudo'||(T==='internacional')===!!d.i;
 const sortear=l=>l.map(d=>[Math.random()*(d.y?3:1),d]).sort((x,y)=>y[0]-x[0]).map(x=>x[1]);
 const simples=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 anos.forEach(a=>{sel.add(new Option(a));const b=document.createElement('button');b.textContent=a;b.onclick=()=>mostrarAno(a);el('anos').appendChild(b)});
+for(let a=2013;a>=1950;a--)el('nasc').add(new Option(a));
 function tipo(b,t){T=t;document.querySelectorAll('#tipos button').forEach(x=>x.classList.toggle('sel',x===b))}
 
 // Cada grade guarda a própria lista: o clique toca sempre a música daquele cartão.
@@ -64,20 +70,31 @@ function cartao(d,g,i){
  return `<div class="song" role="button" tabindex="0" data-y="${d.y||''}" style="--c:${cor(d.a)}" onclick="tocarUma('${g}',${i})" onkeydown="if(event.key==='Enter')this.click()">${topo}<div class="txt"><span class="tag">${d.a}</span><b>${d.t}</b><small>${d.ar} · nº ${d.p} do ano</small></div></div>`}
 function preencher(g,lista,vazio){listas[g]=lista;el(g).innerHTML=lista.map((d,i)=>cartao(d,g,i)).join('')||`<p>${vazio}</p>`;marcar()}
 function mostrar(titulo,lista,vazio='Nenhuma música desse tipo nesse ano. Tente “Tanto faz”.'){
- el('restitulo').textContent=titulo;el('res').style.display='block';preencher('grid',lista,vazio);
+ el('restitulo').textContent=titulo;el('res').style.display='block';el('grid').className='grid';preencher('grid',lista,vazio);
  el('res').scrollIntoView({behavior:'smooth'})}
 function tocarLista(lista){const f=lista.filter(d=>d.y);if(f.length){fila=f;play(0)}}
 function tocar(){
- const idade=+el('idade').value,ano=+sel.value;let lista;
- if(ano)lista=D.filter(d=>d.a===ano&&passa(d)).slice(0,12);
- else if(idade){const nasc=new Date().getFullYear()-idade,p0=anos[0],p1=anos[anos.length-1],
-   ini=Math.min(nasc+12,p1-4),fim=Math.max(nasc+25,p0+4),auge=Math.min(Math.max(nasc+17,p0),p1);
-  const janela=D.filter(d=>d.a>=ini&&d.a<=fim&&passa(d));
-  const tops=[...janela].sort((x,y)=>x.p-y.p||Math.abs(x.a-auge)-Math.abs(y.a-auge)).slice(0,3);
-  const resto=janela.filter(d=>!tops.includes(d)).map(d=>[Math.random()*((21-d.p)/(1+Math.abs(d.a-auge)))*(d.y?3:1),d]).sort((x,y)=>y[0]-x[0]).slice(0,9).map(x=>x[1]);
-  lista=[...tops,...resto]}
- else lista=sortear(D.filter(passa)).slice(0,12);
- mostrar('Para você',lista);tocarLista(lista)}
+ const nasc=+el('nasc').value,ano=+sel.value;
+ if(ano){const l=D.filter(d=>d.a===ano&&passa(d)).slice(0,12);mostrar('Para você',l);tocarLista(l);return}
+ if(!nasc){alert('Escolha seu ano de nascimento');el('nasc').focus();return}
+ linhaDoTempo(nasc)}
+// As 3 mais tocadas de cada ano; em "Tanto faz", alterna nacional e internacional.
+function linhaDoTempo(nasc){
+ const p0=anos[0],p1=anos[anos.length-1],ini=Math.min(nasc+12,p1-4),fim=Math.max(nasc+25,p0+4),lista=[];
+ let vezInt=false;
+ for(const a of anos.filter(a=>a>=ini&&a<=fim)){
+  const doAno=D.filter(d=>d.a===a&&passa(d));
+  if(T!=='tudo'){lista.push(...doAno.slice(0,3));continue}
+  const nac=doAno.filter(d=>!d.i),int=doAno.filter(d=>d.i);
+  for(let k=0;k<3;k++){const usaInt=vezInt?int.length>0:!nac.length;lista.push((usaInt?int:nac).shift());vezInt=!usaInt}
+ }
+ mostrar('Para você',lista,'Nenhuma música desse tipo nesses anos. Tente “Tanto faz”.');
+ if(lista.length){el('grid').className='';
+  el('grid').innerHTML=lista.map((d,i)=>(i&&lista[i-1].a===d.a?'':`<h3 class="anohead">${d.a}</h3>`)+linha(d,i)).join('')}
+ tocarLista(lista)}
+function linha(d,i){
+ const topo=d.y?`<img loading="lazy" src="https://i.ytimg.com/vi/${d.y}/hqdefault.jpg" alt="">`:'<div class="sem">YouTube ↗</div>';
+ return `<div class="linha" role="button" tabindex="0" data-y="${d.y||''}" style="--c:${cor(d.a)}" onclick="tocarUma('grid',${i})" onkeydown="if(event.key==='Enter')this.click()">${topo}<div class="txt"><b>${d.t}</b><small>${d.ar} · nº ${d.p} de ${d.a}</small></div></div>`}
 function modo(m){
  const [nome,de,ate]={festa:['Festa',1990,2025],jantar:['Jantar',1985,2005],treino:['Treino',2005,2025]}[m];
  const lista=sortear(D.filter(d=>d.a>=de&&d.a<=ate&&d.p<=10&&passa(d))).slice(0,12);
@@ -110,9 +127,9 @@ async function telaAcesa(quer){
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&querTela)telaAcesa(true)});
 function passo(n){if(fila.length)play((atual+n+fila.length)%fila.length)}
 function fechar(){telaAcesa(false);if(pronto)yt.stopVideo();fila=[];el('player').style.display='none';document.body.classList.remove('tocando');marcar()}
-function marcar(){const y=fila[atual]&&fila[atual].y;document.querySelectorAll('.song').forEach(c=>c.classList.toggle('on',!!y&&c.dataset.y===y))}
+function marcar(){const y=fila[atual]&&fila[atual].y;document.querySelectorAll('.song,.linha').forEach(c=>c.classList.toggle('on',!!y&&c.dataset.y===y))}
 function compartilhar(){
- const idade=el('idade').value,txt=idade?`Ouve aí: as músicas de quem tem ${idade} anos 🎵`:'Ouve aí: as músicas da sua vida 🎵';
+ const nasc=el('nasc').value,txt=nasc?`Ouve aí: as músicas de quem nasceu em ${nasc} 🎵`:'Ouve aí: as músicas da sua vida 🎵';
  if(navigator.share)navigator.share({title:'Ouve Aí',text:txt,url:location.href}).catch(()=>{});
  else navigator.clipboard.writeText(txt+' '+location.href).then(()=>alert('Link copiado!'),()=>prompt('Copie o link:',location.href))}
 mostrarAno(anos[anos.length-1]);
