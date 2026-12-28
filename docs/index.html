@@ -1,5 +1,6 @@
 <!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ouve Aí — as músicas da sua vida em um toque</title>
+<link rel="preload" as="image" href="capa.webp">
 <style>
 *{box-sizing:border-box;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 body{background:radial-gradient(120% 90% at 50% 0%,#3b1d5e 0%,#17102e 55%,#0d0a1a 100%);color:#fff;min-height:100vh}
@@ -31,6 +32,24 @@ section{padding:26px 20px;max-width:760px;margin:auto}h2{font-size:25px;margin-b
 #player button{border:0;border-radius:999px;padding:11px 16px;font-weight:700;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;margin-top:8px}
 footer{padding:26px;text-align:center;opacity:.6;font-size:14px}footer a{color:#ffb37a}
 @media(max-width:640px){#player{flex-direction:column;align-items:stretch;gap:6px;padding:8px}#video{width:100%}#player .ctl{display:flex;gap:8px}#player .ctl button{flex:1;padding:11px 6px}body.tocando{padding-bottom:320px}}
+/* capa: no celular, metade de cima com foco no rosto; no computador, tela cheia com texto à esquerda */
+#tela1{position:relative;max-width:none;align-items:center;justify-content:flex-end;text-shadow:0 2px 14px rgba(13,10,26,.75)}
+#tela1::before{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:62svh;background:url(capa.webp) 80% 0/cover;-webkit-mask-image:linear-gradient(#000 50%,transparent);mask-image:linear-gradient(#000 50%,transparent)}
+#tela1>*{width:100%;max-width:512px}
+#tela1 .logo{position:absolute;top:22px;margin:0}
+#tela1 .sub{margin:12px 0 22px}
+#tela1 .opcoes{gap:11px}
+#tela1 .opcoes button{padding:18px;background:rgba(45,30,82,.82)}
+@media(min-width:900px){
+ #tela1{align-items:flex-start;justify-content:center;text-align:left;padding:28px 7vw}
+ #tela1::before{height:100%;background:linear-gradient(90deg,rgba(13,10,26,.88),rgba(13,10,26,.6) 38%,transparent 62%),url(capa.webp) 70% 25%/cover;-webkit-mask-image:none;mask-image:none}
+ #tela1>*{max-width:480px}
+}
+.busca{display:flex;gap:8px;margin-bottom:10px}
+.busca input{flex:1;min-width:0;padding:14px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:#1d1540;color:#fff;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.chips button,.busca button{border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:11px 16px;font-size:15px;font-weight:700;cursor:pointer}
+.busca button{background:linear-gradient(90deg,#ff7a3d,#e83e8c);border:0}
 .oculto{display:none!important}
 </style></head><body>
 
@@ -42,7 +61,7 @@ footer{padding:26px;text-align:center;opacity:.6;font-size:14px}footer a{color:#
 <button onclick="escolher('nacional')">🇧🇷 Nacional</button>
 <button onclick="escolher('tudo')">✨ Tanto faz</button>
 <button onclick="escolher('internacional')">🌎 Internacional</button>
-<button id="minha" class="oculto" onclick="minhaLista()">↩ Minha lista</button>
+<button class="minha oculto" onclick="minhaLista()">↩ Minha lista</button>
 </div></div>
 
 <div class="tela oculto" id="tela2">
@@ -56,7 +75,10 @@ footer{padding:26px;text-align:center;opacity:.6;font-size:14px}footer a{color:#
 <div class="anos" id="anos"></div>
 </div>
 
-<section id="res" class="oculto"><h2>Para você</h2><div id="grid"></div>
+<section id="res" class="oculto">
+<form class="busca" onsubmit="buscar();return false"><input id="busca" type="search" enterkeyhint="search" placeholder="Buscar artista…" aria-label="Buscar artista"><button>Buscar</button></form>
+<div class="chips"><button onclick="modo('festa')">🎉 Festa</button><button onclick="modo('jantar')">🍽️ Jantar</button><button onclick="modo('treino')">🏃 Treino</button><button onclick="compartilhar()">↗ Compartilhar</button><button class="minha oculto" onclick="minhaLista()">↩ Minha lista</button></div>
+<h2 id="titulo" style="margin-top:22px">Para você</h2><div id="grid"></div>
 <button class="voltar" onclick="voltar()">← montar outra</button></section>
 <footer>Ouve Aí — curadoria gratuita. Clipes gratuitos via player oficial do YouTube, sempre que possível dos canais dos artistas e gravadoras. <a href="creditos.html">Créditos e informações legais</a></footer>
 
@@ -74,7 +96,7 @@ anos.forEach(a=>{const b=document.createElement('button');b.textContent=a;b.oncl
 
 // Três telas; o botão voltar do celular anda entre elas em vez de sair do site.
 function exibir(id){['tela1','tela2','res'].forEach(x=>el(x).classList.toggle('oculto',x!==id));scrollTo(0,0)}
-function mostrar(id){exibir(id);history.pushState({tela:id},'')}
+function mostrar(id){const nova=el(id).classList.contains('oculto');exibir(id);if(nova)history.pushState({tela:id},'')}
 history.replaceState({tela:'tela1'},'');
 addEventListener('popstate',e=>exibir(e.state?.tela||'tela1'));
 function escolher(t){T=t;mostrar('tela2')}
@@ -88,11 +110,11 @@ function doAno(a,n){
  const nac=l.filter(d=>!d.i),int=l.filter(d=>d.i),r=[];
  while(r.length<n&&(nac.length||int.length)){const usaInt=vezInt?int.length>0:!nac.length;r.push((usaInt?int:nac).shift());vezInt=!usaInt}
  return r}
-function abrir(l){
- lista=l;
- el('grid').innerHTML=l.map((d,i)=>(i&&l[i-1].a===d.a?'':`<h3 class="anohead">${d.a}</h3>`)+linha(d,i)).join('')||'<p>Nenhuma música desse tipo aqui. Volte e tente “Tanto faz”.</p>';
+function abrir(l,{titulo='Para você',porAno=true,toca=true,vazio='Nenhuma música desse tipo aqui. Volte e tente “Tanto faz”.'}={}){
+ lista=l;el('titulo').textContent=titulo;if(toca)el('busca').value='';
+ el('grid').innerHTML=l.map((d,i)=>(!porAno||i&&l[i-1].a===d.a?'':`<h3 class="anohead">${d.a}</h3>`)+linha(d,i)).join('')||`<p>${vazio}</p>`;
  mostrar('res');marcar();
- const f=l.filter(d=>d.y);if(f.length){fila=f;play(0)}}
+ const f=l.filter(d=>d.y);if(toca&&f.length){fila=f;play(0)}}
 function montar(){
  const nasc=+el('nasc').value;
  if(!nasc){alert('Escolha seu ano de nascimento');el('nasc').focus();return}
@@ -103,9 +125,24 @@ function explorar(a){vezInt=false;abrir(doAno(a,15))}
 
 // "Minha lista" guarda só a escolha, neste aparelho; a lista é remontada com os vídeos atuais.
 function salva(){try{const s=JSON.parse(localStorage.getItem('ouveai-lista'));return s&&s.nasc&&s.tipo?s:null}catch{return null}}
-function guardar(s){try{localStorage.setItem('ouveai-lista',JSON.stringify(s))}catch{}el('minha').classList.toggle('oculto',!salva())}
+function guardar(s){try{localStorage.setItem('ouveai-lista',JSON.stringify(s))}catch{}mostrarMinha()}
+function mostrarMinha(){const n=!salva();document.querySelectorAll('.minha').forEach(b=>b.classList.toggle('oculto',n))}
 function minhaLista(){const s=salva();if(!s)return;T=s.tipo;el('nasc').value=s.nasc;montar()}
-el('minha').classList.toggle('oculto',!salva());
+mostrarMinha();
+
+// Festa, Jantar e Treino sorteiam 12, com preferência para o que toca na página.
+function modo(m){
+ const [titulo,de,ate]={festa:['Festa',1990,2025],jantar:['Jantar',1985,2005],treino:['Treino',2005,2025]}[m];
+ const l=D.filter(d=>d.a>=de&&d.a<=ate&&d.p<=10&&passa(d)).map(d=>[Math.random()*(d.y?3:1),d]).sort((x,y)=>y[0]-x[0]).slice(0,12).map(x=>x[1]);
+ abrir(l,{titulo,porAno:false})}
+const simples=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function buscar(){
+ const q=simples(el('busca').value.trim());if(q.length<2)return;el('busca').blur();
+ abrir(D.filter(d=>simples(d.ar).includes(q)),{titulo:'Resultado da busca',toca:false,vazio:'Nenhum artista encontrado com esse nome.'})}
+function compartilhar(){
+ const nasc=el('nasc').value,txt=nasc?`Ouve aí: as músicas de quem nasceu em ${nasc} 🎵`:'Ouve aí: as músicas da sua vida 🎵';
+ if(navigator.share)navigator.share({title:'Ouve Aí',text:txt,url:location.href}).catch(()=>{});
+ else navigator.clipboard.writeText(txt+' '+location.href).then(()=>alert('Link copiado!'),()=>prompt('Copie o link:',location.href))}
 
 function linha(d,i){
  const topo=d.y?`<img loading="lazy" src="https://i.ytimg.com/vi/${d.y}/hqdefault.jpg" alt="">`:'<div class="sem">YouTube ↗</div>';
