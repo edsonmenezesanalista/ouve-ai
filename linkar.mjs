@@ -45,7 +45,7 @@ export function classificar(item, artista, titulo) {
 
 async function buscar(chave, artista, titulo) {
   const params = new URLSearchParams({ part: 'snippet', type: 'video', maxResults: '5',
-    videoEmbeddable: 'true', q: `${artista} ${titulo} official` });
+    videoEmbeddable: 'true', videoSyndicated: 'true', q: `${artista} ${titulo} official` });
   const r = await fetch(`https://www.googleapis.com/youtube/v3/search?${params}`,
     { headers: { 'X-Goog-Api-Key': chave }, signal: AbortSignal.timeout(30000) });
   const corpo = await r.json();

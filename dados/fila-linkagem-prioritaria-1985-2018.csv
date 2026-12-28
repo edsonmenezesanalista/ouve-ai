@@ -21,7 +21,7 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 20,1999,1,Sozinho,Caetano Veloso,MEDIDO,e7utABB3V_A,Caetano Veloso - Topic,linkado
 21,1998,1,Immortality,Céline Dion e Bee Gees,MEDIDO,WdYaGt_sm3Q,CelineDionVEVO,linkado
 22,1997,1,Un-Break My Heart,Toni Braxton,MEDIDO,p2Rch6WvPJE,ToniBraxtonVEVO,linkado
-23,1996,1,Garota Nacional,Skank,MEDIDO,DjPtwYunRq4,SkankVEVO,linkado
+23,1996,1,Garota Nacional,Skank,MEDIDO,X0OjbLKIbcc,SkankVEVO,linkado
 24,1995,1,Take a Bow,Madonna,MEDIDO,-hcbBhLVAGA,Madonna - Topic,linkado
 25,1994,1,Breathe Again,Toni Braxton,MEDIDO,pRFEz2MjZgg,ToniBraxtonVEVO,linkado
 26,1993,1,I Will Always Love You,Whitney Houston,MEDIDO,tP0zj220CbQ,Whitney Houston - Topic,linkado
@@ -32,7 +32,7 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 31,1988,1,Faz Parte do Meu Show,Cazuza,RECONSTRUIDO,nonJx3Q0ZNo,Cazuza - Topic,linkado
 32,1987,1,Livin' on a Prayer,Bon Jovi,RECONSTRUIDO,lDK9QqIzhwk,BonJoviVEVO,linkado
 33,1986,1,Greatest Love of All,Whitney Houston,RECONSTRUIDO,IYzlVDlE72w,whitneyhoustonVEVO,linkado
-34,1985,1,We Are the World,USA for Africa,RECONSTRUIDO,9AjkUyX0rVw,USAforAfricaVEVO,linkado
+34,1985,1,We Are the World,USA for Africa,RECONSTRUIDO,GiRE7LhiXaM,USA For Africa,linkado
 35,2018,2,Vai Malandra,"Anitta, MC Zaac & Maejor feat. Tropkillaz & DJ Yuri Martins",MEDIDO,kDhptBT_-VI,Anitta,linkado
 36,2017,2,Hear Me Now,"Alok, Bruno Martini & Zeeba",MEDIDO,JVpTp8IHdEg,Spinnin' Records,linkado
 37,2016,2,Infiel,Marília Mendonça,MEDIDO,eCyMh-mZ1B0,Marília Mendonça,linkado
@@ -119,7 +119,7 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 118,2003,4,Dilemma,Nelly part. Kelly Rowland,RECONSTRUIDO,8WYHDfJDPDc,NellyVEVO,linkado
 119,2002,4,Festa,Ivete Sangalo,MEDIDO,h2xU3E6kePw,IveteSangaloVEVO,linkado
 120,2001,4,Lady Marmalade,"Christina Aguilera, Lil' Kim, Mýa & Pink",RECONSTRUIDO,RQa7SvVCdZk,CAguileraVEVO,linkado
-121,2000,4,Deixaria Tudo,Leonardo,MEDIDO,pX9WE_qxoao,LeonardoVEVO,linkado
+121,2000,4,Deixaria Tudo,Leonardo,MEDIDO,wBwqIpJJK50,Leonardo,linkado
 122,1999,4,Mina de Fé,Os Morenos,MEDIDO,qlIQzx6l6Og,Os Morenos - Topic,linkado
 123,1998,4,Torn,Natalie Imbruglia,RECONSTRUIDO,VV1XWJN3nJo,natalieimbrugliaVEVO,linkado
 124,1997,4,Depois do Prazer,Só Pra Contrariar,RECONSTRUIDO,xi80KRIqW7Y,SoPraContrariarVEVO,linkado
