@@ -32,8 +32,8 @@ Antes de mexer nos arquivos no PC, rode `git pull`.
 1. Rode `node gerar_site.mjs`: atualiza os dados de `docs/index.html`; as
    músicas com `status_link=linkado` passam a tocar dentro da página.
    Para aprovar uma `revisar`, troque o status para `linkado` na fila.
-   Origem (nacional/internacional) de cada música do site:
-   `dados/classificacao-nacional-internacional.csv` (vale o artista principal).
+   Origem (nacional/internacional, vale o artista principal) e gênero de cada
+   música do site: `dados/classificacao-generos.csv`.
 2. Commit com mensagem `linkagem: lote <data> (<n> músicas)` e push.
 3. Relate: quantas linkaram, quantas foram para revisar, quantas faltam.
 

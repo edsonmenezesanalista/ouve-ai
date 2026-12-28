@@ -1,0 +1,821 @@
+ano,posicao,titulo,artista,origem,genero
+1985,1,We Are the World,USA for Africa,internacional,pop
+1985,2,Dona,Roupa Nova,nacional,pop
+1985,3,Um Dia de Domingo,Gal Costa & Tim Maia,nacional,mpb
+1985,4,Careless Whisper,George Michael,internacional,romantico
+1985,5,Louras Geladas,RPM,nacional,rock
+1985,6,Vitoriosa,Ivan Lins,nacional,mpb
+1985,7,Like a Virgin,Madonna,internacional,pop
+1985,8,Exagerado,Cazuza,nacional,rock
+1985,9,Leva,Tim Maia,nacional,mpb
+1985,10,Sintonia,Tunai,nacional,mpb
+1985,11,Será,Legião Urbana,nacional,rock
+1985,12,I Want to Know What Love Is,Foreigner,internacional,rock
+1985,13,Nós Vamos Invadir Sua Praia,Ultraje a Rigor,nacional,rock
+1985,14,Escrito nas Estrelas,Tetê Espíndola,nacional,mpb
+1985,15,Chuva de Prata,Gal Costa,nacional,mpb
+1985,16,Verde,Leila Pinheiro,nacional,mpb
+1985,17,Sem Pecado e Sem Juízo,Baby Consuelo,nacional,pop
+1985,18,Take On Me,a-ha,internacional,pop
+1985,19,Ainda É Cedo,Legião Urbana,nacional,rock
+1985,20,Santa Fé,Moraes Moreira,nacional,mpb
+1986,1,Greatest Love of All,Whitney Houston,internacional,romantico
+1986,2,Take My Breath Away,Berlin,internacional,romantico
+1986,3,Demais,Verônica Sabino,nacional,romantico
+1986,4,Eduardo e Mônica,Legião Urbana,nacional,rock
+1986,5,Quando Gira o Mundo,Fábio Jr.,nacional,romantico
+1986,6,The Captain of Her Heart,Double,internacional,romantico
+1986,7,Alagados,Os Paralamas do Sucesso,nacional,rock
+1986,8,Sina,Djavan,nacional,mpb
+1986,9,Nikita,Elton John,internacional,romantico
+1986,10,That's What Friends Are For,Dionne Warwick & Friends,internacional,pop
+1986,11,On My Own,Patti LaBelle & Michael McDonald,internacional,romantico
+1986,12,AA UU,Titãs,nacional,rock
+1986,13,Só pro Meu Prazer,Heróis da Resistência,nacional,rock
+1986,14,Words Get in the Way,Miami Sound Machine,internacional,romantico
+1986,15,"Say You, Say Me",Lionel Richie,internacional,romantico
+1986,16,Índios,Legião Urbana,nacional,rock
+1986,17,Perigo,Zizi Possi,nacional,mpb
+1986,18,True Colors,Cyndi Lauper,internacional,pop
+1986,19,Bad Boy,Miami Sound Machine,internacional,pop
+1986,20,Rock Me Amadeus,Falco,internacional,pop
+1987,1,Livin' on a Prayer,Bon Jovi,internacional,rock
+1987,2,Que País É Esse,Legião Urbana,nacional,rock
+1987,3,The Lady in Red,Chris de Burgh,internacional,romantico
+1987,4,Um Certo Alguém,Lulu Santos,nacional,pop
+1987,5,With or Without You,U2,internacional,rock
+1987,6,O Amor e o Poder,Rosana,nacional,romantico
+1987,7,Codinome Beija-Flor,Cazuza,nacional,rock
+1987,8,Always,Atlantic Starr,internacional,romantico
+1987,9,Didn't We Almost Have It All,Whitney Houston,internacional,romantico
+1987,10,I Still Haven't Found What I'm Looking For,U2,internacional,rock
+1987,11,Kátia Flávia,Fausto Fawcett e os Robôs Efêmeros,nacional,rap
+1987,12,Esquece e Vem,Nico Rezende,nacional,pop
+1987,13,Flores em Você,Ira!,nacional,rock
+1987,14,Bad,Michael Jackson,internacional,pop
+1987,15,Don't Dream It's Over,Crowded House,internacional,pop
+1987,16,"Faraó, Divindade do Egito",Olodum,nacional,axe
+1987,17,Descendo o Rio Nilo,Capital Inicial,nacional,rock
+1987,18,Carrie,Europe,internacional,rock
+1987,19,Amanhã É 23,Kid Abelha,nacional,pop
+1987,20,Comida,Titãs,nacional,rock
+1988,1,Faz Parte do Meu Show,Cazuza,nacional,rock
+1988,2,One More Try,George Michael,internacional,romantico
+1988,3,(I've Had) The Time of My Life,Bill Medley & Jennifer Warnes,internacional,pop
+1988,4,Piano in the Dark,Brenda Russell,internacional,romantico
+1988,5,Ideologia,Cazuza,nacional,rock
+1988,6,Sweet Child O' Mine,Guns N' Roses,internacional,rock
+1988,7,She's Like the Wind,Patrick Swayze,internacional,romantico
+1988,8,Mordida de Amor,Yahoo,nacional,pop
+1988,9,Aquarela do Brasil,Gal Costa,nacional,samba
+1988,10,Baby Can I Hold You,Tracy Chapman,internacional,pop
+1988,11,Marvin,Titãs,nacional,rock
+1988,12,Where Do Broken Hearts Go,Whitney Houston,internacional,romantico
+1988,13,Kissing a Fool,George Michael,internacional,romantico
+1988,14,Red Red Wine,UB40,internacional,outro
+1988,15,I've Been in Love Before,Cutting Crew,internacional,pop
+1988,16,Mais uma Vez,Placa Luminosa,nacional,romantico
+1988,17,Tá Combinado,Maria Bethânia,nacional,mpb
+1988,18,Anything for You,Gloria Estefan & Miami Sound Machine,internacional,romantico
+1988,19,Brasil,Gal Costa,nacional,mpb
+1988,20,Todo o Sentimento,Verônica Sabino,nacional,romantico
+1989,1,Bem Que Se Quis,Marisa Monte,nacional,mpb
+1989,2,Deus Te Proteja de Mim,Wando,nacional,romantico
+1989,3,Entre Tapas e Beijos,Leandro & Leonardo,nacional,sertanejo
+1989,4,Don't Wanna Lose You,Gloria Estefan,internacional,romantico
+1989,5,Straight Up,Paula Abdul,internacional,pop
+1989,6,Adelaide,Inimigos do Rei,nacional,rock
+1989,7,Nuvem de Lágrimas,Chitãozinho & Xororó,nacional,sertanejo
+1989,8,When I See You Smile,Bad English,internacional,rock
+1989,9,Adocica,Beto Barbosa,nacional,outro
+1989,10,Eternal Flame,The Bangles,internacional,pop
+1989,11,Tudo Que Se Quer,Emílio Santiago & Verônica Sabino,nacional,mpb
+1989,12,The Living Years,Mike + The Mechanics,internacional,pop
+1989,13,"Baby, I Love Your Way",Will to Power,internacional,pop
+1989,14,O Tempo Não Para,Cazuza,nacional,rock
+1989,15,Tieta,Luiz Caldas,nacional,axe
+1989,16,Lost in Your Eyes,Debbie Gibson,internacional,romantico
+1989,17,No Rancho Fundo,Chitãozinho & Xororó,nacional,sertanejo
+1989,18,Anjo,Yahoo,nacional,pop
+1989,19,Flores,Titãs,nacional,rock
+1989,20,Two Hearts,Phil Collins,internacional,pop
+1990,1,Vision of Love,Mariah Carey,internacional,romantico
+1990,2,Evidências,Chitãozinho & Xororó,nacional,sertanejo
+1990,3,Another Day in Paradise,Phil Collins,internacional,pop
+1990,4,Prefixo de Verão,Banda Mel,nacional,axe
+1990,5,Nothing Compares 2 U,Sinéad O'Connor,internacional,pop
+1990,6,Pense em Mim,Leandro & Leonardo,nacional,sertanejo
+1990,7,The Power,Snap!,internacional,eletronica
+1990,8,Lambada,Kaoma,internacional,outro
+1990,9,Pump Up the Jam,Technotronic feat. Felly,internacional,eletronica
+1990,10,Vogue,Madonna,internacional,pop
+1990,11,How Am I Supposed to Live Without You,Michael Bolton,internacional,romantico
+1990,12,It Must Have Been Love,Roxette,internacional,pop
+1990,13,Hold On,Wilson Phillips,internacional,pop
+1990,14,Aguenta Coração,José Augusto,nacional,romantico
+1990,15,Blaze of Glory,Jon Bon Jovi,internacional,rock
+1990,16,Oh L'Amour,Erasure,internacional,eletronica
+1990,17,Naquela Estação,Adriana Calcanhotto,nacional,mpb
+1990,18,Luar do Sertão,Roberta Miranda,nacional,sertanejo
+1990,19,Quando o Sol Bater na Janela do Seu Quarto,Legião Urbana,nacional,rock
+1990,20,Love Will Lead You Back,Taylor Dayne,internacional,romantico
+1991,1,(Everything I Do) I Do It for You,Bryan Adams,internacional,romantico
+1991,2,More Than Words,Extreme,internacional,rock
+1991,3,É o Amor,Zezé Di Camargo & Luciano,nacional,sertanejo
+1991,4,Noite Preta,Vange Leonel,nacional,rock
+1991,5,Rush Rush,Paula Abdul,internacional,pop
+1991,6,Gonna Make You Sweat (Everybody Dance Now),C+C Music Factory,internacional,eletronica
+1991,7,Emotions,Mariah Carey,internacional,pop
+1991,8,Swing da Cor,Daniela Mercury,nacional,axe
+1991,9,Beija Eu,Marisa Monte,nacional,mpb
+1991,10,I've Been Thinking About You,Londonbeat,internacional,pop
+1991,11,Get Here,Oleta Adams,internacional,romantico
+1991,12,W/Brasil (Chama o Síndico),Jorge Benjor,nacional,mpb
+1991,13,Sadeness (Part I),Enigma,internacional,eletronica
+1991,14,Suga Suga,João Penca e Seus Miquinhos Amestrados,nacional,rock
+1991,15,Where Does My Heart Beat Now,Céline Dion,internacional,romantico
+1991,16,Grand Hotel,Kid Abelha,nacional,pop
+1991,17,The First Time,Surface,internacional,romantico
+1991,18,It Ain't Over 'til It's Over,Lenny Kravitz,internacional,rock
+1991,19,Paz na Cama,Leandro & Leonardo,nacional,sertanejo
+1991,20,I Don't Wanna Cry,Mariah Carey,internacional,romantico
+1992,1,The One,Elton John,internacional,romantico
+1992,2,End of the Road,Boyz II Men,internacional,romantico
+1992,3,O Canto da Cidade,Daniela Mercury,nacional,axe
+1992,4,Save the Best for Last,Vanessa Williams,internacional,romantico
+1992,5,Don't Let the Sun Go Down on Me,George Michael e Elton John,internacional,romantico
+1992,6,Cigana,Raça Negra,nacional,pagode
+1992,7,Just Another Day,Jon Secada,internacional,pop
+1992,8,Cabecinha no Ombro,Fagner e Roberta Miranda,nacional,sertanejo
+1992,9,I'm Too Sexy,Right Said Fred,internacional,pop
+1992,10,Olha Amor,Gian & Giovani,nacional,sertanejo
+1992,11,Caruso,Lucio Dalla,internacional,romantico
+1992,12,Brincar de Ser Feliz,Chitãozinho & Xororó,nacional,sertanejo
+1992,13,Temporal do Amor,Leandro & Leonardo,nacional,sertanejo
+1992,14,Tears in Heaven,Eric Clapton,internacional,rock
+1992,15,If You Asked Me To,Céline Dion,internacional,romantico
+1992,16,Black or White,Michael Jackson,internacional,pop
+1992,17,Barracos (Escombros),Banda Beijo,nacional,axe
+1992,18,All Together Now,The Farm,internacional,rock
+1992,19,Please Don't Go,Double You,internacional,eletronica
+1992,20,Finally,CeCe Peniston,internacional,eletronica
+1993,1,I Will Always Love You,Whitney Houston,internacional,romantico
+1993,2,Que Se Chama Amor,Só Pra Contrariar,nacional,pagode
+1993,3,Dreamlover,Mariah Carey,internacional,pop
+1993,4,Tô Legal,Grupo Raça,nacional,pagode
+1993,5,What's Up?,4 Non Blondes,internacional,rock
+1993,6,Lôraburra,"Gabriel, o Pensador",nacional,rap
+1993,7,All That She Wants,Ace of Base,internacional,pop
+1993,8,Rhythm Is a Dancer,Snap!,internacional,eletronica
+1993,9,Palavras (Words),Chitãozinho & Xororó e Bee Gees,nacional,sertanejo
+1993,10,O Mais Belo dos Belos (A Verdade do Ilê),Daniela Mercury,nacional,axe
+1993,11,Faz Mais uma Vez Comigo,Zezé Di Camargo & Luciano,nacional,sertanejo
+1993,12,Ordinary World,Duran Duran,internacional,pop
+1993,13,Olhos Vermelhos,Negritude Júnior,nacional,pagode
+1993,14,Easy,Faith No More,internacional,rock
+1993,15,Fera Ferida,Maria Bethânia,nacional,mpb
+1993,16,Informer,Snow,internacional,rap
+1993,17,Mexe Mexe,Leandro & Leonardo,nacional,sertanejo
+1993,18,A Whole New World (Aladdin's Theme),Peabo Bryson e Regina Belle,internacional,romantico
+1993,19,Whoomp! (There It Is),Tag Team,internacional,rap
+1993,20,Angel,Jon Secada,internacional,romantico
+1994,1,Breathe Again,Toni Braxton,internacional,romantico
+1994,2,I'll Make Love to You,Boyz II Men,internacional,romantico
+1994,3,The Sign,Ace of Base,internacional,pop
+1994,4,Linger,The Cranberries,internacional,rock
+1994,5,Eu Só Penso em Você,Zezé Di Camargo & Luciano,nacional,sertanejo
+1994,6,Hero,Mariah Carey,internacional,romantico
+1994,7,Cartão Postal,Olodum,nacional,axe
+1994,8,Essa Tal Liberdade,Só Pra Contrariar,nacional,pagode
+1994,9,I Swear,All-4-One,internacional,romantico
+1994,10,Without You,Mariah Carey,internacional,romantico
+1994,11,Onde Você Mora,Cidade Negra,nacional,outro
+1994,12,Música de Rua,Daniela Mercury,nacional,axe
+1994,13,Solidão que Nada,Kid Abelha,nacional,pop
+1994,14,All I Wanna Do,Sheryl Crow,internacional,pop
+1994,15,Eu e Ela,Grupo Raça,nacional,pagode
+1994,16,All for Love,"Bryan Adams, Rod Stewart e Sting",internacional,romantico
+1994,17,Bump n' Grind,R. Kelly,internacional,romantico
+1994,18,Menina,Netinho,nacional,axe
+1994,19,Requebra,Olodum,nacional,axe
+1994,20,Conto de Fadas,Negritude Júnior,nacional,pagode
+1995,1,Take a Bow,Madonna,internacional,romantico
+1995,2,Vira-Vira,Mamonas Assassinas,nacional,rock
+1995,3,Pelados em Santos,Mamonas Assassinas,nacional,rock
+1995,4,Have You Ever Really Loved a Woman?,Bryan Adams,internacional,romantico
+1995,5,Kiss from a Rose,Seal,internacional,pop
+1995,6,Eu Me Amarrei,João Paulo & Daniel,nacional,sertanejo
+1995,7,Lá Vem o Negão,Cravo e Canella,nacional,pagode
+1995,8,Catedral,Zélia Duncan,nacional,mpb
+1995,9,Na Boquinha da Garrafa,Companhia do Pagode,nacional,pagode
+1995,10,Fantasy,Mariah Carey,internacional,pop
+1995,11,Xô Satanás,Asa de Águia,nacional,axe
+1995,12,O que é que a Gente Não Faz por Amor,Gian & Giovani,nacional,sertanejo
+1995,13,Foi a Primeira Vez,Zezé Di Camargo & Luciano,nacional,sertanejo
+1995,14,Back for Good,Take That,internacional,pop
+1995,15,You Gotta Be,Des'ree,internacional,pop
+1995,16,Pacato Cidadão,Skank,nacional,rock
+1995,17,Creep,TLC,internacional,pop
+1995,18,The Rhythm of the Night,Corona,internacional,eletronica
+1995,19,Run Away,Real McCoy,internacional,eletronica
+1995,20,You Are Not Alone,Michael Jackson,internacional,romantico
+1996,1,Garota Nacional,Skank,nacional,rock
+1996,2,Change the World,Eric Clapton,internacional,pop
+1996,3,Estou Apaixonado (Estoy Enamorado),João Paulo & Daniel,nacional,sertanejo
+1996,4,Macarena (Bayside Boys Mix),Los del Río,internacional,pop
+1996,5,One Sweet Day,Mariah Carey e Boyz II Men,internacional,romantico
+1996,6,Sem Medo de Ser Feliz,Zezé Di Camargo & Luciano,nacional,sertanejo
+1996,7,Recado a Minha Amada,Katinguelê,nacional,pagode
+1996,8,You Learn,Alanis Morissette,internacional,rock
+1996,9,À Primeira Vista,Daniela Mercury,nacional,mpb
+1996,10,Eu Juro (I Swear),Leandro & Leonardo,nacional,sertanejo
+1996,11,Killing Me Softly,Fugees,internacional,rap
+1996,12,Jesus to a Child,George Michael,internacional,romantico
+1996,13,One of Us,Joan Osborne,internacional,pop
+1996,14,Indiferença,Zezé Di Camargo & Luciano,nacional,sertanejo
+1996,15,É o Tchan (Pot-Pourri),Gera Samba,nacional,axe
+1996,16,Wonderwall,Oasis,internacional,rock
+1996,17,Beleza Rara,Banda Eva,nacional,axe
+1996,18,Missing,Everything but the Girl,internacional,eletronica
+1996,19,Because You Loved Me,Céline Dion,internacional,romantico
+1996,20,Dança da Cordinha,É o Tchan,nacional,axe
+1997,1,Un-Break My Heart,Toni Braxton,internacional,romantico
+1997,2,Palpite,Vanessa Rangel,nacional,mpb
+1997,3,Lovefool,The Cardigans,internacional,pop
+1997,4,Depois do Prazer,Só Pra Contrariar,nacional,pagode
+1997,5,2 Become 1,Spice Girls,internacional,pop
+1997,6,Ralando o Tchan (A Dança do Ventre),É o Tchan,nacional,axe
+1997,7,Men in Black,Will Smith,internacional,rap
+1997,8,Toma Juízo,Zezé Di Camargo & Luciano,nacional,sertanejo
+1997,9,Vem Nhanha,Boquinha da Garrafa,nacional,axe
+1997,10,Eu Busco uma Estrela,Gian & Giovani,nacional,sertanejo
+1997,11,Don't Speak,No Doubt,internacional,rock
+1997,12,Hard to Say I'm Sorry,Az Yet feat. Peter Cetera,internacional,romantico
+1997,13,Conquista,Claudinho & Buchecha,nacional,funk
+1997,14,Mundo dos Sonhos,Katinguelê,nacional,pagode
+1997,15,I Don't Want To,Toni Braxton,internacional,romantico
+1997,16,Something About the Way You Look Tonight,Elton John,internacional,romantico
+1997,17,2345meia78,"Gabriel, o Pensador",nacional,rap
+1997,18,Meu Coração Só Quer Chorar,Zezé Di Camargo & Luciano,nacional,sertanejo
+1997,19,Wannabe,Spice Girls,internacional,pop
+1997,20,Milla,Netinho,nacional,axe
+1998,1,Immortality,Céline Dion e Bee Gees,internacional,romantico
+1998,2,Cada Volta é um Recomeço,Zezé Di Camargo & Luciano,nacional,sertanejo
+1998,3,Liberar Geral,Terra Samba,nacional,axe
+1998,4,Torn,Natalie Imbruglia,internacional,pop
+1998,5,Adia,Sarah McLachlan,internacional,pop
+1998,6,Truly Madly Deeply,Savage Garden,internacional,romantico
+1998,7,You're Still the One,Shania Twain,internacional,romantico
+1998,8,Cachimbo da Paz,"Gabriel, o Pensador",nacional,rap
+1998,9,Mineirinho,Só Pra Contrariar,nacional,pagode
+1998,10,My Heart Will Go On,Céline Dion,internacional,romantico
+1998,11,Too Much,Spice Girls,internacional,pop
+1998,12,Quando é Amor,Só Pra Contrariar,nacional,pagode
+1998,13,É Preciso Saber Viver,Titãs,nacional,rock
+1998,14,Mal Acostumado,Ara Ketu,nacional,axe
+1998,15,Inaraí,Katinguelê,nacional,pagode
+1998,16,Inesquecível,Sandy & Junior,nacional,pop
+1998,17,Faixa Amarela,Zeca Pagodinho,nacional,samba
+1998,18,Cartão Postal,Exaltasamba,nacional,pagode
+1998,19,Quit Playing Games (with My Heart),Backstreet Boys,internacional,pop
+1998,20,Vem Meu Amor,Banda Eva,nacional,axe
+1999,1,Sozinho,Caetano Veloso,nacional,mpb
+1999,2,Nunca Vou Deixar Você,Karametade,nacional,pagode
+1999,3,I Want It That Way,Backstreet Boys,internacional,pop
+1999,4,Mina de Fé,Os Morenos,nacional,pagode
+1999,5,Deus Me Livre,Raça Negra,nacional,pagode
+1999,6,Quando a Gente Ama,Os Travessos,nacional,pagode
+1999,7,Bem Querer,Maurício Manieri,nacional,romantico
+1999,8,Sai da Minha Aba,Só Pra Contrariar,nacional,pagode
+1999,9,O Vento,Jota Quest,nacional,pop
+1999,10,Tô Fazendo Falta,Joanna,nacional,romantico
+1999,11,Pare,Zezé Di Camargo & Luciano,nacional,sertanejo
+1999,12,Interfone,Só Pra Contrariar,nacional,pagode
+1999,13,Xereta,Claudinho & Buchecha,nacional,funk
+1999,14,Indecisão,Netinho,nacional,axe
+1999,15,Dois Corações e uma História,Zezé Di Camargo & Luciano,nacional,sertanejo
+1999,16,120... 150... 200 Km por Hora,Leonardo,nacional,sertanejo
+1999,17,Machuca Demais,Só Pra Contrariar,nacional,pagode
+1999,18,Imortal,Sandy & Junior,nacional,pop
+1999,19,Mentira que Virou Paixão,Leonardo,nacional,sertanejo
+1999,20,Não Foi à Toa,Soweto,nacional,pagode
+2000,1,Se Eu Não Te Amasse Tanto Assim,Ivete Sangalo,nacional,romantico
+2000,2,A Dor Desse Amor,KLB,nacional,romantico
+2000,3,Tô Te Filmando,Os Travessos,nacional,pagode
+2000,4,Deixaria Tudo,Leonardo,nacional,sertanejo
+2000,5,Pensando em Você,Maurício Manieri,nacional,romantico
+2000,6,Alô,Chitãozinho & Xororó,nacional,sertanejo
+2000,7,Anna Júlia,Los Hermanos,nacional,rock
+2000,8,Morango do Nordeste,Karametade,nacional,pagode
+2000,9,Perdi Você,Twister,nacional,pop
+2000,10,Back at One,Brian McKnight part. Ivete Sangalo,internacional,romantico
+2000,11,Amor I Love You,Marisa Monte,nacional,mpb
+2000,12,Smooth,Santana part. Rob Thomas,internacional,rock
+2000,13,Papo de Jacaré,P.O. Box,nacional,pop
+2000,14,Minha Alma (A Paz Que Eu Não Quero),O Rappa,nacional,rock
+2000,15,A Lenda,Sandy & Junior,nacional,pop
+2000,16,Fácil,Jota Quest,nacional,pop
+2000,17,Natasha,Capital Inicial,nacional,rock
+2000,18,Music,Madonna,internacional,eletronica
+2000,19,Shape of My Heart,Backstreet Boys,internacional,pop
+2000,20,Oops!... I Did It Again,Britney Spears,internacional,pop
+2001,1,Quem de Nós Dois,Ana Carolina,nacional,mpb
+2001,2,Thank You,Dido,internacional,pop
+2001,3,Malandragem,Cássia Eller,nacional,rock
+2001,4,Lady Marmalade,"Christina Aguilera, Lil' Kim, Mýa & Pink",internacional,pop
+2001,5,Love by Grace,Lara Fabian,internacional,romantico
+2001,6,Acima do Sol,Skank,nacional,rock
+2001,7,It Wasn't Me,Shaggy part. Rikrok,internacional,pop
+2001,8,Por Te Amar Assim,Marlon & Maicon,nacional,sertanejo
+2001,9,I'm Like a Bird,Nelly Furtado,internacional,pop
+2001,10,Vou Te Procurar,Os Travessos,nacional,pagode
+2001,11,O Amor Faz,Sandy & Junior,nacional,pop
+2001,12,Cerol na Mão,Bonde do Tigrão,nacional,funk
+2001,13,Xote dos Milagres,Falamansa,nacional,forro
+2001,14,Rindo à Toa,Falamansa,nacional,forro
+2001,15,Quando Você Passa (Turuturu),Sandy & Junior,nacional,pop
+2001,16,Bug Bug Bye Bye,Ivete Sangalo,nacional,axe
+2001,17,Usted Se Me Llevó la Vida,Alexandre Pires,nacional,romantico
+2001,18,Deixa Acontecer,Grupo Revelação,nacional,pagode
+2001,19,Ela É Bamba,Ana Carolina,nacional,mpb
+2001,20,Balada do Amor Inabalável,Skank,nacional,rock
+2002,1,Carla,LS Jack,nacional,pop
+2002,2,Toque de Mágica,Pedro & Thiago,nacional,sertanejo
+2002,3,Epitáfio,Titãs,nacional,rock
+2002,4,Festa,Ivete Sangalo,nacional,axe
+2002,5,Tanta Saudade (Heaven Came Down),Wanessa Camargo,nacional,pop
+2002,6,Love Never Fails,Sandy & Junior,nacional,pop
+2002,7,Deixa a Vida Me Levar,Zeca Pagodinho,nacional,samba
+2002,8,Distância,Os Travessos,nacional,pagode
+2002,9,All for Love,Michael Bolton,internacional,romantico
+2002,10,Baba,Kelly Key,nacional,pop
+2002,11,Já Sei Namorar,Tribalistas,nacional,mpb
+2002,12,Ragatanga (Asereje),Rouge,nacional,pop
+2002,13,Asereje,Las Ketchup,internacional,pop
+2002,14,Anjo,Kelly Key,nacional,pop
+2002,15,Não Dá pra Não Pensar,Sandy & Junior,nacional,pop
+2002,16,Colo de Menina,Rastapé,nacional,forro
+2002,17,Oh Chuva,Falamansa,nacional,forro
+2002,18,Só Por Uma Noite,Charlie Brown Jr.,nacional,rock
+2002,19,Não Sei Viver Sem Ter Você,CPM 22,nacional,rock
+2002,20,Quando o Sol Se For,Detonautas Roque Clube,nacional,rock
+2003,1,Velha Infância,Tribalistas,nacional,mpb
+2003,2,Tô Nem Aí,Luka,nacional,pop
+2003,3,Mais Uma Vez,Renato Russo,nacional,rock
+2003,4,Dilemma,Nelly part. Kelly Rowland,internacional,rap
+2003,5,Dois Rios,Skank,nacional,rock
+2003,6,Amor Maior,Jota Quest,nacional,pop
+2003,7,Ligação Urbana,Bruno & Marrone,nacional,sertanejo
+2003,8,Sexed Up,Robbie Williams,internacional,pop
+2003,9,I Want You,Thalía part. Fat Joe,internacional,pop
+2003,10,Pra Mudar Minha Vida,Zezé Di Camargo & Luciano,nacional,sertanejo
+2003,11,Passe em Casa,Tribalistas,nacional,mpb
+2003,12,Cara Valente,Maria Rita,nacional,samba
+2003,13,Máscara,Pitty,nacional,rock
+2003,14,Admirável Chip Novo,Pitty,nacional,rock
+2003,15,"Papo Reto (Prazer é Sexo, o Resto é Negócio)",Charlie Brown Jr.,nacional,rock
+2003,16,Não Olhe pra Trás,Capital Inicial,nacional,rock
+2003,17,Outro Lugar,Detonautas Roque Clube,nacional,rock
+2003,18,O Vencedor,Los Hermanos,nacional,rock
+2003,19,Rodo Cotidiano,O Rappa,nacional,rock
+2003,20,Eguinha Pocotó,MC Serginho,nacional,funk
+2004,1,Nosso Amor é Ouro,Zezé Di Camargo & Luciano,nacional,sertanejo
+2004,2,Flor do Reggae,Ivete Sangalo,nacional,axe
+2004,3,Vou Deixar,Skank,nacional,rock
+2004,4,Você Me Vira a Cabeça (Me Tira do Sério),Alcione,nacional,samba
+2004,5,Deixa,Bruno & Marrone,nacional,sertanejo
+2004,6,Pra Sempre,Zezé Di Camargo & Luciano,nacional,sertanejo
+2004,7,Porta Aberta,Luka,nacional,pop
+2004,8,Quer Casar Comigo?,Netinho de Paula,nacional,pagode
+2004,9,Encostar na Tua,Ana Carolina,nacional,mpb
+2004,10,Fantasias,Leonardo,nacional,sertanejo
+2004,11,Sorte Grande (Poeira),Ivete Sangalo,nacional,axe
+2004,12,Equalize,Pitty,nacional,rock
+2004,13,Hey Ya!,Outkast,internacional,rap
+2004,14,Shut Up,The Black Eyed Peas,internacional,rap
+2004,15,Amanhã Não Se Sabe,LS Jack,nacional,pop
+2004,16,Faz Tempo,Ivete Sangalo,nacional,axe
+2004,17,Toxic,Britney Spears,internacional,pop
+2004,18,Yeah!,Usher part. Lil Jon & Ludacris,internacional,pop
+2004,19,This Love,Maroon 5,internacional,pop
+2004,20,Numb,Linkin Park,internacional,rock
+2005,1,Fui Eu,Zezé Di Camargo & Luciano,nacional,sertanejo
+2005,2,Você Sempre Será,Marjorie Estiano,nacional,pop
+2005,3,Coração,Rapazolla,nacional,axe
+2005,4,Vamos Fugir,Skank,nacional,rock
+2005,5,Os Amantes,Daniel,nacional,sertanejo
+2005,6,Festa no Apê,Latino,nacional,pop
+2005,7,É Amor Demais,Edson & Hudson,nacional,sertanejo
+2005,8,Choram as Rosas,Bruno & Marrone,nacional,sertanejo
+2005,9,Quer Casar Comigo?,Bruno & Marrone,nacional,sertanejo
+2005,10,A Volta,Roberto Carlos,nacional,romantico
+2005,11,Cadê Meu Amor?,Zeca Pagodinho,nacional,samba
+2005,12,Um Minuto para o Fim do Mundo,CPM 22,nacional,rock
+2005,13,Eu Quero Sempre Mais,Ira! part. Pitty,nacional,rock
+2005,14,Home,Michael Bublé,internacional,romantico
+2005,15,Sinônimos,Chitãozinho & Xororó,nacional,sertanejo
+2005,16,Inevitável,Bruno & Marrone,nacional,sertanejo
+2005,17,Lonely,Akon,internacional,pop
+2005,18,Me Olha nos Olhos,Sorriso Maroto,nacional,pagode
+2005,19,Céu da Boca,Ivete Sangalo,nacional,axe
+2005,20,Candy Shop,50 Cent,internacional,rap
+2006,1,Because of You,Kelly Clarkson,internacional,pop
+2006,2,You're Beautiful,James Blunt,internacional,pop
+2006,3,Don't Cha,The Pussycat Dolls part. Busta Rhymes,internacional,pop
+2006,4,O Sol,Jota Quest,nacional,rock
+2006,5,É Isso Aí,Ana Carolina & Seu Jorge,nacional,mpb
+2006,6,Me Namora,Edu Ribeiro,nacional,outro
+2006,7,"Ai, Ai, Ai",Vanessa da Mata,nacional,mpb
+2006,8,Hips Don't Lie,Shakira part. Wyclef Jean,internacional,pop
+2006,9,"Se Ela Dança, Eu Danço",MC Leozinho,nacional,funk
+2006,10,Não Resisto a Nós Dois,Wanessa Camargo,nacional,pop
+2006,11,Quando a Chuva Passar,Ivete Sangalo,nacional,romantico
+2006,12,Desenho de Deus,Armandinho,nacional,outro
+2006,13,So Sick,Ne-Yo,internacional,pop
+2006,14,Bad Day,Daniel Powter,internacional,pop
+2006,15,Hung Up,Madonna,internacional,pop
+2006,16,SOS,Rihanna,internacional,pop
+2006,17,Temperature,Sean Paul,internacional,outro
+2006,18,Promiscuous,Nelly Furtado part. Timbaland,internacional,pop
+2006,19,SexyBack,Justin Timberlake,internacional,pop
+2006,20,London Bridge,Fergie,internacional,pop
+2007,1,Big Girls Don't Cry,Fergie,internacional,pop
+2007,2,Don't Matter,Akon,internacional,pop
+2007,3,Deixo,Ivete Sangalo,nacional,romantico
+2007,4,Eu Sei,Papas da Língua,nacional,rock
+2007,5,Natiruts Reggae Power,Natiruts,nacional,outro
+2007,6,Razões e Emoções,NX Zero,nacional,rock
+2007,7,Too Little Too Late,JoJo,internacional,pop
+2007,8,Irreplaceable,Beyoncé,internacional,pop
+2007,9,Beautiful Liar,Beyoncé & Shakira,internacional,pop
+2007,10,Umbrella,Rihanna part. Jay-Z,internacional,pop
+2007,11,Boa Sorte / Good Luck,Vanessa da Mata part. Ben Harper,nacional,mpb
+2007,12,Livre pra Voar,Exaltasamba,nacional,pagode
+2007,13,Depois do Amor,Perlla part. Belo,nacional,funk
+2007,14,Beautiful Girls,Sean Kingston,internacional,pop
+2007,15,Olha Eu Aí,Zezé Di Camargo & Luciano,nacional,sertanejo
+2007,16,Lua Cheia / Fica Doida,Papas da Língua,nacional,rock
+2007,17,Intriga da Oposição,Belo,nacional,pagode
+2007,18,Futuro Prometido,Sorriso Maroto,nacional,pagode
+2007,19,Say It Right,Nelly Furtado,internacional,pop
+2007,20,Sem Radar,Jeito Moleque,nacional,pagode
+2008,1,Boa Sorte / Good Luck,Vanessa da Mata part. Ben Harper,nacional,mpb
+2008,2,Don't Stop the Music,Rihanna,internacional,pop
+2008,3,No One,Alicia Keys,internacional,pop
+2008,4,With You,Chris Brown,internacional,pop
+2008,5,1 Minuto,D'Black part. Negra Li,nacional,rap
+2008,6,Tem Que Ser Você,Victor & Leo,nacional,sertanejo
+2008,7,Mina do Condomínio,Seu Jorge,nacional,mpb
+2008,8,Same Mistake,James Blunt,internacional,pop
+2008,9,Kiss Kiss,Chris Brown part. T-Pain,internacional,pop
+2008,10,Extravasa,Claudia Leitte,nacional,axe
+2008,11,Clumsy,Fergie,internacional,pop
+2008,12,Low,Flo Rida part. T-Pain,internacional,rap
+2008,13,Bubbly,Colbie Caillat,internacional,pop
+2008,14,Hate That I Love You,Rihanna part. Ne-Yo,internacional,pop
+2008,15,Abrázame,Wanessa Camargo & Camila,nacional,romantico
+2008,16,Forever,Chris Brown,internacional,pop
+2008,17,Disturbia,Rihanna,internacional,pop
+2008,18,Viva la Vida,Coldplay,internacional,rock
+2008,19,I Kissed a Girl,Katy Perry,internacional,pop
+2008,20,Single Ladies (Put a Ring on It),Beyoncé,internacional,pop
+2009,1,Halo,Beyoncé,internacional,pop
+2009,2,"Chora, Me Liga",João Bosco & Vinícius,nacional,sertanejo
+2009,3,Mad,Ne-Yo,internacional,pop
+2009,4,If I Were a Boy,Beyoncé,internacional,pop
+2009,5,Versos Simples,Chimarruts,nacional,outro
+2009,6,Borboletas,Victor & Leo,nacional,sertanejo
+2009,7,I'm Yours,Jason Mraz,internacional,pop
+2009,8,Faz um Milagre em Mim,Regis Danese,nacional,outro
+2009,9,Sutilmente,Skank,nacional,rock
+2009,10,Vem Andar Comigo,Jota Quest,nacional,rock
+2009,11,Agenda,Belo & Ornella Di Santis,nacional,pagode
+2009,12,Deus e Eu no Sertão,Victor & Leo,nacional,sertanejo
+2009,13,Circus,Britney Spears,internacional,pop
+2009,14,Não Tente Me Impedir,Bruno & Marrone,nacional,sertanejo
+2009,15,Meteoro,Luan Santana,nacional,sertanejo
+2009,16,Bala de Prata,Fernando & Sorocaba,nacional,sertanejo
+2009,17,Você de Volta,Maria Cecília & Rodolfo,nacional,sertanejo
+2009,18,"Ei, Psiu! Beijo Me Liga",Michel Teló,nacional,sertanejo
+2009,19,Beijar na Boca,Claudia Leitte,nacional,axe
+2009,20,Cadê Dalila,Ivete Sangalo,nacional,axe
+2010,1,I Want to Know What Love Is,Mariah Carey,internacional,pop
+2010,2,Stereo Love,Edward Maya & Vika Jigulina,internacional,eletronica
+2010,3,Empire State of Mind,Jay-Z feat. Alicia Keys,internacional,rap
+2010,4,TiK ToK,Kesha,internacional,pop
+2010,5,Fugidinha,Michel Teló,nacional,sertanejo
+2010,6,Tapa na Cara,Zezé Di Camargo & Luciano,nacional,sertanejo
+2010,7,Amo Noite e Dia,Jorge & Mateus,nacional,sertanejo
+2010,8,Adrenalina,Luan Santana,nacional,sertanejo
+2010,9,I Gotta Feeling,Black Eyed Peas,internacional,pop
+2010,10,Rebolation,Parangolé,nacional,axe
+2010,11,Madri,Fernando & Sorocaba,nacional,sertanejo
+2010,12,Baby,Justin Bieber feat. Ludacris,internacional,pop
+2010,13,Waka Waka (This Time for Africa),Shakira,internacional,pop
+2010,14,Alejandro,Lady Gaga,internacional,pop
+2010,15,Bad Romance,Lady Gaga,internacional,pop
+2010,16,Tá Vendo Aquela Lua,Exaltasamba,nacional,pagode
+2010,17,Meteoro,Luan Santana,nacional,sertanejo
+2010,18,Só Rezo,NX Zero,nacional,rock
+2010,19,Love the Way You Lie,Eminem feat. Rihanna,internacional,rap
+2010,20,California Gurls,Katy Perry feat. Snoop Dogg,internacional,pop
+2011,1,Pra Você,Paula Fernandes,nacional,sertanejo
+2011,2,Amar Não É Pecado,Luan Santana,nacional,sertanejo
+2011,3,Talking to the Moon,Bruno Mars,internacional,pop
+2011,4,Mentes Tão Bem,Zezé Di Camargo & Luciano,nacional,sertanejo
+2011,5,Ai Se Eu Te Pego,Michel Teló,nacional,sertanejo
+2011,6,Não Precisa,Paula Fernandes feat. Victor & Leo,nacional,sertanejo
+2011,7,Água de Oceano,Victor & Leo,nacional,sertanejo
+2011,8,Balada,Gusttavo Lima,nacional,sertanejo
+2011,9,Um Beijo,Luan Santana,nacional,sertanejo
+2011,10,As Lembranças Vão na Mala,Luan Santana,nacional,sertanejo
+2011,11,Danza Kuduro,Don Omar & Lucenzo,internacional,outro
+2011,12,Rolling in the Deep,Adele,internacional,pop
+2011,13,Moves Like Jagger,Maroon 5 feat. Christina Aguilera,internacional,pop
+2011,14,Party Rock Anthem,LMFAO feat. Lauren Bennett & GoonRock,internacional,eletronica
+2011,15,Price Tag,Jessie J feat. B.o.B,internacional,pop
+2011,16,On the Floor,Jennifer Lopez feat. Pitbull,internacional,pop
+2011,17,Born This Way,Lady Gaga,internacional,pop
+2011,18,E.T.,Katy Perry feat. Kanye West,internacional,pop
+2011,19,Grenade,Bruno Mars,internacional,pop
+2011,20,Just the Way You Are,Bruno Mars,internacional,pop
+2012,1,Humilde Residência,Michel Teló,nacional,sertanejo
+2012,2,Assim Você Mata o Papai,Sorriso Maroto,nacional,pagode
+2012,3,Set Fire to the Rain,Adele,internacional,pop
+2012,4,Camaro Amarelo,Munhoz & Mariano,nacional,sertanejo
+2012,5,Someone Like You,Adele,internacional,pop
+2012,6,Já Não Sei Mais Nada,Bruno & Marrone,nacional,sertanejo
+2012,7,Paradise,Coldplay,internacional,rock
+2012,8,Te Vivo,Luan Santana,nacional,sertanejo
+2012,9,Gangnam Style,PSY,internacional,pop
+2012,10,"Eu Quero Tchu, Eu Quero Tcha",João Lucas & Marcelo,nacional,sertanejo
+2012,11,Gatinha Assanhada,Gusttavo Lima,nacional,sertanejo
+2012,12,Você de Mim Não Sai,Luan Santana,nacional,sertanejo
+2012,13,Fiorino,Gabriel Gava,nacional,sertanejo
+2012,14,Plaquê de 100,MC Guimê,nacional,funk
+2012,15,Onde Eu Chego Paro Tudo,MC Boy do Charmes,nacional,funk
+2012,16,Call Me Maybe,Carly Rae Jepsen,internacional,pop
+2012,17,Somebody That I Used to Know,Gotye feat. Kimbra,internacional,pop
+2012,18,We Found Love,Rihanna feat. Calvin Harris,internacional,eletronica
+2012,19,Starships,Nicki Minaj,internacional,pop
+2012,20,Titanium,David Guetta feat. Sia,internacional,eletronica
+2013,1,Vidro Fumê,Bruno & Marrone,nacional,sertanejo
+2013,2,Te Esperando,Luan Santana,nacional,sertanejo
+2013,3,Show das Poderosas,Anitta,nacional,funk
+2013,4,Vagalumes,Pollo & Ivo Mozart,nacional,rap
+2013,5,Amor de Chocolate,Naldo Benny,nacional,funk
+2013,6,Don't You Worry Child,Swedish House Mafia feat. John Martin,internacional,eletronica
+2013,7,Amiga da Minha Irmã,Michel Teló,nacional,sertanejo
+2013,8,Ah Lelek Lek Lek Lek,MC Federado e os Leleques,nacional,funk
+2013,9,Na Pista Eu Arraso,MC Guimê,nacional,funk
+2013,10,O Bonde Passou,MC Gui,nacional,funk
+2013,11,Girl on Fire,Alicia Keys feat. Nicki Minaj,internacional,pop
+2013,12,When I Was Your Man,Bruno Mars,internacional,pop
+2013,13,Get Lucky,Daft Punk feat. Pharrell Williams,internacional,pop
+2013,14,Blurred Lines,Robin Thicke feat. T.I. & Pharrell Williams,internacional,pop
+2013,15,Wake Me Up,Avicii feat. Aloe Blacc,internacional,eletronica
+2013,16,Royals,Lorde,internacional,pop
+2013,17,Roar,Katy Perry,internacional,pop
+2013,18,Wrecking Ball,Miley Cyrus,internacional,pop
+2013,19,93 Million Miles,Jason Mraz,internacional,pop
+2013,20,Sogrão Caprichou,Luan Santana,nacional,sertanejo
+2014,1,Domingo de Manhã,Marcos & Belutti,nacional,sertanejo
+2014,2,Cê Topa,Luan Santana,nacional,sertanejo
+2014,3,Os 10 Mandamentos do Amor,Eduardo Costa,nacional,sertanejo
+2014,4,O Tempo Não Apaga,Victor & Leo,nacional,sertanejo
+2014,5,Mozão,Lucas Lucco,nacional,sertanejo
+2014,6,Happy,Pharrell Williams,internacional,pop
+2014,7,Lepo Lepo,Psirico,nacional,axe
+2014,8,Beijinho no Ombro,Valesca Popozuda,nacional,funk
+2014,9,País do Futebol,MC Guimê feat. Emicida,nacional,funk
+2014,10,Zen,Anitta,nacional,pop
+2014,11,Dark Horse,Katy Perry feat. Juicy J,internacional,pop
+2014,12,All of Me,John Legend,internacional,pop
+2014,13,Stay with Me,Sam Smith,internacional,pop
+2014,14,Rather Be,Clean Bandit feat. Jess Glynne,internacional,eletronica
+2014,15,Timber,Pitbull feat. Kesha,internacional,pop
+2014,16,Hey Brother,Avicii,internacional,eletronica
+2014,17,Summer,Calvin Harris,internacional,eletronica
+2014,18,All About That Bass,Meghan Trainor,internacional,pop
+2014,19,Shake It Off,Taylor Swift,internacional,pop
+2014,20,Bang Bang,"Jessie J, Ariana Grande & Nicki Minaj",internacional,pop
+2015,1,Escreve Aí,Luan Santana,nacional,sertanejo
+2015,2,Suíte 14,Henrique & Diego feat. MC Guimê,nacional,sertanejo
+2015,3,Mudando de Assunto,Henrique & Juliano,nacional,sertanejo
+2015,4,10 Minutos Longe de Você,Victor & Leo feat. Henrique & Juliano,nacional,sertanejo
+2015,5,Agora,Bruno & Marrone,nacional,sertanejo
+2015,6,Aquele 1%,Marcos & Belutti feat. Wesley Safadão,nacional,sertanejo
+2015,7,"Farra, Pinga e Foguete",Bruno & Barretto,nacional,sertanejo
+2015,8,Thinking Out Loud,Ed Sheeran,internacional,pop
+2015,9,Lean On,Major Lazer & DJ Snake feat. MØ,internacional,eletronica
+2015,10,Cheerleader,OMI,internacional,pop
+2015,11,Uptown Funk,Mark Ronson feat. Bruno Mars,internacional,pop
+2015,12,See You Again,Wiz Khalifa feat. Charlie Puth,internacional,rap
+2015,13,Sugar,Maroon 5,internacional,pop
+2015,14,Love Me Like You Do,Ellie Goulding,internacional,pop
+2015,15,Blank Space,Taylor Swift,internacional,pop
+2015,16,Hello,Adele,internacional,pop
+2015,17,Photograph,Ed Sheeran,internacional,pop
+2015,18,Worth It,Fifth Harmony feat. Kid Ink,internacional,pop
+2015,19,Where Are Ü Now,Skrillex & Diplo feat. Justin Bieber,internacional,eletronica
+2015,20,What Do You Mean?,Justin Bieber,internacional,pop
+2016,1,Seu Polícia,Zé Neto & Cristiano,nacional,sertanejo
+2016,2,Infiel,Marília Mendonça,nacional,sertanejo
+2016,3,Sorry,Justin Bieber,internacional,pop
+2016,4,Work,Rihanna feat. Drake,internacional,pop
+2016,5,One Dance,Drake feat. WizKid & Kyla,internacional,pop
+2016,6,Cheap Thrills,Sia feat. Sean Paul,internacional,pop
+2016,7,Closer,The Chainsmokers feat. Halsey,internacional,eletronica
+2016,8,Don't Let Me Down,The Chainsmokers feat. Daya,internacional,eletronica
+2016,9,Let Me Love You,DJ Snake feat. Justin Bieber,internacional,eletronica
+2016,10,Cold Water,Major Lazer feat. Justin Bieber & MØ,internacional,eletronica
+2016,11,Pronto Falei,Eduardo Costa,nacional,sertanejo
+2016,12,Romântico Anônimo,Marcos & Belutti feat. Fernando Zor,nacional,sertanejo
+2016,13,Medo Bobo,Maiara & Maraisa,nacional,sertanejo
+2016,14,50 Reais,Naiara Azevedo feat. Maiara & Maraisa,nacional,sertanejo
+2016,15,Malandramente,"Dennis DJ, MC Nandinho & MC Nego Bam",nacional,funk
+2016,16,"Tá Tranquilo, Tá Favorável",MC Bin Laden,nacional,funk
+2016,17,Deu Onda,MC G15,nacional,funk
+2016,18,Essa Mina É Louca,Anitta feat. Jhama,nacional,funk
+2016,19,Sim ou Não,Anitta feat. Maluma,nacional,pop
+2016,20,Bom,Ludmilla,nacional,funk
+2017,1,Shape of You,Ed Sheeran,internacional,pop
+2017,2,Hear Me Now,"Alok, Bruno Martini & Zeeba",nacional,eletronica
+2017,3,Vidinha de Balada,Henrique & Juliano,nacional,sertanejo
+2017,4,Te Assumi pro Brasil,Matheus & Kauan,nacional,sertanejo
+2017,5,Sua Cara,Major Lazer feat. Anitta & Pabllo Vittar,internacional,pop
+2017,6,K.O.,Pabllo Vittar,nacional,pop
+2017,7,Acordando o Prédio,Luan Santana,nacional,sertanejo
+2017,8,Cadeira de Aço,Zé Neto & Cristiano,nacional,sertanejo
+2017,9,Sorte Que Cê Beija Bem,Maiara & Maraisa,nacional,sertanejo
+2017,10,Loka,Simone & Simaria feat. Anitta,nacional,sertanejo
+2017,11,Regime Fechado,Simone & Simaria,nacional,sertanejo
+2017,12,Você Partiu Meu Coração,Nego do Borel feat. Anitta & Wesley Safadão,nacional,funk
+2017,13,Raspão,Henrique & Diego feat. Simone & Simaria,nacional,sertanejo
+2017,14,Olha a Explosão,MC Kevinho,nacional,funk
+2017,15,Despacito,Luis Fonsi & Daddy Yankee feat. Justin Bieber,internacional,pop
+2017,16,Paradinha,Anitta,nacional,pop
+2017,17,Joga o Bum Bum Tam Tam,MC Fioti,nacional,funk
+2017,18,Vai Embrazando,MC Zaac,nacional,funk
+2017,19,Fazer Falta,MC Livinho,nacional,funk
+2017,20,Ar-Condicionado no 15,Wesley Safadão,nacional,forro
+2018,1,Propaganda,Jorge & Mateus,nacional,sertanejo
+2018,2,Vai Malandra,"Anitta, MC Zaac & Maejor feat. Tropkillaz & DJ Yuri Martins",nacional,funk
+2018,3,Ao Vivo e a Cores,Matheus & Kauan feat. Anitta,nacional,sertanejo
+2018,4,Coladinha em Mim,Gustavo Mioto,nacional,sertanejo
+2018,5,Largado às Traças,Zé Neto & Cristiano,nacional,sertanejo
+2018,6,Apelido Carinhoso,Gusttavo Lima,nacional,sertanejo
+2018,7,Ta Tum Tum,"MC Kevinho, Simone & Simaria",nacional,funk
+2018,8,O Sol,Vitor Kley,nacional,pop
+2018,9,Amor de Verdade,MC Kekel & MC Rita,nacional,funk
+2018,10,Anti-Amor,Gustavo Mioto feat. Jorge & Mateus,nacional,sertanejo
+2018,11,Romance com Safadeza,Wesley Safadão & Anitta,nacional,forro
+2018,12,Fuleragem,MC WM,nacional,funk
+2018,13,Amor da Sua Cama,Felipe Araújo,nacional,sertanejo
+2018,14,Tô com Moral no Céu,Matheus & Kauan,nacional,sertanejo
+2018,15,A Culpa É Dele,Marília Mendonça feat. Maiara & Maraisa,nacional,sertanejo
+2018,16,Cerveja de Garrafa,Atitude 67,nacional,pagode
+2018,17,Trincadinho,Jorge & Mateus,nacional,sertanejo
+2018,18,Meu Abrigo,Melim,nacional,pop
+2018,19,Dona Maria,Thiago Brava feat. Jorge,nacional,sertanejo
+2018,20,Ciumeira,Marília Mendonça,nacional,sertanejo
+2019,1,Lençol Dobrado,João Gustavo & Murilo e Analaga,nacional,sertanejo
+2019,2,Bebi Liguei (Ao Vivo),Marília Mendonça,nacional,sertanejo
+2019,3,Atrasadinha (Ao Vivo),Felipe Araújo e Ferrugem,nacional,sertanejo
+2019,4,Cobaia,"Lauana Prado, Maiara & Maraisa",nacional,sertanejo
+2019,5,Notificação Preferida (Ao Vivo),Zé Neto & Cristiano,nacional,sertanejo
+2019,6,Vou Ter Que Superar (Ao Vivo),Matheus & Kauan e Marília Mendonça,nacional,sertanejo
+2019,7,Todo Mundo Vai Sofrer (Ao Vivo),Marília Mendonça,nacional,sertanejo
+2019,8,Solteiro Não Trai (Ao Vivo),Gustavo Mioto,nacional,sertanejo
+2019,9,Cem Mil (Ao Vivo),Gusttavo Lima,nacional,sertanejo
+2019,10,Tijolão (Ao Vivo),Jorge & Mateus,nacional,sertanejo
+2019,11,Ciumeira (Ao Vivo),Marília Mendonça,nacional,sertanejo
+2019,12,Terremoto,Anitta e Kevinho,nacional,funk
+2019,13,Ela É do Tipo,MC Kevin o Chris,nacional,funk
+2019,14,Bola Rebola,"Tropkillaz, J Balvin e Anitta feat. MC Zaac",nacional,funk
+2019,15,Milu,Gusttavo Lima,nacional,sertanejo
+2019,16,Estado Decadente,Zé Neto & Cristiano,nacional,sertanejo
+2019,17,Jenifer,Gabriel Diniz,nacional,forro
+2019,18,Quando a Bad Bater,Luan Santana,nacional,sertanejo
+2019,19,Gaiola É o Troco,MC Du Black,nacional,funk
+2019,20,Surtada,"Dadá Boladão, Tati Zaqui e Oik",nacional,funk
+2020,1,Liberdade Provisória (Ao Vivo),Henrique & Juliano,nacional,sertanejo
+2020,2,A Gente Fez Amor (Ao Vivo),Gusttavo Lima,nacional,sertanejo
+2020,3,Graveto (Ao Vivo),Marília Mendonça,nacional,sertanejo
+2020,4,Volta por Baixo (Ao Vivo),Henrique & Juliano,nacional,sertanejo
+2020,5,S de Saudade,Luíza & Maurílio e Zé Neto & Cristiano,nacional,sertanejo
+2020,6,Litrão (Ao Vivo),Matheus & Kauan,nacional,sertanejo
+2020,7,Barzinho Aleatório (Ao Vivo),Zé Neto & Cristiano,nacional,sertanejo
+2020,8,Don't Start Now,Dua Lipa,internacional,pop
+2020,9,Cheirosa (Ao Vivo),Jorge & Mateus,nacional,sertanejo
+2020,10,Sentadão,"Pedro Sampaio, Felipe Original e JS o Mão de Ouro",nacional,funk
+2020,11,Com ou Sem Mim,Gustavo Mioto,nacional,sertanejo
+2020,12,Oh Juliana,MC Niack,nacional,funk
+2020,13,Pot-Pourri: Melhor Eu Ir / Ligando os Fatos / Sonho de Amor / Deixa Eu Te Querer (Ao Vivo),Grupo Menos É Mais,nacional,pagode
+2020,14,Dance Monkey,Tones and I,internacional,pop
+2020,15,Água com Açúcar,Luan Santana,nacional,sertanejo
+2020,16,Amoreco,Simone & Simaria,nacional,sertanejo
+2020,17,Aí Eu Bebo,Maiara & Maraisa,nacional,sertanejo
+2020,18,Declaração Pro Bar,Guilherme & Benuto,nacional,sertanejo
+2020,19,Na Cama Que Eu Paguei,Wesley Safadão e Zé Neto & Cristiano,nacional,forro
+2020,20,Mentira,Felipe Araújo,nacional,sertanejo
+2021,1,Batom de Cereja (Ao Vivo),Israel & Rodolffo,nacional,sertanejo
+2021,2,Facas (Ao Vivo),Diego & Victor Hugo e Bruno & Marrone,nacional,sertanejo
+2021,3,"Ele É Ele, Eu Sou Eu",Wesley Safadão e Os Barões da Pisadinha,nacional,forro
+2021,4,Meu Pedaço de Pecado,João Gomes,nacional,forro
+2021,5,Baby Me Atende,Matheus Fernandes e Dilsinho,nacional,forro
+2021,6,Esquema Preferido,Os Barões da Pisadinha,nacional,forro
+2021,7,Ficha Limpa,Gusttavo Lima,nacional,sertanejo
+2021,8,Morena,Luan Santana,nacional,sertanejo
+2021,9,Despedida de Casal,Gustavo Mioto,nacional,sertanejo
+2021,10,Sigilo,Guilherme & Benuto,nacional,sertanejo
+2021,11,Troca de Calçada,Marília Mendonça,nacional,sertanejo
+2021,12,Foi Pá Pum,Simone & Simaria,nacional,sertanejo
+2021,13,Tapão na Raba,Raí Saia Rodada,nacional,forro
+2021,14,Bipolar,"MC Don Juan, MC Davi e MC Pedrinho",nacional,funk
+2021,15,Volta Comigo BB,Zé Vaqueiro,nacional,forro
+2021,16,Meia Noite (Você Tem Meu Whatsapp),Tarcísio do Acordeon,nacional,forro
+2021,17,Arranhão,Henrique & Juliano,nacional,sertanejo
+2021,18,Último Beijo,Bruno & Marrone e Wesley Safadão,nacional,sertanejo
+2021,19,Moça do Caixa,Raffa Torres,nacional,sertanejo
+2021,20,Desbloqueado,Diego & Victor Hugo,nacional,sertanejo
+2022,1,Mal Feito (Ao Vivo),Hugo & Guilherme e Marília Mendonça,nacional,sertanejo
+2022,2,Malvadão 3,"Xamã, Gustah & Neo Beats",nacional,rap
+2022,3,Vai Lá em Casa Hoje,George Henrique & Rodrigo feat. Marília Mendonça,nacional,sertanejo
+2022,4,Bloqueado (Ao Vivo),Gusttavo Lima,nacional,sertanejo
+2022,5,Molhando o Volante,Jorge & Mateus,nacional,sertanejo
+2022,6,Termina Comigo Antes,Gusttavo Lima,nacional,sertanejo
+2022,7,Malvada,Zé Felipe,nacional,funk
+2022,8,Balanço da Rede,Matheus Fernandes & Xand Avião,nacional,forro
+2022,9,A Maior Saudade (Ao Vivo),Henrique & Juliano,nacional,sertanejo
+2022,10,Sentadona S2,"Davi Kneip, MC Frog, DJ Gabriel do Borel & Luísa Sonza",nacional,funk
+2022,11,Arranhão (Ao Vivo),Henrique & Juliano,nacional,sertanejo
+2022,12,Haja Colírio (Ao Vivo),Guilherme & Benuto feat. Hugo & Guilherme,nacional,sertanejo
+2022,13,Pipoco,"Ana Castela, Melody & DJ Chris No Beat",nacional,sertanejo
+2022,14,No Ouvidinho,Felipe Amorim,nacional,forro
+2022,15,Dançarina,Pedro Sampaio & MC Pedrinho,nacional,funk
+2022,16,Esqueça-Me Se For Capaz,"Marília Mendonça, Maiara & Maraisa",nacional,sertanejo
+2022,17,Parada Louca,Mari Fernandez & Marcynho Sensação,nacional,forro
+2022,18,Abalo Emocional (Ao Vivo),Luan Santana,nacional,sertanejo
+2022,19,Cê Tá Preparada (Ao Vivo),Tayrone feat. Marília Mendonça,nacional,sertanejo
+2022,20,Ai Preto,"L7NNON, DJ Biel do Furduncinho & Bianca",nacional,funk
+2023,1,Leão,Marília Mendonça,nacional,sertanejo
+2023,2,Nosso Quadro,AgroPlay & Ana Castela,nacional,sertanejo
+2023,3,Erro Gostoso (Ao Vivo),Simone Mendes,nacional,sertanejo
+2023,4,Bombonzinho (Ao Vivo),"Israel & Rodolffo, Ana Castela",nacional,sertanejo
+2023,5,Seu Brilho Sumiu (Ao Vivo),"Israel & Rodolffo, Mari Fernandez",nacional,sertanejo
+2023,6,Oi Balde (Ao Vivo),Zé Neto & Cristiano,nacional,sertanejo
+2023,7,Lapada Dela (Ao Vivo),Grupo Menos É Mais & Matheus Fernandes,nacional,pagode
+2023,8,Tá Ok,Dennis & MC Kevin o Chris,nacional,funk
+2023,9,Traumatizei (Ao Vivo),Henrique & Juliano,nacional,sertanejo
+2023,10,Duas Três,"Guilherme & Benuto, Ana Castela & Adriano Rhod",nacional,sertanejo
+2023,11,Não Vitalício (Nunca Mais) (Ao Vivo),"Matheus & Kauan, Mari Fernandez",nacional,sertanejo
+2023,12,Eu Gosto Assim (Ao Vivo),Gustavo Mioto & Mari Fernandez,nacional,sertanejo
+2023,13,Coração de Gelo,WIU,nacional,rap
+2023,14,A Culpa É Nossa (Ao Vivo),Maiara & Maraisa,nacional,sertanejo
+2023,15,Love Gostosinho (Ao Vivo),Felipe Amorim & Nattan,nacional,forro
+2023,16,Novo Balanço,"Veigh, Bvga Beatz, Prod Malax & Supernova Ent",nacional,rap
+2023,17,Solteiro Forçado,Ana Castela,nacional,sertanejo
+2023,18,Zona de Perigo,Leo Santana,nacional,axe
+2023,19,Manda Um Oi (Ao Vivo),Guilherme & Benuto & Simone Mendes,nacional,sertanejo
+2023,20,Quando Apaga a Luz (Ao Vivo),Gustavo Mioto & MC Don Juan,nacional,sertanejo
+2024,1,Gosta De Rua (Ao Vivo),Felipe & Rodrigo,nacional,sertanejo
+2024,2,Me Leva Pra Casa / Escrito Nas Estrelas / Saudade (Ao Vivo),Lauana Prado,nacional,sertanejo
+2024,3,Barulho Do Foguete (Ao Vivo),Zé Neto & Cristiano,nacional,sertanejo
+2024,4,The Box Medley Funk 2,"The Box, Mc Brinquedo, Mc Cebezinho, Mc Tuto & Mc Laranjinha",nacional,funk
+2024,5,Haverá Sinais (Ao Vivo),"Jorge & Mateus, Lauana Prado",nacional,sertanejo
+2024,6,Dois Tristes (Ao Vivo),Simone Mendes,nacional,sertanejo
+2024,7,"Let’s Go 4 (Feat. Mc Davi, Mc Don Juan, Mc Kadu, Mc GH Do 7, Mc GP & TrapLaudo)","Mc IG, Mc PH, Mc Ryan SP & Mc Luki",nacional,funk
+2024,8,Anestesiado (Ao Vivo),Murilo Huff,nacional,sertanejo
+2024,9,Lapada Dela (Ao Vivo),Grupo Menos É Mais & Matheus Fernandes,nacional,pagode
+2024,10,Vazou Na Braquiara (Ao Vivo),Hugo & Guilherme,nacional,sertanejo
+2024,11,Quem Não Quer Sou Eu,"Seu Jorge, Mc Leozin, Mc G15 & Dj Topo",nacional,funk
+2024,12,Quero Te Encontrar,"Dj Lg Prod, Dj Jz & Mc Mininin",nacional,funk
+2024,13,Canudinho (Ao Vivo),Gusttavo Lima & Ana Castela,nacional,sertanejo
+2024,14,Coração Partido (Corazón Partío) (Ao Vivo),Grupo Menos É Mais,nacional,pagode
+2024,15,Quase Algo (Ao Vivo),Henrique & Juliano,nacional,sertanejo
+2024,16,Pocpoc,Pedro Sampaio,nacional,funk
+2024,17,Daqui Pra Sempre,Manu & Simone Mendes,nacional,sertanejo
+2024,18,Bênçãos Que Não Têm Fim (Counting My Blessings),Isadora Pompeo,nacional,outro
+2024,19,Triplex (Ao Vivo),"Matheus Fernandes, Matheus & Kauan",nacional,forro
+2024,20,Morena De Goiânia (Ao Vivo),"Hugo & Guilherme, Maiara & Maraisa",nacional,sertanejo
+2025,1,P Do Pecado (Ao Vivo),"Grupo Menos É Mais, Simone Mendes",nacional,pagode
+2025,2,Tubarões (Ao Vivo),Diego & Victor Hugo,nacional,sertanejo
+2025,3,Coração Partido (Corazón Partío) (Ao Vivo),Grupo Menos É Mais,nacional,pagode
+2025,4,Apaga Apaga Apaga (Ao Vivo),Danilo & Davi,nacional,sertanejo
+2025,5,Última Saudade (Ao Vivo),Henrique & Juliano,nacional,sertanejo
+2025,6,Fui Mlk (Feat. Famouskyo),"Nilo, Dj Di Marques & Mc Paiva Zs",nacional,funk
+2025,7,Famosinha,"Dj Caio Vieira, Mc Meno K, Mc Rodrigo Do Cn",nacional,funk
+2025,8,"Oh Garota Eu Quero Você Só Pra Mim (Feat. Dj Lc Da Roça, Mc K9, Mc Rodrigo Do Cn & Mc Pl Alves)","Oruam, Zé Felipe, Mc Tuto",nacional,funk
+2025,9,Ilusão De Ótica (Ao Vivo),"Matheus & Kauan, Ana Castela",nacional,sertanejo
+2025,10,Cópia Proibida,Léo Foguete,nacional,forro
+2025,11,Saudade Burra (Ao Vivo),Lauana Prado & Simone Mendes,nacional,sertanejo
+2025,12,Posso Até Não Te Dar Flores (Feat. Dj Davi Dogdog),"Dj Japa Nk, Mc Meno K, Mc Ryan Sp, Mc Jacaré",nacional,funk
+2025,13,Ama Um Maloqueiro,"Rafa & Junior, Hugo & Guilherme, Dj Ari Sl",nacional,funk
+2025,14,Die With A Smile,Lady Gaga & Bruno Mars,internacional,pop
+2025,15,Mãe Solteira (Feat. Mc G15),"Dg E Batidão Stronda, Mc Davi, J. Eskine",nacional,funk
+2025,16,Seja Ex (Ao Vivo),Henrique & Juliano,nacional,sertanejo
+2025,17,Baqueado (Ao Vivo),"Panda, Ícaro & Gilmar",nacional,sertanejo
+2025,18,Entregador De Flor (Ao Vivo),Diego & Victor Hugo,nacional,sertanejo
+2025,19,Amigo Da Minha Saudade (Ao Vivo),Henrique & Juliano,nacional,sertanejo
+2025,20,Resenha Do Arrocha,"J. Eskine, Alef Donk",nacional,romantico
