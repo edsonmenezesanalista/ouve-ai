@@ -3,7 +3,7 @@
 //   node linkar.mjs 100
 // Chave: variável YOUTUBE_API_KEY, arquivo .env local ou secret do GitHub.
 // Só busca o que está "pendente": o que já foi buscado não gasta cota de novo.
-// Ordem: top 10 de cada ano primeiro (1985–2018, depois 2019–2025), depois o resto.
+// Ordem: top 10 de cada ano, depois 11–20 (o que o site mostra), depois o resto.
 import { pathToFileURL } from 'node:url';
 import { FILAS, ler, salvar } from './filas.mjs';
 
@@ -54,10 +54,13 @@ async function buscar(chave, artista, titulo) {
     { cota: r.status === 429 || /quota|rateLimit/i.test(motivo) });
 }
 
+// 0 = top 10, 1 = posições 11–20 (completam o site), 2 = o resto
+const etapa = l => (l.posicao > 10) + (l.posicao > 20);
+
 export async function rodar({ limite, chave, filas = FILAS, busca = buscar }) {
   const dados = filas.map(ler);
   const pendentes = dados.flatMap((linhas, f) => linhas.filter(l => l.status_link === 'pendente').map(l => ({ l, f })))
-    .sort((a, b) => (a.l.posicao > 10 ? 1 : 0) - (b.l.posicao > 10 ? 1 : 0));
+    .sort((a, b) => etapa(a.l) - etapa(b.l));
   const total = {}; let erro = null;
   for (const [i, { l, f }] of pendentes.slice(0, limite).entries()) {
     let itens;
