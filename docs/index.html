@@ -109,6 +109,7 @@ body.tocando .tela{min-height:calc(100svh - 230px)}
 .tela>:nth-child(4),.opcoes>:first-child{--n:3}.tela>:nth-child(5),.opcoes>:nth-child(2){--n:4}
 .tela>:nth-child(6),.opcoes>:nth-child(3){--n:5}.tela>:nth-child(n+7),.opcoes>:nth-child(n+4){--n:6}
 #tela1::before,#tela2::before{animation:foto 1.1s cubic-bezier(.2,.8,.3,1) backwards}
+#res{overflow-x:clip} /* as músicas entram pela direita sem alargar a página */
 #grid>*{animation:deslizar .5s cubic-bezier(.2,.9,.3,1) calc(.15s + var(--n,9)*.05s) backwards}
 #grid>:first-child{--n:0}#grid>:nth-child(2){--n:1}#grid>:nth-child(3){--n:2}#grid>:nth-child(4){--n:3}#grid>:nth-child(5){--n:4}#grid>:nth-child(6){--n:5}#grid>:nth-child(7){--n:6}#grid>:nth-child(8){--n:7}#grid>:nth-child(9){--n:8}
 #player{animation:subir .5s cubic-bezier(.2,.9,.3,1)}
