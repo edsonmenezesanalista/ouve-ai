@@ -24,7 +24,8 @@ Antes de mexer nos arquivos no PC, rode `git pull`.
   `dados/fila-linkagem-prioritaria-1985-2018.csv`,
   `dados/fila-linkagem-2019-2025.csv`,
   `dados/fila-linkagem-funk-1985-2013.csv`,
-  `dados/fila-linkagem-freestyle-1985-1995.csv` e
+  `dados/fila-linkagem-freestyle-1985-1995.csv`,
+  `dados/fila-linkagem-samba-anos80.csv` e
   `dados/fila-linkagem-1965-1984.csv` (sempre por último) e continua de onde parou. Status: `linkado` (oficial), `revisar` (conferir à mão),
   `pendente`, `nao_encontrado`.
 - Meta atual: fechar o lote de impacto (top 10/ano, 1985–2018 = 340).
@@ -80,6 +81,10 @@ modificada ou removida. O robô do GitHub segue linkando sozinho.
   (Anitta, Ludmilla).
 - Freestyle (internacional, Miami bass dos bailes 1985–1995):
   `dados/freestyle-miami-bass-1985-1995.csv`, só nas buscas, igual ao hip hop.
+- Samba de raiz dos anos 80: `dados/samba-raiz-anos80.csv`, só nas buscas.
+- Catálogo completo 1965–2025 (3.050 músicas): a lista sugerida usa 1985 em
+  diante; a busca alcança tudo. Linkagem: top 10 primeiro, top 20 depois; fora
+  deles, busca específica. Fonte 2018+ = Pro-Música Top 50 Streaming.
 - Lista sugerida: internacional só pop, romântico, rock e eletrônica. Hip hop
   internacional aparece na busca, nunca na lista sugerida.
 - Favoritos: coração em cada música, salvo no aparelho.

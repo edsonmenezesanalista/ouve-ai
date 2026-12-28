@@ -3,7 +3,7 @@
 // Entram as 20 primeiras de cada ano, de 1985 em diante. Só "linkado" leva o vídeo (campo y); as
 // outras mantêm o link de busca. i=1: internacional; g: gênero, conforme
 // dados/classificacao-generos.csv (uma linha por música do site).
-// MAIS leva o resto da base (1965 em diante, 50 por ano) e os funks e freestyles das buscas
+// MAIS leva o resto da base (1965 em diante, 50 por ano) e os funks, freestyles e sambas das buscas
 // (p acima de 100: fora da parada). Só as buscas usam, para não mudar as playlists;
 // a de gênero mostra os que têm g.
 import { readFileSync, writeFileSync } from 'node:fs';

@@ -1,7 +1,7 @@
 // Leitura e gravação das filas de linkagem (CSV), usadas pelo robô e pelo site.
 import { readFileSync, writeFileSync } from 'node:fs';
 
-export const FILAS = ['fila-linkagem-prioritaria-1985-2018.csv', 'fila-linkagem-2019-2025.csv', 'fila-linkagem-funk-1985-2013.csv', 'fila-linkagem-freestyle-1985-1995.csv', 'fila-linkagem-1965-1984.csv']
+export const FILAS = ['fila-linkagem-prioritaria-1985-2018.csv', 'fila-linkagem-2019-2025.csv', 'fila-linkagem-funk-1985-2013.csv', 'fila-linkagem-freestyle-1985-1995.csv', 'fila-linkagem-samba-anos80.csv', 'fila-linkagem-1965-1984.csv']
   .map(nome => new URL(`./dados/${nome}`, import.meta.url));
 
 function campos(linha) {
