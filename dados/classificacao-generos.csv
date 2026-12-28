@@ -49,7 +49,7 @@ ano,posicao,titulo,artista,origem,genero
 1987,8,Always,Atlantic Starr,internacional,romantico
 1987,9,Didn't We Almost Have It All,Whitney Houston,internacional,romantico
 1987,10,I Still Haven't Found What I'm Looking For,U2,internacional,rock
-1987,11,Kátia Flávia,Fausto Fawcett e os Robôs Efêmeros,nacional,rap
+1987,11,Kátia Flávia,Fausto Fawcett e os Robôs Efêmeros,nacional,hip hop
 1987,12,Esquece e Vem,Nico Rezende,nacional,pop
 1987,13,Flores em Você,Ira!,nacional,rock
 1987,14,Bad,Michael Jackson,internacional,pop
@@ -139,6 +139,8 @@ ano,posicao,titulo,artista,origem,genero
 1991,18,It Ain't Over 'til It's Over,Lenny Kravitz,internacional,rock
 1991,19,Paz na Cama,Leandro & Leonardo,nacional,sertanejo
 1991,20,I Don't Wanna Cry,Mariah Carey,internacional,romantico
+1991,28,Melô do Ricardão,MC Mr. Mu e Tião Macalé,nacional,funk
+1991,39,A História do Sunda,MC Mr. Mu,nacional,funk
 1992,1,The One,Elton John,internacional,romantico
 1992,2,End of the Road,Boyz II Men,internacional,romantico
 1992,3,O Canto da Cidade,Daniela Mercury,nacional,axe
@@ -164,7 +166,7 @@ ano,posicao,titulo,artista,origem,genero
 1993,3,Dreamlover,Mariah Carey,internacional,pop
 1993,4,Tô Legal,Grupo Raça,nacional,pagode
 1993,5,What's Up?,4 Non Blondes,internacional,rock
-1993,6,Lôraburra,"Gabriel, o Pensador",nacional,rap
+1993,6,Lôraburra,"Gabriel, o Pensador",nacional,hip hop
 1993,7,All That She Wants,Ace of Base,internacional,pop
 1993,8,Rhythm Is a Dancer,Snap!,internacional,eletronica
 1993,9,Palavras (Words),Chitãozinho & Xororó e Bee Gees,nacional,sertanejo
@@ -174,10 +176,10 @@ ano,posicao,titulo,artista,origem,genero
 1993,13,Olhos Vermelhos,Negritude Júnior,nacional,pagode
 1993,14,Easy,Faith No More,internacional,rock
 1993,15,Fera Ferida,Maria Bethânia,nacional,mpb
-1993,16,Informer,Snow,internacional,rap
+1993,16,Informer,Snow,internacional,hip hop
 1993,17,Mexe Mexe,Leandro & Leonardo,nacional,sertanejo
 1993,18,A Whole New World (Aladdin's Theme),Peabo Bryson e Regina Belle,internacional,romantico
-1993,19,Whoomp! (There It Is),Tag Team,internacional,rap
+1993,19,Whoomp! (There It Is),Tag Team,internacional,hip hop
 1993,20,Angel,Jon Secada,internacional,romantico
 1994,1,Breathe Again,Toni Braxton,internacional,romantico
 1994,2,I'll Make Love to You,Boyz II Men,internacional,romantico
@@ -219,6 +221,7 @@ ano,posicao,titulo,artista,origem,genero
 1995,18,The Rhythm of the Night,Corona,internacional,eletronica
 1995,19,Run Away,Real McCoy,internacional,eletronica
 1995,20,You Are Not Alone,Michael Jackson,internacional,romantico
+1995,50,Rap das Armas,Cidinho e Doca,nacional,funk
 1996,1,Garota Nacional,Skank,nacional,rock
 1996,2,Change the World,Eric Clapton,internacional,pop
 1996,3,Estou Apaixonado (Estoy Enamorado),João Paulo & Daniel,nacional,sertanejo
@@ -229,7 +232,7 @@ ano,posicao,titulo,artista,origem,genero
 1996,8,You Learn,Alanis Morissette,internacional,rock
 1996,9,À Primeira Vista,Daniela Mercury,nacional,mpb
 1996,10,Eu Juro (I Swear),Leandro & Leonardo,nacional,sertanejo
-1996,11,Killing Me Softly,Fugees,internacional,rap
+1996,11,Killing Me Softly,Fugees,internacional,hip hop
 1996,12,Jesus to a Child,George Michael,internacional,romantico
 1996,13,One of Us,Joan Osborne,internacional,pop
 1996,14,Indiferença,Zezé Di Camargo & Luciano,nacional,sertanejo
@@ -245,7 +248,7 @@ ano,posicao,titulo,artista,origem,genero
 1997,4,Depois do Prazer,Só Pra Contrariar,nacional,pagode
 1997,5,2 Become 1,Spice Girls,internacional,pop
 1997,6,Ralando o Tchan (A Dança do Ventre),É o Tchan,nacional,axe
-1997,7,Men in Black,Will Smith,internacional,rap
+1997,7,Men in Black,Will Smith,internacional,hip hop
 1997,8,Toma Juízo,Zezé Di Camargo & Luciano,nacional,sertanejo
 1997,9,Vem Nhanha,Boquinha da Garrafa,nacional,axe
 1997,10,Eu Busco uma Estrela,Gian & Giovani,nacional,sertanejo
@@ -255,7 +258,7 @@ ano,posicao,titulo,artista,origem,genero
 1997,14,Mundo dos Sonhos,Katinguelê,nacional,pagode
 1997,15,I Don't Want To,Toni Braxton,internacional,romantico
 1997,16,Something About the Way You Look Tonight,Elton John,internacional,romantico
-1997,17,2345meia78,"Gabriel, o Pensador",nacional,rap
+1997,17,2345meia78,"Gabriel, o Pensador",nacional,hip hop
 1997,18,Meu Coração Só Quer Chorar,Zezé Di Camargo & Luciano,nacional,sertanejo
 1997,19,Wannabe,Spice Girls,internacional,pop
 1997,20,Milla,Netinho,nacional,axe
@@ -266,7 +269,7 @@ ano,posicao,titulo,artista,origem,genero
 1998,5,Adia,Sarah McLachlan,internacional,pop
 1998,6,Truly Madly Deeply,Savage Garden,internacional,romantico
 1998,7,You're Still the One,Shania Twain,internacional,romantico
-1998,8,Cachimbo da Paz,"Gabriel, o Pensador",nacional,rap
+1998,8,Cachimbo da Paz,"Gabriel, o Pensador",nacional,hip hop
 1998,9,Mineirinho,Só Pra Contrariar,nacional,pagode
 1998,10,My Heart Will Go On,Céline Dion,internacional,romantico
 1998,11,Too Much,Spice Girls,internacional,pop
@@ -279,6 +282,7 @@ ano,posicao,titulo,artista,origem,genero
 1998,18,Cartão Postal,Exaltasamba,nacional,pagode
 1998,19,Quit Playing Games (with My Heart),Backstreet Boys,internacional,pop
 1998,20,Vem Meu Amor,Banda Eva,nacional,axe
+1998,22,Quero Te Encontrar,Claudinho & Buchecha,nacional,funk
 1999,1,Sozinho,Caetano Veloso,nacional,mpb
 1999,2,Nunca Vou Deixar Você,Karametade,nacional,pagode
 1999,3,I Want It That Way,Backstreet Boys,internacional,pop
@@ -319,6 +323,7 @@ ano,posicao,titulo,artista,origem,genero
 2000,18,Music,Madonna,internacional,eletronica
 2000,19,Shape of My Heart,Backstreet Boys,internacional,pop
 2000,20,Oops!... I Did It Again,Britney Spears,internacional,pop
+2000,24,Fico Assim Sem Você,Claudinho & Buchecha,nacional,funk
 2001,1,Quem de Nós Dois,Ana Carolina,nacional,mpb
 2001,2,Thank You,Dido,internacional,pop
 2001,3,Malandragem,Cássia Eller,nacional,rock
@@ -359,10 +364,12 @@ ano,posicao,titulo,artista,origem,genero
 2002,18,Só Por Uma Noite,Charlie Brown Jr.,nacional,rock
 2002,19,Não Sei Viver Sem Ter Você,CPM 22,nacional,rock
 2002,20,Quando o Sol Se For,Detonautas Roque Clube,nacional,rock
+2002,25,Glamurosa,MC Marcinho,nacional,funk
+2002,26,O Baile Todo,Bonde do Tigrão,nacional,funk
 2003,1,Velha Infância,Tribalistas,nacional,mpb
 2003,2,Tô Nem Aí,Luka,nacional,pop
 2003,3,Mais Uma Vez,Renato Russo,nacional,rock
-2003,4,Dilemma,Nelly part. Kelly Rowland,internacional,rap
+2003,4,Dilemma,Nelly part. Kelly Rowland,internacional,hip hop
 2003,5,Dois Rios,Skank,nacional,rock
 2003,6,Amor Maior,Jota Quest,nacional,pop
 2003,7,Ligação Urbana,Bruno & Marrone,nacional,sertanejo
@@ -391,14 +398,15 @@ ano,posicao,titulo,artista,origem,genero
 2004,10,Fantasias,Leonardo,nacional,sertanejo
 2004,11,Sorte Grande (Poeira),Ivete Sangalo,nacional,axe
 2004,12,Equalize,Pitty,nacional,rock
-2004,13,Hey Ya!,Outkast,internacional,rap
-2004,14,Shut Up,The Black Eyed Peas,internacional,rap
+2004,13,Hey Ya!,Outkast,internacional,hip hop
+2004,14,Shut Up,The Black Eyed Peas,internacional,hip hop
 2004,15,Amanhã Não Se Sabe,LS Jack,nacional,pop
 2004,16,Faz Tempo,Ivete Sangalo,nacional,axe
 2004,17,Toxic,Britney Spears,internacional,pop
 2004,18,Yeah!,Usher part. Lil Jon & Ludacris,internacional,pop
 2004,19,This Love,Maroon 5,internacional,pop
 2004,20,Numb,Linkin Park,internacional,rock
+2004,27,Boladona,Tati Quebra Barraco,nacional,funk
 2005,1,Fui Eu,Zezé Di Camargo & Luciano,nacional,sertanejo
 2005,2,Você Sempre Será,Marjorie Estiano,nacional,pop
 2005,3,Coração,Rapazolla,nacional,axe
@@ -418,7 +426,9 @@ ano,posicao,titulo,artista,origem,genero
 2005,17,Lonely,Akon,internacional,pop
 2005,18,Me Olha nos Olhos,Sorriso Maroto,nacional,pagode
 2005,19,Céu da Boca,Ivete Sangalo,nacional,axe
-2005,20,Candy Shop,50 Cent,internacional,rap
+2005,20,Candy Shop,50 Cent,internacional,hip hop
+2005,48,Vou Desafiar Você,MC Sapão,nacional,funk
+2005,49,Injeção,Deize Tigrona,nacional,funk
 2006,1,Because of You,Kelly Clarkson,internacional,pop
 2006,2,You're Beautiful,James Blunt,internacional,pop
 2006,3,Don't Cha,The Pussycat Dolls part. Busta Rhymes,internacional,pop
@@ -463,14 +473,14 @@ ano,posicao,titulo,artista,origem,genero
 2008,2,Don't Stop the Music,Rihanna,internacional,pop
 2008,3,No One,Alicia Keys,internacional,pop
 2008,4,With You,Chris Brown,internacional,pop
-2008,5,1 Minuto,D'Black part. Negra Li,nacional,rap
+2008,5,1 Minuto,D'Black part. Negra Li,nacional,hip hop
 2008,6,Tem Que Ser Você,Victor & Leo,nacional,sertanejo
 2008,7,Mina do Condomínio,Seu Jorge,nacional,mpb
 2008,8,Same Mistake,James Blunt,internacional,pop
 2008,9,Kiss Kiss,Chris Brown part. T-Pain,internacional,pop
 2008,10,Extravasa,Claudia Leitte,nacional,axe
 2008,11,Clumsy,Fergie,internacional,pop
-2008,12,Low,Flo Rida part. T-Pain,internacional,rap
+2008,12,Low,Flo Rida part. T-Pain,internacional,hip hop
 2008,13,Bubbly,Colbie Caillat,internacional,pop
 2008,14,Hate That I Love You,Rihanna part. Ne-Yo,internacional,pop
 2008,15,Abrázame,Wanessa Camargo & Camila,nacional,romantico
@@ -479,6 +489,8 @@ ano,posicao,titulo,artista,origem,genero
 2008,18,Viva la Vida,Coldplay,internacional,rock
 2008,19,I Kissed a Girl,Katy Perry,internacional,pop
 2008,20,Single Ladies (Put a Ring on It),Beyoncé,internacional,pop
+2008,22,Rap das Armas,MC Cidinho & MC Doca,nacional,funk
+2008,23,Dança do Créu,MC Créu,nacional,funk
 2009,1,Halo,Beyoncé,internacional,pop
 2009,2,"Chora, Me Liga",João Bosco & Vinícius,nacional,sertanejo
 2009,3,Mad,Ne-Yo,internacional,pop
@@ -501,7 +513,7 @@ ano,posicao,titulo,artista,origem,genero
 2009,20,Cadê Dalila,Ivete Sangalo,nacional,axe
 2010,1,I Want to Know What Love Is,Mariah Carey,internacional,pop
 2010,2,Stereo Love,Edward Maya & Vika Jigulina,internacional,eletronica
-2010,3,Empire State of Mind,Jay-Z feat. Alicia Keys,internacional,rap
+2010,3,Empire State of Mind,Jay-Z feat. Alicia Keys,internacional,hip hop
 2010,4,TiK ToK,Kesha,internacional,pop
 2010,5,Fugidinha,Michel Teló,nacional,sertanejo
 2010,6,Tapa na Cara,Zezé Di Camargo & Luciano,nacional,sertanejo
@@ -517,8 +529,9 @@ ano,posicao,titulo,artista,origem,genero
 2010,16,Tá Vendo Aquela Lua,Exaltasamba,nacional,pagode
 2010,17,Meteoro,Luan Santana,nacional,sertanejo
 2010,18,Só Rezo,NX Zero,nacional,rock
-2010,19,Love the Way You Lie,Eminem feat. Rihanna,internacional,rap
+2010,19,Love the Way You Lie,Eminem feat. Rihanna,internacional,hip hop
 2010,20,California Gurls,Katy Perry feat. Snoop Dogg,internacional,pop
+2010,38,Agora Eu Sou Solteira,Valesca Popozuda,nacional,funk
 2011,1,Pra Você,Paula Fernandes,nacional,sertanejo
 2011,2,Amar Não É Pecado,Luan Santana,nacional,sertanejo
 2011,3,Talking to the Moon,Bruno Mars,internacional,pop
@@ -559,10 +572,13 @@ ano,posicao,titulo,artista,origem,genero
 2012,18,We Found Love,Rihanna feat. Calvin Harris,internacional,eletronica
 2012,19,Starships,Nicki Minaj,internacional,pop
 2012,20,Titanium,David Guetta feat. Sia,internacional,eletronica
+2012,27,Meiga e Abusada,Anitta,nacional,funk
+2012,28,Como É Bom Ser Vida Loka,MC Rodolfinho,nacional,funk
+2012,29,Top do Momento,MC Danado,nacional,funk
 2013,1,Vidro Fumê,Bruno & Marrone,nacional,sertanejo
 2013,2,Te Esperando,Luan Santana,nacional,sertanejo
 2013,3,Show das Poderosas,Anitta,nacional,funk
-2013,4,Vagalumes,Pollo & Ivo Mozart,nacional,rap
+2013,4,Vagalumes,Pollo & Ivo Mozart,nacional,hip hop
 2013,5,Amor de Chocolate,Naldo Benny,nacional,funk
 2013,6,Don't You Worry Child,Swedish House Mafia feat. John Martin,internacional,eletronica
 2013,7,Amiga da Minha Irmã,Michel Teló,nacional,sertanejo
@@ -579,6 +595,9 @@ ano,posicao,titulo,artista,origem,genero
 2013,18,Wrecking Ball,Miley Cyrus,internacional,pop
 2013,19,93 Million Miles,Jason Mraz,internacional,pop
 2013,20,Sogrão Caprichou,Luan Santana,nacional,sertanejo
+2013,28,Se Joga,Naldo Benny feat. Fat Joe,nacional,funk
+2013,44,Passinho do Volante,MC Federado e os Leleques,nacional,funk
+2013,45,Não Para,Anitta,nacional,funk
 2014,1,Domingo de Manhã,Marcos & Belutti,nacional,sertanejo
 2014,2,Cê Topa,Luan Santana,nacional,sertanejo
 2014,3,Os 10 Mandamentos do Amor,Eduardo Costa,nacional,sertanejo
@@ -599,6 +618,8 @@ ano,posicao,titulo,artista,origem,genero
 2014,18,All About That Bass,Meghan Trainor,internacional,pop
 2014,19,Shake It Off,Taylor Swift,internacional,pop
 2014,20,Bang Bang,"Jessie J, Ariana Grande & Nicki Minaj",internacional,pop
+2014,41,Na Batida,Anitta,nacional,funk
+2014,43,Hoje,Ludmilla,nacional,funk
 2015,1,Escreve Aí,Luan Santana,nacional,sertanejo
 2015,2,Suíte 14,Henrique & Diego feat. MC Guimê,nacional,sertanejo
 2015,3,Mudando de Assunto,Henrique & Juliano,nacional,sertanejo
@@ -610,7 +631,7 @@ ano,posicao,titulo,artista,origem,genero
 2015,9,Lean On,Major Lazer & DJ Snake feat. MØ,internacional,eletronica
 2015,10,Cheerleader,OMI,internacional,pop
 2015,11,Uptown Funk,Mark Ronson feat. Bruno Mars,internacional,pop
-2015,12,See You Again,Wiz Khalifa feat. Charlie Puth,internacional,rap
+2015,12,See You Again,Wiz Khalifa feat. Charlie Puth,internacional,hip hop
 2015,13,Sugar,Maroon 5,internacional,pop
 2015,14,Love Me Like You Do,Ellie Goulding,internacional,pop
 2015,15,Blank Space,Taylor Swift,internacional,pop
@@ -619,6 +640,8 @@ ano,posicao,titulo,artista,origem,genero
 2015,18,Worth It,Fifth Harmony feat. Kid Ink,internacional,pop
 2015,19,Where Are Ü Now,Skrillex & Diplo feat. Justin Bieber,internacional,eletronica
 2015,20,What Do You Mean?,Justin Bieber,internacional,pop
+2015,26,Bang,Anitta,nacional,funk
+2015,27,Deixa Ele Sofrer,Anitta,nacional,funk
 2016,1,Seu Polícia,Zé Neto & Cristiano,nacional,sertanejo
 2016,2,Infiel,Marília Mendonça,nacional,sertanejo
 2016,3,Sorry,Justin Bieber,internacional,pop
@@ -740,7 +763,7 @@ ano,posicao,titulo,artista,origem,genero
 2021,19,Moça do Caixa,Raffa Torres,nacional,sertanejo
 2021,20,Desbloqueado,Diego & Victor Hugo,nacional,sertanejo
 2022,1,Mal Feito (Ao Vivo),Hugo & Guilherme e Marília Mendonça,nacional,sertanejo
-2022,2,Malvadão 3,"Xamã, Gustah & Neo Beats",nacional,rap
+2022,2,Malvadão 3,"Xamã, Gustah & Neo Beats",nacional,hip hop
 2022,3,Vai Lá em Casa Hoje,George Henrique & Rodrigo feat. Marília Mendonça,nacional,sertanejo
 2022,4,Bloqueado (Ao Vivo),Gusttavo Lima,nacional,sertanejo
 2022,5,Molhando o Volante,Jorge & Mateus,nacional,sertanejo
@@ -771,10 +794,10 @@ ano,posicao,titulo,artista,origem,genero
 2023,10,Duas Três,"Guilherme & Benuto, Ana Castela & Adriano Rhod",nacional,sertanejo
 2023,11,Não Vitalício (Nunca Mais) (Ao Vivo),"Matheus & Kauan, Mari Fernandez",nacional,sertanejo
 2023,12,Eu Gosto Assim (Ao Vivo),Gustavo Mioto & Mari Fernandez,nacional,sertanejo
-2023,13,Coração de Gelo,WIU,nacional,rap
+2023,13,Coração de Gelo,WIU,nacional,hip hop
 2023,14,A Culpa É Nossa (Ao Vivo),Maiara & Maraisa,nacional,sertanejo
 2023,15,Love Gostosinho (Ao Vivo),Felipe Amorim & Nattan,nacional,forro
-2023,16,Novo Balanço,"Veigh, Bvga Beatz, Prod Malax & Supernova Ent",nacional,rap
+2023,16,Novo Balanço,"Veigh, Bvga Beatz, Prod Malax & Supernova Ent",nacional,hip hop
 2023,17,Solteiro Forçado,Ana Castela,nacional,sertanejo
 2023,18,Zona de Perigo,Leo Santana,nacional,axe
 2023,19,Manda Um Oi (Ao Vivo),Guilherme & Benuto & Simone Mendes,nacional,sertanejo

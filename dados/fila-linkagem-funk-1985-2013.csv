@@ -1,0 +1,90 @@
+ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_link,genero
+1,1989,1,Melô da Mulher Feia,Abdullah,ESTIMATIVA,,,pendente,funk
+2,1990,1,Melô do Príncipe,Guilherme Jardim,ESTIMATIVA,,,pendente,funk
+3,1991,1,Vem Amor,Cashmere,ESTIMATIVA,,,pendente,funk
+4,1993,1,Rap das Mulheres,MCs Nilson e Skell,ESTIMATIVA,,,pendente,funk
+5,1994,1,Me Leva,Latino,ESTIMATIVA,,,pendente,funk
+6,1995,1,Rap da Felicidade,Cidinho e Doca,ESTIMATIVA,,,pendente,funk
+7,1998,1,Só Love,Claudinho e Buchecha,ESTIMATIVA,,,pendente,funk
+8,1999,1,Coisa de Cinema,Claudinho e Buchecha,ESTIMATIVA,,,pendente,funk
+9,2000,1,Johnatan II,Johnatan Costa,ESTIMATIVA,,,pendente,funk
+10,2001,1,Tchutchuca,Bonde do Tigrão,ESTIMATIVA,,,pendente,funk
+11,2005,1,Atoladinha,Bola de Fogo e As Foguentas,ESTIMATIVA,,,pendente,funk
+12,2007,1,Late Que Eu Tô Passando,Gaiola das Popozudas,ESTIMATIVA,,,pendente,funk
+13,2010,1,Sou Foda,Avassaladores,ESTIMATIVA,,,pendente,funk
+14,2011,1,Megane,MC Boy do Charmes,ESTIMATIVA,,,pendente,funk
+15,2012,1,Fala Mal de Mim,Ludmilla (MC Beyoncé),ESTIMATIVA,,,pendente,funk
+16,1989,2,Rap das Aranhas,Cidinho Cambalhota,ESTIMATIVA,,,pendente,funk
+17,1990,2,Feira de Acari,MC Batata,ESTIMATIVA,,,pendente,funk
+18,1991,2,Funk América,MC Pintinho e MC Jovem,ESTIMATIVA,,,pendente,funk
+19,1993,2,Montagem Explosão,Furacão 2000,ESTIMATIVA,,,pendente,funk
+20,1994,2,Mel da Sua Boca,Copacabana Beat,ESTIMATIVA,,,pendente,funk
+21,1995,2,Rap do Silva,MC Bob Rum,ESTIMATIVA,,,pendente,funk
+22,1996,2,Nosso Sonho,Claudinho e Buchecha,ESTIMATIVA,,,pendente,funk
+23,1997,2,Meu Compromisso,Claudinho e Buchecha,ESTIMATIVA,,,pendente,funk
+24,1998,2,Princesa,MC Marcinho,ESTIMATIVA,,,pendente,funk
+25,1999,2,Motivos da Vida,MC Marcinho,ESTIMATIVA,,,pendente,funk
+26,2000,2,Sai do Chão,Bonde do Tigrão,ESTIMATIVA,,,pendente,funk
+27,2001,2,Dança da Motinha,MC Beth,ESTIMATIVA,,,pendente,funk
+28,2002,2,Estátua (Morto Vivo),Bonde do Tigrão,ESTIMATIVA,,,pendente,funk
+29,2004,2,Dako é Bom,Tati Quebra Barraco,ESTIMATIVA,,,pendente,funk
+30,2005,2,Pedala Robinho,MC Koringa,ESTIMATIVA,,,pendente,funk
+31,2006,2,Eu Tô Tranquilão,MC Sapão,ESTIMATIVA,,,pendente,funk
+32,2008,2,Bonde da Juju,MC Backdi e Bio G3,ESTIMATIVA,,,pendente,funk
+33,2010,2,Apologia,MC Daleste,ESTIMATIVA,,,pendente,funk
+34,2011,2,Tá Patrão,MC Guimê,ESTIMATIVA,,,pendente,funk
+35,2013,2,São Paulo,MC Daleste,ESTIMATIVA,,,pendente,funk
+36,1989,3,Melô do Bêbado,MC Batata,ESTIMATIVA,,,pendente,funk
+37,1990,3,Resposta das Aranhas,Dercy Gonçalves,ESTIMATIVA,,,pendente,funk
+38,1991,3,Dulcenira,União Rap Funk,ESTIMATIVA,,,pendente,funk
+39,1993,3,Rap do Amigo,Furacão 2000 (vários),ESTIMATIVA,,,pendente,funk
+40,1994,3,Só Você,Latino,ESTIMATIVA,,,pendente,funk
+41,1995,3,Rap do Solitário,MC Marcinho,ESTIMATIVA,,,pendente,funk
+42,1996,3,Rap do Salgueiro,Claudinho e Buchecha,ESTIMATIVA,,,pendente,funk
+43,1997,3,Toda Linda,Claudinho e Buchecha,ESTIMATIVA,,,pendente,funk
+44,1998,3,Garota Nota 100,MC Marcinho,ESTIMATIVA,,,pendente,funk
+45,2001,3,Um Tapinha Não Dói,MC Naldinho e MC Beth,ESTIMATIVA,,,pendente,funk
+46,2004,3,Kabo Kaki,Tati Quebra Barraco,ESTIMATIVA,,,pendente,funk
+47,2005,3,Diretoria,MC Sapão,ESTIMATIVA,,,pendente,funk
+48,2006,3,Adultério,Mr. Catra,ESTIMATIVA,,,pendente,funk
+49,2008,3,O Tamborzão Tá Rolando,MC Koringa,ESTIMATIVA,,,pendente,funk
+50,2011,3,As Mina do Kit,MC Nego Blue,ESTIMATIVA,,,pendente,funk
+51,2012,3,Ela é Top,MC Bola,ESTIMATIVA,,,pendente,funk
+52,2013,3,Aquecimento das Maravilhas,Bonde das Maravilhas,ESTIMATIVA,,,pendente,funk
+53,1989,4,Entre Nessa Onda,MC Batata,ESTIMATIVA,,,pendente,funk
+54,1990,4,Melô do Terror,Regina Casé e Luiz Fernando Guimarães,ESTIMATIVA,,,pendente,funk
+55,1993,4,Rap de Santa Cruz,Furacão 2000 (vários),ESTIMATIVA,,,pendente,funk
+56,1994,4,Não Adianta Chorar,Latino,ESTIMATIVA,,,pendente,funk
+57,1995,4,Rap da Estrada da Posse,Coiote e Raposão,ESTIMATIVA,,,pendente,funk
+58,1996,4,Te Namorar,Latino,ESTIMATIVA,,,pendente,funk
+59,1997,4,Uma Noite e Meia,Claudinho e Buchecha,ESTIMATIVA,,,pendente,funk
+60,1999,4,Enquanto Eu Viver,Claudinho e Buchecha,ESTIMATIVA,,,pendente,funk
+61,2005,4,Som de Preto,Amilcka e Chocolate,ESTIMATIVA,,,pendente,funk
+62,2011,4,Parado na Esquina,MC Roba a Cena,ESTIMATIVA,,,pendente,funk
+63,2012,4,Os Caras do Momento,Nego do Borel,ESTIMATIVA,,,pendente,funk
+64,2013,4,Bigode Grosso,MC Marcelly,ESTIMATIVA,,,pendente,funk
+65,1989,5,Rap do Arrastão,Ademir Lemos,ESTIMATIVA,,,pendente,funk
+66,1993,5,Brincar de Amar,You Can Dance,ESTIMATIVA,,,pendente,funk
+67,1994,5,De Bar em Bar,Tchello,ESTIMATIVA,,,pendente,funk
+68,1995,5,Rap Endereço dos Bailes,Júnior e Leonardo,ESTIMATIVA,,,pendente,funk
+69,1996,5,Eu Amo Você,Latino,ESTIMATIVA,,,pendente,funk
+70,2011,5,Jorginho Me Empresta a 12,MC Carol,ESTIMATIVA,,,pendente,funk
+71,2012,5,Eu Sou Patrão Não Funcionário,Menor do Chapa,ESTIMATIVA,,,pendente,funk
+72,2013,5,Mais Amor Menos Recalque,MC Daleste,ESTIMATIVA,,,pendente,funk
+73,1989,6,Melô dos Números,Abdullah,ESTIMATIVA,,,pendente,funk
+74,1993,6,Vou Te Mostrar,You Can Dance,ESTIMATIVA,,,pendente,funk
+75,1994,6,Sinto Saudade,Mike Dee,ESTIMATIVA,,,pendente,funk
+76,1995,6,Rap do Festival,Danda e Taffarel,ESTIMATIVA,,,pendente,funk
+77,1996,6,Favela Também é Arte,Mister Catra e Doutor Rocha,ESTIMATIVA,,,pendente,funk
+78,2011,6,Minha Avó Tá Maluca,MC Carol,ESTIMATIVA,,,pendente,funk
+79,2012,6,Mulher do Poder,MC Pocahontas,ESTIMATIVA,,,pendente,funk
+80,1989,7,Melô do Bicho,Guto & Cia,ESTIMATIVA,,,pendente,funk
+81,1994,7,Rap da Diferença,Markinhos e Dollores,ESTIMATIVA,,,pendente,funk
+82,1995,7,Rap do Amor,Sinistro e Mião,ESTIMATIVA,,,pendente,funk
+83,1996,7,Vem Pra Mim,MC Marcinho e Cláudia Mel,ESTIMATIVA,,,pendente,funk
+84,2012,7,Meu Namorado é Mó Otário,MC Carol,ESTIMATIVA,,,pendente,funk
+85,1989,8,Melô da Funabem,Equipe Super Quente,ESTIMATIVA,,,pendente,funk
+86,1995,8,Rap da Rocinha,MC Neném,ESTIMATIVA,,,pendente,funk
+87,2012,8,Deusa da Ostentação,MC Daleste,ESTIMATIVA,,,pendente,funk
+88,1995,9,Rap do Trem,Marcelo e Pulunga,ESTIMATIVA,,,pendente,funk
+89,1995,10,Anjo,You Can Dance,ESTIMATIVA,,,pendente,funk

@@ -22,7 +22,8 @@ Antes de mexer nos arquivos no PC, rode `git pull`.
   nunca peça a chave em chat, print ou arquivo versionado.
 - Cota gratuita: ~100 buscas/dia. O script salva progresso em
   `dados/fila-linkagem-prioritaria-1985-2018.csv`,
-  `dados/fila-linkagem-2019-2025.csv` e
+  `dados/fila-linkagem-2019-2025.csv`,
+  `dados/fila-linkagem-funk-1985-2013.csv` e
   `dados/fila-linkagem-1965-1984.csv` (sempre por último) e continua de onde parou. Status: `linkado` (oficial), `revisar` (conferir à mão),
   `pendente`, `nao_encontrado`.
 - Meta atual: fechar o lote de impacto (top 10/ano, 1985–2018 = 340).
@@ -71,8 +72,13 @@ modificada ou removida. O robô do GitHub segue linkando sozinho.
 - Nacional e internacional sempre separados, também em "Tanto faz".
 - Ano + gênero: as 20 mais tocadas do gênero no ano.
   Gênero sem ano: até 5 maiores sucessos de cada ano, ano a ano.
-- Gênero só existe para as 20 primeiras de cada ano desde 1985
+- Gênero existe para as 20 primeiras de cada ano desde 1985 e para os funks
   (`dados/classificacao-generos.csv`).
+- Funk ampliado: `dados/funk-1985-2013.csv` (lista do dono) entra só nas
+  buscas; as repetidas ficam com a versão da base. Inclui pop-funk 2012+
+  (Anitta, Ludmilla).
+- Lista sugerida: internacional só pop, romântico, rock e eletrônica. Hip hop
+  internacional aparece na busca, nunca na lista sugerida.
 - Favoritos: coração em cada música, salvo no aparelho.
 - Playlist inicial: 12–25 anos, 3 por ano; "Tanto faz" intercala nacional e
   internacional. Explorar um ano = 15 músicas.
