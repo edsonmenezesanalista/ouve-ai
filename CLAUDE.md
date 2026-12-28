@@ -82,6 +82,7 @@ modificada ou removida. O robô do GitHub segue linkando sozinho.
 - Freestyle (internacional, Miami bass dos bailes 1985–1995):
   `dados/freestyle-miami-bass-1985-1995.csv`, só nas buscas, igual ao hip hop.
 - Samba de raiz dos anos 80: `dados/samba-raiz-anos80.csv`, só nas buscas.
+  "Ex-Amor" vale só em 1981; a de 1974 saiu da base a pedido do dono.
 - Catálogo completo 1965–2025 (3.050 músicas): a lista sugerida usa 1985 em
   diante; a busca alcança tudo. Linkagem: top 10 primeiro, top 20 depois; fora
   deles, busca específica. Fonte 2018+ = Pro-Música Top 50 Streaming.
