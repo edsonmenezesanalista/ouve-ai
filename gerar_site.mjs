@@ -7,7 +7,7 @@
 // (p acima de 100: fora da parada). Só as buscas usam, para não mudar as playlists;
 // a de gênero mostra os que têm g.
 import { readFileSync, writeFileSync } from 'node:fs';
-import { FILAS, ler } from './filas.mjs';
+import { FILAS, ler, nomeFila } from './filas.mjs';
 
 const PAGINA = new URL('./docs/index.html', import.meta.url);
 const chave = l => `${l.ano}|${l.titulo}|${l.artista}`;
@@ -36,3 +36,10 @@ if (!bloco.test(pagina)) throw new Error('Não achei o bloco de dados (const D=[
 const json = l => JSON.stringify(l).replaceAll('</', '<\\/');
 writeFileSync(PAGINA, pagina.replace(bloco, () => `const D=${json(musicas)},\nMAIS=${json(mais)};let T`));
 console.log(`Site atualizado: ${musicas.length} músicas, ${musicas.filter(m => m.y).length} tocam na página; busca por artista em ${musicas.length + mais.length}.`);
+
+// O que espera a decisão do dono em docs/revisar.html
+const revisar = FILAS.flatMap(f => ler(f).filter(l => ['revisar', 'nao_encontrado'].includes(l.status_link))
+  .map(l => ({ k: `${nomeFila(f)}/${l.ordem_fila}`, a: +l.ano, t: l.titulo, ar: l.artista,
+    ...(l.status_link === 'revisar' && { y: l.youtube_id, c: l.canal }) })));
+writeFileSync(new URL('./docs/revisar.json', import.meta.url), JSON.stringify(revisar) + '\n');
+console.log(`Para revisar: ${revisar.filter(r => r.y).length}; sem vídeo: ${revisar.filter(r => !r.y).length}.`);

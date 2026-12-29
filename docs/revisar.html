@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revisar músicas — Ouve Aí</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="icone.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icone-180.png">
+<style>
+*{box-sizing:border-box;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+body{background:radial-gradient(120% 90% at 50% 0%,#3b1d5e 0%,#17102e 55%,#0d0a1a 100%) fixed;color:#fff;min-height:100vh}
+main{max-width:560px;margin:auto;padding:18px 16px 40px}
+.logo{font-size:22px;font-weight:900}.logo span{color:#ff7a3d}
+.topo{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}.topo small{opacity:.8;font-size:14px}
+.barra{height:6px;border-radius:9px;background:rgba(255,255,255,.14);overflow:hidden;margin-bottom:16px}.barra i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff7a3d,#e83e8c);transition:width .3s}
+h1{font-size:24px;line-height:1.2}.ar{opacity:.85;margin:4px 0 12px;font-size:16px}
+#video{aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden}#video iframe{display:block;width:100%;height:100%;border:0}
+.canal{font-size:14px;opacity:.85;margin:10px 0 14px;overflow-wrap:anywhere}
+button,.bt{display:block;width:100%;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff;border-radius:16px;padding:15px 10px;font-size:17px;font-weight:800;cursor:pointer;text-align:center;text-decoration:none}
+button:disabled{opacity:.4;cursor:default}
+.dupla{display:grid;grid-template-columns:1fr 1fr;gap:10px}.um{grid-template-columns:1fr}.sim{background:#1f9d62;border:0}.nao{background:#b3345a;border:0}
+.go{background:linear-gradient(90deg,#ff7a3d,#e83e8c);border:0}
+.menor{padding:11px;font-size:15px;margin-top:10px}
+.colar{display:flex;gap:8px;margin-top:10px}.colar input{flex:1;min-width:0;padding:12px 14px;border-radius:16px;border:1px solid rgba(255,255,255,.25);background:#1d1540;color:#fff;font-size:16px}.colar button{width:auto;padding:12px 16px;font-size:15px}
+.aviso{background:rgba(255,122,61,.18);border:1px solid #ff7a3d;border-radius:12px;padding:10px 12px;font-size:15px;margin:10px 0;line-height:1.4}
+ul{list-style:none;padding:0;margin:14px 0}li{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}li div{flex:1;min-width:0}li small{display:block;opacity:.7}li button{width:auto;padding:7px 12px;font-size:13px}
+p{line-height:1.5}.txt{margin:12px 0}.oculto{display:none!important}
+</style></head><body><main>
+<div class="topo"><div class="logo">Ouve <span>Aí</span></div><small id="conta"></small></div>
+<div class="barra"><i id="barra"></i></div>
+<div id="espera" class="aviso oculto"></div>
+
+<section id="ficha" class="oculto">
+<h1 id="titulo"></h1><p class="ar" id="artista"></p>
+<div id="caixa"><div id="video"><div id="yt"></div></div><p class="canal" id="canal"></p></div>
+<div id="erro" class="aviso oculto">Este vídeo não toca fora do YouTube. Recuse ou cole outro link.</div>
+<div class="dupla" id="botoes"><button class="nao" id="nao" onclick="decidir('errada')">✕ Não é essa</button><button class="sim" id="sim" onclick="decidir('certa')">✓ É a certa</button></div>
+<form class="colar" onsubmit="colar();return false"><input id="link" type="text" autocomplete="off" placeholder="Ou cole outro link do YouTube" aria-label="Outro link do YouTube"><button>Ouvir</button></form>
+<a class="bt menor" id="procurar" target="_blank" rel="noopener">🔎 Procurar no YouTube</a>
+<div class="dupla"><button class="menor" onclick="ir(-1)">← Anterior</button><button class="menor" onclick="ir(1)">Pular →</button></div>
+<button class="menor" onclick="resumo()">Ver minhas decisões</button>
+</section>
+
+<section id="fim" class="oculto">
+<h1 id="ftitulo"></h1><p class="txt" id="ftexto"></p>
+<button class="go" id="enviar" onclick="enviar()">Enviar decisões</button>
+<button class="menor oculto" id="copiar" onclick="copiar()">Copiar decisões</button>
+<ul id="lista"></ul>
+<button class="menor" id="continuar" onclick="comecar('revisar')">Continuar revisando</button>
+<button class="menor" id="semvideo" onclick="comecar('sem')"></button>
+<a class="bt menor" href="./">Ir para o site</a>
+</section>
+</main>
+<script>
+// Página do dono. As decisões ficam neste aparelho até serem enviadas como aviso no GitHub;
+// .github/workflows/revisao.yml aplica só os avisos abertos pela conta dona do repositório.
+const AVISO='https://github.com/edsonmenezesanalista/ouve-ai/issues/new',GUARDA='ouveai-revisao',LIMITE=7000;
+const el=id=>document.getElementById(id);
+let itens=[],fluxo=[],i=0,dec={},yt=null,pronto=false,outro='',espera='',tocar=false;
+function ler(){try{const d=JSON.parse(localStorage.getItem(GUARDA));return d&&typeof d==='object'?d:{}}catch{return{}}}
+function gravar(){try{localStorage.setItem(GUARDA,JSON.stringify(dec))}catch{}}
+const novas=()=>itens.filter(x=>dec[x.k]&&!dec[x.k].env),enviadas=()=>itens.filter(x=>dec[x.k]?.env);
+const faltam=t=>itens.filter(x=>(t==='sem')===!x.y&&!dec[x.k]);
+
+fetch('revisar.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(l=>{
+ itens=l;const d=ler();itens.forEach(x=>{if(d[x.k]&&(d[x.k].v||'')===(x.y||''))dec[x.k]=d[x.k]});gravar();
+ comecar('revisar')
+}).catch(()=>{el('fim').classList.remove('oculto');el('ftitulo').textContent='Não consegui carregar a lista';el('ftexto').textContent='Confira a internet e abra a página de novo.';['enviar','continuar','semvideo'].forEach(x=>el(x).classList.add('oculto'))});
+
+function comecar(t){fluxo=faltam(t);i=0;fluxo.length?mostrar():resumo()}
+function mostrar(){
+ const x=fluxo[i];outro='';el('fim').classList.add('oculto');el('ficha').classList.remove('oculto');
+ el('titulo').textContent=x.t;el('artista').textContent=x.ar+' · '+x.a;el('link').value='';
+ el('procurar').href='https://www.youtube.com/results?search_query='+encodeURIComponent(x.ar+' '+x.t+' oficial');
+ el('conta').textContent=`${i+1} de ${fluxo.length}`;el('barra').style.width=100*i/fluxo.length+'%';
+ el('nao').classList.toggle('oculto',!x.y);el('botoes').classList.toggle('um',!x.y);
+ abrirVideo(x.y,x.c?'Canal: '+x.c:'');scrollTo(0,0)}
+function abrirVideo(y,canal){
+ espera=y||'';el('erro').classList.add('oculto');el('canal').textContent=canal;
+ el('caixa').classList.toggle('oculto',!y);el('botoes').classList.toggle('oculto',!y);el('sim').disabled=!y;
+ if(!y){if(pronto)yt.stopVideo();return}
+ if(pronto)tocar?yt.loadVideoById(y):yt.cueVideoById(y);
+ else if(!el('ytapi')){const s=document.createElement('script');s.id='ytapi';s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s)}}
+function onYouTubeIframeAPIReady(){yt=new YT.Player('yt',{width:'100%',height:'100%',playerVars:{playsinline:1,rel:0},events:{
+ onReady:()=>{pronto=true;if(espera)tocar?yt.loadVideoById(espera):yt.cueVideoById(espera)},
+ onError:()=>{el('erro').classList.remove('oculto');el('sim').disabled=true}}})}
+function colar(){
+ const v=el('link').value.trim(),m=v.match(/(?:[?&]v=|youtu\.be\/|\/shorts\/|\/embed\/|\/live\/)([\w-]{11})(?![\w-])/)||v.match(/^([\w-]{11})$/);
+ if(!m){alert('Não reconheci esse link. Copie o endereço do vídeo no YouTube.');return}
+ el('link').blur();tocar=true;outro=m[1];abrirVideo(outro,'Vídeo que você colou. Ouça e toque em “É a certa”.')}
+function decidir(a){
+ const x=fluxo[i];tocar=true;
+ dec[x.k]={a:a==='certa'&&outro&&outro!==x.y?'link':a,y:a==='certa'?outro||x.y:'',v:x.y||''};gravar();
+ i+1<fluxo.length?(i++,mostrar()):resumo()}
+function ir(n){tocar=true;if(i+n>=fluxo.length)return resumo();i=Math.max(0,i+n);mostrar()}
+function desfazer(k){delete dec[k];gravar();resumo()}
+function resumo(){
+ if(pronto)yt.stopVideo();el('ficha').classList.add('oculto');el('fim').classList.remove('oculto');
+ const n=novas(),e=enviadas(),r=faltam('revisar').length,s=faltam('sem').length;
+ el('conta').textContent='';el('barra').style.width=itens.length?100*(1-r/Math.max(1,itens.filter(x=>x.y).length))+'%':'100%';
+ el('ftitulo').textContent=n.length?`${n.length} ${n.length>1?'decisões prontas':'decisão pronta'}`:r?`${r} para revisar`:'Tudo revisado! 🎉';
+ el('ftexto').textContent=n.length?'Toque em “Enviar decisões”. O GitHub abre com tudo preenchido: é só confirmar no botão verde (Create), com a sua conta.':r?'Ouça e decida quando quiser. Suas decisões ficam guardadas neste aparelho.':'O robô acrescenta novas dúvidas todo dia.';
+ el('enviar').classList.toggle('oculto',!n.length);el('copiar').classList.toggle('oculto',!n.length);
+ el('continuar').classList.toggle('oculto',!r);el('semvideo').classList.toggle('oculto',!s);el('semvideo').textContent=`Escolher vídeo para as ${s} sem vídeo`;
+ if(s===1)el('semvideo').textContent='Escolher vídeo para a música sem vídeo';
+ el('lista').replaceChildren(...n.map(x=>{
+  const li=document.createElement('li'),d=document.createElement('div'),m=document.createElement('small'),b=document.createElement('button');
+  d.textContent={certa:'✓ ',link:'🔗 ',errada:'✕ '}[dec[x.k].a]+x.t;m.textContent=x.ar+' · '+{certa:'aprovada',link:'com o link que você colou',errada:'recusada'}[dec[x.k].a];d.append(m);
+  b.textContent='Desfazer';b.onclick=()=>desfazer(x.k);li.append(d,b);return li}));
+ const a=el('espera');a.classList.toggle('oculto',!e.length);
+ if(e.length){a.textContent=`${e.length} ${e.length>1?'enviadas, esperando':'enviada, esperando'} o GitHub aplicar (uns 3 minutos). Se você não confirmou lá: `;
+  const b=document.createElement('button');b.className='menor';b.textContent='Preparar envio de novo';b.onclick=()=>{e.forEach(x=>delete dec[x.k].env);gravar();resumo()};a.append(b)}}
+const linhaDe=x=>{const d=dec[x.k];return `${d.a} ${x.k}${d.y?' '+d.y:''} | ${x.t.replace(/[\r\n`]/g,' ').slice(0,60)}`};
+function pacote(){ // cabe no endereço do GitHub; o que passar do limite fica para o próximo envio
+ const ini='Decisões da página de revisão. Não mude nada, só confirme no botão verde.\n\n```\n',vao=[];let url='';
+ for(const x of novas()){
+  const corpo=ini+[...vao,x].map(linhaDe).join('\n')+'\n```',u=AVISO+'?'+new URLSearchParams({title:`Revisão de músicas (${vao.length+1})`,body:corpo});
+  if(u.length>LIMITE)break;vao.push(x);url=u}
+ return{vao,url,ini}}
+function enviar(){
+ const{vao,url}=pacote();window.open(url,'_blank','noopener');
+ vao.forEach(x=>dec[x.k].env=Date.now());gravar();resumo()}
+function copiar(){
+ const t='Decisões da página de revisão.\n\n```\n'+novas().map(linhaDe).join('\n')+'\n```';
+ navigator.clipboard.writeText(t).then(()=>alert('Copiado! No GitHub, abra um aviso com o título “Revisão de músicas” e cole.'),()=>prompt('Copie:',t))}
+</script></body></html>

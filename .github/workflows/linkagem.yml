@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
       - name: Rodar lote do dia
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
@@ -22,8 +24,9 @@ jobs:
           node gerar_site.mjs
           git config user.name "ouve-ai-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add dados docs/index.html
+          git add dados docs
           git diff --cached --quiet || git commit -m "linkagem: lote $(date +%F)"
+          git pull --rebase
           git push
       # Commit feito pelo robô não republica o Pages sozinho; é preciso pedir.
       - name: Publicar site

@@ -35,7 +35,9 @@ Antes de mexer nos arquivos no PC, rode `git pull`.
 ## Depois de cada lote
 1. Rode `node gerar_site.mjs`: atualiza os dados de `docs/index.html`; as
    músicas com `status_link=linkado` passam a tocar dentro da página.
-   Para aprovar uma `revisar`, troque o status para `linkado` na fila.
+   As `revisar` o dono decide em `docs/revisar.html` (página sem link no site):
+   o envio abre um aviso no GitHub e `.github/workflows/revisao.yml` aplica com
+   `revisar.mjs`, só se o aviso for da conta dona. Recusada vira `nao_encontrado`.
    Origem (nacional/internacional, vale o artista principal) e gênero de cada
    música do site: `dados/classificacao-generos.csv`.
 2. Commit com mensagem `linkagem: lote <data> (<n> músicas)` e push.

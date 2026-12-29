@@ -1,0 +1,39 @@
+name: Aplicar revisão
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+  pages: write
+concurrency: linkagem   # nunca ao mesmo tempo que o robô diário
+jobs:
+  aplicar:
+    # O repositório é público: só vale aviso aberto pelo dono.
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Revisão de músicas')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Aplicar decisões e salvar
+        env:
+          DECISOES: ${{ github.event.issue.body }}
+        run: |
+          node revisar.mjs
+          node gerar_site.mjs
+          git config user.name "ouve-ai-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add dados docs
+          git diff --cached --quiet || git commit -m "revisão: decisões do dono $(date +%F)"
+          git pull --rebase
+          git push
+      # Commit feito pelo robô não republica o Pages sozinho; é preciso pedir.
+      - name: Publicar site
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Responder e fechar o aviso
+        env:
+          NUMERO: ${{ github.event.issue.number }}
+        run: gh issue close "$NUMERO" --comment "$(cat resumo-revisao.txt)"

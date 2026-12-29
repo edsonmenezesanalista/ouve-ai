@@ -4,6 +4,9 @@ import { readFileSync, writeFileSync } from 'node:fs';
 export const FILAS = ['fila-linkagem-prioritaria-1985-2018.csv', 'fila-linkagem-2019-2025.csv', 'fila-linkagem-funk-1985-2013.csv', 'fila-linkagem-freestyle-1985-1995.csv', 'fila-linkagem-samba-anos80.csv', 'fila-linkagem-1965-1984.csv']
   .map(nome => new URL(`./dados/${nome}`, import.meta.url));
 
+// "prioritaria-1985-2018", "2019-2025"…: identifica a fila na página de revisão
+export const nomeFila = f => f.pathname.split('/').pop().replace(/^fila-linkagem-|\.csv$/g, '');
+
 function campos(linha) {
   const vals = []; let atual = '', aspas = false;
   for (let i = 0; i < linha.length; i++) {
