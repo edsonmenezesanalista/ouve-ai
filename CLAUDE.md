@@ -91,3 +91,6 @@ modificada ou removida. O robô do GitHub segue linkando sozinho.
 - Favoritos: coração em cada música, salvo no aparelho.
 - Playlist inicial: 12–25 anos, 3 por ano; "Tanto faz" intercala nacional e
   internacional. Explorar um ano = 15 músicas.
+- Compartilhar leva um link que abre direto na playlist (`?nasc=1983&tipo=tudo`)
+  ou no ano explorado (`?ano=1995&tipo=nacional`), sem mexer na "Minha lista" de
+  quem recebe. Cartão do WhatsApp: `docs/cartao.jpg` + metas `og:` no topo.

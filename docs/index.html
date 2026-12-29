@@ -1,5 +1,11 @@
 <!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ouve Aí — as músicas da sua vida em um toque</title>
+<meta name="description" content="Diga o ano em que você nasceu e ouça as músicas que marcaram a sua vida. É grátis e abre na hora.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Ouve Aí"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Ouve Aí — as músicas da sua vida em um toque">
+<meta property="og:description" content="Diga o ano em que você nasceu e ouça as músicas que marcaram a sua vida. É grátis e abre na hora.">
+<meta property="og:image" content="https://edsonmenezesanalista.github.io/ouve-ai/cartao.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Mulher de fones de ouvido ouvindo música ao pôr do sol">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icone.svg" type="image/svg+xml"><link rel="icon" href="icone-180.png" type="image/png" sizes="180x180"><link rel="apple-touch-icon" href="icone-180.png">
 <link rel="preload" as="image" href="capa.webp">
 <style>
@@ -210,13 +216,15 @@ function abrir(l,{titulo='Para você',porAno=true,cab=d=>d.a,toca=true,vazio='Ne
  el('grid').innerHTML=l.map((d,i)=>(!porAno||i&&cab(l[i-1])===cab(d)?'':`<h3 class="anohead">${cab(d)}</h3>`)+linha(d,i)).join('')||`<p>${vazio}</p>`;
  mostrar('res');marcar();
  const f=l.filter(d=>d.y);if(toca&&f.length){fila=f;play(0)}}
-function montar(){
- const nasc=+el('nasc').value;
+// doLink: ano que veio num link compartilhado; não mexe na "Minha lista" de quem recebeu.
+function montar(doLink){
+ const nasc=doLink||+el('nasc').value;
  if(!nasc){alert('Escolha seu ano de nascimento');el('nasc').focus();return}
- guardar({nasc,tipo:T});
+ if(!doLink)guardar({nasc,tipo:T});
+ partilha={nasc,tipo:T};
  const ini=Math.min(nasc+12,anos[anos.length-1]-4),fim=Math.max(nasc+25,anos[0]+4);
- vezInt=false;abrir(anos.filter(a=>a>=ini&&a<=fim).flatMap(a=>doAno(a,3,true)))}
-function explorar(a){vezInt=false;abrir(doAno(a,15),{titulo:'Sucessos de '+a,porAno:false})}
+ vezInt=false;abrir(anos.filter(a=>a>=ini&&a<=fim).flatMap(a=>doAno(a,3,true)),doLink?{titulo:'Quem nasceu em '+nasc}:{})}
+function explorar(a){partilha={ano:a,tipo:T};vezInt=false;abrir(doAno(a,15),{titulo:'Sucessos de '+a,porAno:false})}
 
 // "Minha lista" guarda só a escolha, neste aparelho; a lista é remontada com os vídeos atuais.
 function salva(){try{const s=JSON.parse(localStorage.getItem('ouveai-lista'));return s&&s.nasc&&s.tipo?s:null}catch{return null}}
@@ -269,10 +277,19 @@ function favoritar(i,b){
 function verFavoritos(){
  const f=favoritos();
  abrir(f.map(k=>D.find(d=>chave(d)===k)||MAIS.find(d=>chave(d)===k)).filter(Boolean),{titulo:'Meus favoritos',porAno:false,vazio:'Toque no coração de uma música para guardar aqui.'})}
+// O link leva a última playlist montada (ou o ano explorado) e abre direto nela.
+let partilha=null;
 function compartilhar(){
- const nasc=el('nasc').value,txt=nasc?`Ouve aí: as músicas de quem nasceu em ${nasc} 🎵`:'Ouve aí: as músicas da sua vida 🎵';
- if(navigator.share)navigator.share({title:'Ouve Aí',text:txt,url:location.href}).catch(()=>{});
- else navigator.clipboard.writeText(txt+' '+location.href).then(()=>alert('Link copiado!'),()=>prompt('Copie o link:',location.href))}
+ const {nasc,ano}=partilha||{},url=location.origin+location.pathname+(partilha?'?'+new URLSearchParams(partilha):''),
+  txt=nasc?`Ouve aí: as músicas de quem nasceu em ${nasc} 🎵`:ano?`Ouve aí: os sucessos de ${ano} 🎵`:'Ouve aí: as músicas da sua vida 🎵';
+ if(navigator.share)navigator.share({title:'Ouve Aí',text:txt,url}).catch(()=>{});
+ else navigator.clipboard.writeText(txt+' '+url).then(()=>alert('Link copiado!'),()=>prompt('Copie o link:',url))}
+function abrirLink(){
+ const p=new URLSearchParams(location.search),nasc=+p.get('nasc'),ano=+p.get('ano'),valeNasc=[...el('nasc').options].some(o=>nasc&&+o.value===nasc);
+ if(!valeNasc&&!anos.includes(ano))return;
+ T=['nacional','internacional'].find(t=>t===p.get('tipo'))||'tudo';
+ history.replaceState({tela:'tela1'},'',location.pathname);
+ valeNasc?montar(nasc):explorar(ano)}
 
 function linha(d,i){
  const fav=favoritos().includes(chave(d));
@@ -304,4 +321,5 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 function passo(n){if(fila.length)play((atual+n+fila.length)%fila.length)}
 function fechar(){telaAcesa(false);if(pronto)yt.stopVideo();fila=[];el('player').style.display='none';document.body.classList.remove('tocando');marcar()}
 function marcar(){const y=fila[atual]&&fila[atual].y;document.querySelectorAll('.linha').forEach(c=>c.classList.toggle('on',!!y&&c.dataset.y===y))}
+abrirLink();
 </script></body></html>
