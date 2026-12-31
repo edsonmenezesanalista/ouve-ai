@@ -1,4 +1,4 @@
-# Ouve Aí — projeto (nome de trabalho, complemento a decidir)
+# Parada Retrô — projeto (nome escolhido em 31/12/2026; antes, "Ouve Aí")
 
 Site brasileiro estilo The Nostalgia Machine, público principal 30–50 anos.
 Primeiro projeto conjunto Edson + Muse. Decisões do Edson (26/12/2026):

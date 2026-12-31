@@ -1,6 +1,6 @@
-# Ouve Aí — tarefa única para o Claude Code
+# Parada Retrô — tarefa única para o Claude Code
 
-Você está na pasta do projeto **Ouve Aí**: site brasileiro de nostalgia
+Você está na pasta do projeto **Parada Retrô**: site brasileiro de nostalgia
 musical (estilo The Nostalgia Machine), público 30–50 anos, hospedagem
 grátis no GitHub Pages. Leia `PROJETO.md` para as decisões do dono.
 
@@ -48,7 +48,7 @@ Antes de mexer nos arquivos no PC, rode `git pull`.
    (sem README, sem .gitignore — já existem aqui).
 2. Nesta pasta:
    ```bash
-   git init && git add . && git commit -m "Ouve Aí: base, protótipo e linkagem inicial"
+   git init && git add . && git commit -m "Parada Retrô: base, protótipo e linkagem inicial"
    git branch -M main
    git remote add origin https://github.com/SEU-USUARIO/ouve-ai.git
    git push -u origin main
@@ -95,7 +95,7 @@ modificada ou removida. O robô do GitHub segue linkando sozinho.
   internacional. Explorar um ano = 15 músicas.
 - Compartilhar leva um link que abre direto na playlist (`?nasc=1983&tipo=tudo`)
   ou no ano explorado (`?ano=1995&tipo=nacional`), sem mexer na "Minha lista" de
-  quem recebe. Cartão do WhatsApp: `docs/cartao.jpg` + metas `og:` no topo.
+  quem recebe. Cartão do WhatsApp: `docs/cartao-2.jpg` + metas `og:` no topo.
 - Músicas em dúvida resolvidas em 31/12/2026 (46 de 48). Ficam em `revisar` por
   falta de versão oficial: "All for Love" (Michael Bolton, 2002) e "Famosinha"
   (2025).

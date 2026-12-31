@@ -1,13 +1,13 @@
 <!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ouve Aí — as músicas da sua vida em um toque</title>
+<title>Parada Retrô — as músicas da sua vida em um toque</title>
 <meta name="description" content="Diga o ano em que você nasceu e ouça as músicas que marcaram a sua vida. É grátis e abre na hora.">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Ouve Aí"><meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Ouve Aí — as músicas da sua vida em um toque">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Parada Retrô"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Parada Retrô — as músicas da sua vida em um toque">
 <meta property="og:description" content="Diga o ano em que você nasceu e ouça as músicas que marcaram a sua vida. É grátis e abre na hora.">
-<meta property="og:image" content="https://edsonmenezesanalista.github.io/ouve-ai/cartao.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Mulher de fones de ouvido ouvindo música ao pôr do sol">
+<meta property="og:image" content="https://edsonmenezesanalista.github.io/ouve-ai/cartao-2.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Mulher de fones de ouvido ouvindo música ao pôr do sol">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icone.svg" type="image/svg+xml"><link rel="icon" href="icone-180.png" type="image/png" sizes="180x180"><link rel="apple-touch-icon" href="icone-180.png">
-<link rel="manifest" href="app.webmanifest"><meta name="theme-color" content="#17102e"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Ouve Aí"><meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="app.webmanifest"><meta name="theme-color" content="#17102e"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Parada Retrô"><meta name="apple-mobile-web-app-status-bar-style" content="black">
 <link rel="preload" as="image" href="capa.webp">
 <style>
 *{box-sizing:border-box;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
@@ -153,7 +153,7 @@ body.tocando .tela{min-height:calc(100svh - 230px)}
 </style></head><body>
 
 <div class="tela" id="tela1">
-<div class="logo">Ouve <span>Aí</span></div>
+<div class="logo">Parada <span>Retrô</span></div>
 <h1>As músicas da sua vida em um toque.</h1>
 <p class="sub">A sua melhor experiência para voltar no tempo.</p>
 <div class="opcoes" id="opcoes">
@@ -164,11 +164,11 @@ body.tocando .tela{min-height:calc(100svh - 230px)}
 </div></div>
 
 <div class="tela oculto" id="tela2">
-<div class="logo">Ouve <span>Aí</span></div>
+<div class="logo">Parada <span>Retrô</span></div>
 <h1>Em que ano você nasceu?</h1>
 <p class="sub">Vamos montar uma playlist que te faça voltar no tempo.</p>
 <select id="nasc" aria-label="Ano de nascimento"><option value="">Ano de nascimento</option></select>
-<button class="go" onclick="montar()">▶ &nbsp;Ouve aí</button>
+<button class="go" onclick="montar()">▶ &nbsp;Tocar</button>
 <button class="voltar" onclick="voltar()">← voltar</button>
 <p class="rotulo">ou explore um ano específico</p>
 <div class="anos" id="anos"></div>
@@ -184,7 +184,7 @@ body.tocando .tela{min-height:calc(100svh - 230px)}
 <div class="chips"><button onclick="modo('festa')">🎉 Festa</button><button onclick="modo('jantar')">🍽️ Jantar</button><button onclick="modo('treino')">🏃 Treino</button><button onclick="verFavoritos()">❤️ Favoritos</button><button onclick="compartilhar()">↗ Compartilhar</button><button class="minha oculto" onclick="minhaLista()">↩ Minha lista</button></div>
 <div class="cab"><h2 id="titulo">Para você</h2><button class="voltar" onclick="voltar()">← montar outra</button></div><div id="grid"></div>
 <button class="voltar" onclick="voltar()">← montar outra</button></section>
-<footer>Ouve Aí — curadoria gratuita. Clipes gratuitos via player oficial do YouTube, sempre que possível dos canais dos artistas e gravadoras. <a href="creditos.html">Créditos e informações legais</a> · <a href="privacidade.html">Privacidade</a><br><br>O Ouve Aí não ganha dinheiro com as músicas: não há monetização sobre o uso delas. As músicas e os vídeos são de terceiros, publicados no YouTube e exibidos pelo player oficial. Eventuais anúncios são do YouTube.</footer>
+<footer>Parada Retrô — curadoria gratuita. Clipes gratuitos via player oficial do YouTube, sempre que possível dos canais dos artistas e gravadoras. <a href="creditos.html">Créditos e informações legais</a> · <a href="privacidade.html">Privacidade</a><br><br>A Parada Retrô não ganha dinheiro com as músicas: não há monetização sobre o uso delas. As músicas e os vídeos são de terceiros, publicados no YouTube e exibidos pelo player oficial. Eventuais anúncios são do YouTube.</footer>
 
 <div id="onda"><i></i></div>
 <div id="player"><div id="video"><div id="yt"></div></div>
@@ -307,8 +307,8 @@ function verFavoritos(){
 let partilha=null;
 function compartilhar(){
  const {nasc,ano}=partilha||{},url=location.origin+location.pathname+(partilha?'?'+new URLSearchParams(partilha):''),
-  txt=nasc?`Ouve aí: as músicas de quem nasceu em ${nasc} 🎵`:ano?`Ouve aí: os sucessos de ${ano} 🎵`:'Ouve aí: as músicas da sua vida 🎵';
- if(navigator.share)navigator.share({title:'Ouve Aí',text:txt,url}).catch(()=>{});
+  txt=nasc?`Parada Retrô: as músicas de quem nasceu em ${nasc} 🎵`:ano?`Parada Retrô: os sucessos de ${ano} 🎵`:'Parada Retrô: as músicas da sua vida 🎵';
+ if(navigator.share)navigator.share({title:'Parada Retrô',text:txt,url}).catch(()=>{});
  else navigator.clipboard.writeText(txt+' '+url).then(()=>alert('Link copiado!'),()=>prompt('Copie o link:',url))}
 function abrirLink(){
  const p=new URLSearchParams(location.search),nasc=+p.get('nasc'),ano=+p.get('ano'),valeNasc=[...el('nasc').options].some(o=>nasc&&+o.value===nasc);
