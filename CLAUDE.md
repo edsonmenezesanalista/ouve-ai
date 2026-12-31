@@ -44,18 +44,18 @@ Antes de mexer nos arquivos no PC, rode `git pull`.
 3. Relate: quantas linkaram, quantas foram para revisar, quantas faltam.
 
 ## Publicar no GitHub (uma vez)
-1. Dono cria conta gratuita em github.com e repositório público `ouve-ai`
+1. Dono cria conta gratuita em github.com e repositório público `parada-retro`
    (sem README, sem .gitignore — já existem aqui).
 2. Nesta pasta:
    ```bash
    git init && git add . && git commit -m "Parada Retrô: base, protótipo e linkagem inicial"
    git branch -M main
-   git remote add origin https://github.com/SEU-USUARIO/ouve-ai.git
+   git remote add origin https://github.com/SEU-USUARIO/parada-retro.git
    git push -u origin main
    ```
 3. No GitHub: Settings → Pages → Source: branch `main`, pasta `/docs`
    (o GitHub Pages só aceita a raiz ou `/docs`).
-   Site nasce em `https://SEU-USUARIO.github.io/ouve-ai/`.
+   Site nasce em `https://SEU-USUARIO.github.io/parada-retro/`.
 
 ## Regras do projeto (não quebrar)
 - Nada explícito sobre "juventude"/algoritmo na interface. Idade é campo
@@ -106,3 +106,7 @@ modificada ou removida. O robô do GitHub segue linkando sozinho.
 - `docs/privacidade.html` descreve o que o site guarda: se mudar o que é guardado
   ou entrar contador de visitas, atualizar a página junto. Aplicativo:
   `docs/app.webmanifest`. Mapa para o Google: `docs/sitemap.xml`.
+- Repositório renomeado de `ouve-ai` para `parada-retro` em 31/12/2026 (pelo dono).
+  Site: `https://edsonmenezesanalista.github.io/parada-retro/`. As chaves
+  `ouveai-*` guardadas no aparelho continuam com o nome antigo de propósito:
+  trocar apagaria a lista e os favoritos de quem já usa.

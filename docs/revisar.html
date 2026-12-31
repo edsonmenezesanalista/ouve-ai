@@ -50,7 +50,7 @@ p{line-height:1.5}.txt{margin:12px 0}.oculto{display:none!important}
 <script>
 // Página do dono. As decisões ficam neste aparelho até serem enviadas como aviso no GitHub;
 // .github/workflows/revisao.yml aplica só os avisos abertos pela conta dona do repositório.
-const AVISO='https://github.com/edsonmenezesanalista/ouve-ai/issues/new',GUARDA='ouveai-revisao',LIMITE=7000;
+const AVISO='https://github.com/edsonmenezesanalista/parada-retro/issues/new',GUARDA='ouveai-revisao',LIMITE=7000;
 const el=id=>document.getElementById(id);
 let itens=[],fluxo=[],i=0,dec={},yt=null,pronto=false,outro='',espera='',tocar=false;
 function ler(){try{const d=JSON.parse(localStorage.getItem(GUARDA));return d&&typeof d==='object'?d:{}}catch{return{}}}
