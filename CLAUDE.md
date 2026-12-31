@@ -96,3 +96,8 @@ modificada ou removida. O robô do GitHub segue linkando sozinho.
 - Compartilhar leva um link que abre direto na playlist (`?nasc=1983&tipo=tudo`)
   ou no ano explorado (`?ano=1995&tipo=nacional`), sem mexer na "Minha lista" de
   quem recebe. Cartão do WhatsApp: `docs/cartao.jpg` + metas `og:` no topo.
+- Músicas em dúvida resolvidas em 31/12/2026 (46 de 48). Ficam em `revisar` por
+  falta de versão oficial: "All for Love" (Michael Bolton, 2002) e "Famosinha"
+  (2025).
+- Celular: tela das músicas compacta (atalhos em 3 colunas, player com título e
+  símbolos numa linha). O clipe não pode ter menos de 200 px (regra do YouTube).

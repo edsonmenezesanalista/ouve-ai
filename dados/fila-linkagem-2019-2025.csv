@@ -9,12 +9,12 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 8,2025,2,Tubarões (Ao Vivo),Diego & Victor Hugo,MEDIDO,H7wRZV0ylaU,Diego e Victor Hugo,linkado
 9,2024,2,Me Leva Pra Casa / Escrito Nas Estrelas / Saudade (Ao Vivo),Lauana Prado,MEDIDO,1lVrYNhUkJg,Lauana Prado,linkado
 10,2023,2,Nosso Quadro,AgroPlay & Ana Castela,MEDIDO,r9GrcxTGNWg,AgroPlay,linkado
-11,2022,2,Malvadão 3,"Xamã, Gustah & Neo Beats",MEDIDO,53qtnQiCBns,Fabio Roseno,revisar
+11,2022,2,Malvadão 3,"Xamã, Gustah & Neo Beats",MEDIDO,i9NOkjmBszo,Bagua Records,linkado
 12,2021,2,Facas (Ao Vivo),Diego & Victor Hugo e Bruno & Marrone,RECONSTRUIDO,SUqwNxj4xiQ,Diego & Victor Hugo - Topic,linkado
 13,2020,2,A Gente Fez Amor (Ao Vivo),Gusttavo Lima,RECONSTRUIDO,SvQx5FMEVmE,Gusttavo Lima Oficial,linkado
 14,2019,2,Bebi Liguei (Ao Vivo),Marília Mendonça,RECONSTRUIDO,2nH7xAMqD2g,Marília Mendonça,linkado
 15,2025,3,Coração Partido (Corazón Partío) (Ao Vivo),Grupo Menos É Mais,MEDIDO,n5wxZ_OBUXk,Grupo Menos é Mais,linkado
-16,2024,3,Barulho Do Foguete (Ao Vivo),Zé Neto & Cristiano,MEDIDO,q3YEtkVdu0w,Hot Gravity,revisar
+16,2024,3,Barulho Do Foguete (Ao Vivo),Zé Neto & Cristiano,MEDIDO,7t5mi3M_lAY,Zé Neto e Cristiano,linkado
 17,2023,3,Erro Gostoso (Ao Vivo),Simone Mendes,MEDIDO,mr09lDl_Tfk,Simone Mendes,linkado
 18,2022,3,Vai Lá em Casa Hoje,George Henrique & Rodrigo feat. Marília Mendonça,MEDIDO,r2ma8WPRppk,George Henrique e Rodrigo,linkado
 19,2021,3,"Ele É Ele, Eu Sou Eu",Wesley Safadão e Os Barões da Pisadinha,RECONSTRUIDO,CCZVUcadB2s,Wesley Safadão,linkado
@@ -38,17 +38,17 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 37,2024,6,Dois Tristes (Ao Vivo),Simone Mendes,MEDIDO,KPQkb2AuXSw,Simone Mendes,linkado
 38,2023,6,Oi Balde (Ao Vivo),Zé Neto & Cristiano,MEDIDO,HK7bSTeQw6U,Zé Neto e Cristiano,linkado
 39,2022,6,Termina Comigo Antes,Gusttavo Lima,MEDIDO,vdIyWTlpQ68,Gusttavo Lima Oficial,linkado
-40,2021,6,Esquema Preferido,Os Barões da Pisadinha,RECONSTRUIDO,Z_kxneZLVfU,Super Letra,revisar
+40,2021,6,Esquema Preferido,Os Barões da Pisadinha,RECONSTRUIDO,TCLGN6m6AMI,BaroesPisadinhaVEVO,linkado
 41,2020,6,Litrão (Ao Vivo),Matheus & Kauan,RECONSTRUIDO,iuxuWLaY7ps,Matheus & Kauan - Topic,linkado
 42,2019,6,Vou Ter Que Superar (Ao Vivo),Matheus & Kauan e Marília Mendonça,RECONSTRUIDO,oaeE4hgHiFo,Info Marília Mendonça,linkado
 43,2025,7,Famosinha,"Dj Caio Vieira, Mc Meno K, Mc Rodrigo Do Cn",MEDIDO,9jM2aMsrpYQ,LOCKDOWN PRODUTORA,revisar
-44,2024,7,"Let’s Go 4 (Feat. Mc Davi, Mc Don Juan, Mc Kadu, Mc GH Do 7, Mc GP & TrapLaudo)","Mc IG, Mc PH, Mc Ryan SP & Mc Luki",MEDIDO,kN791Feqa4o,MC IG 🔺,revisar
+44,2024,7,"Let’s Go 4 (Feat. Mc Davi, Mc Don Juan, Mc Kadu, Mc GH Do 7, Mc GP & TrapLaudo)","Mc IG, Mc PH, Mc Ryan SP & Mc Luki",MEDIDO,zG5gWncAhls,GR6 EXPLODE,linkado
 45,2023,7,Lapada Dela (Ao Vivo),Grupo Menos É Mais & Matheus Fernandes,MEDIDO,fd3PJfv7SaY,Grupo Menos é Mais,linkado
 46,2022,7,Malvada,Zé Felipe,MEDIDO,r0mNwyywHIY,Zé Felipe,linkado
 47,2021,7,Ficha Limpa,Gusttavo Lima,RECONSTRUIDO,_7DKuv_xsuY,Gusttavo Lima Oficial,linkado
 48,2020,7,Barzinho Aleatório (Ao Vivo),Zé Neto & Cristiano,RECONSTRUIDO,hjc1dCyodG4,Zé Neto e Cristiano,linkado
 49,2019,7,Todo Mundo Vai Sofrer (Ao Vivo),Marília Mendonça,RECONSTRUIDO,ILADw1aretk,Marília Mendonça,linkado
-50,2025,8,"Oh Garota Eu Quero Você Só Pra Mim (Feat. Dj Lc Da Roça, Mc K9, Mc Rodrigo Do Cn & Mc Pl Alves)","Oruam, Zé Felipe, Mc Tuto",MEDIDO,F4J0adUWKz4,AQUI É FUNK,revisar
+50,2025,8,"Oh Garota Eu Quero Você Só Pra Mim (Feat. Dj Lc Da Roça, Mc K9, Mc Rodrigo Do Cn & Mc Pl Alves)","Oruam, Zé Felipe, Mc Tuto",MEDIDO,sIkIzcYpouA,Mainstreet Records,linkado
 51,2024,8,Anestesiado (Ao Vivo),Murilo Huff,MEDIDO,qs3EwodfFgs,Murilo Huff,linkado
 52,2023,8,Tá Ok,Dennis & MC Kevin o Chris,MEDIDO,aHBW_Nd_z8k,DENNIS,linkado
 53,2022,8,Balanço da Rede,Matheus Fernandes & Xand Avião,MEDIDO,vAM1xXdRnH0,Matheus Fernandes,linkado
@@ -65,7 +65,7 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 64,2025,10,Cópia Proibida,Léo Foguete,MEDIDO,KgOHOREvPdk,Léo Foguete 🚀,linkado
 65,2024,10,Vazou Na Braquiara (Ao Vivo),Hugo & Guilherme,MEDIDO,t5rsLUO5zD8,Hugo e Guilherme,linkado
 66,2023,10,Duas Três,"Guilherme & Benuto, Ana Castela & Adriano Rhod",MEDIDO,z4H_Is0Jp4w,Guilherme e Benuto,linkado
-67,2022,10,Sentadona S2,"Davi Kneip, MC Frog, DJ Gabriel do Borel & Luísa Sonza",MEDIDO,FOWWZtZzhy8,Funk de BH,revisar
+67,2022,10,Sentadona S2,"Davi Kneip, MC Frog, DJ Gabriel do Borel & Luísa Sonza",MEDIDO,VKaLjHZJ-GY,Luísa Sonza,linkado
 68,2021,10,Sigilo,Guilherme & Benuto,RECONSTRUIDO,-4RgdOnGih0,Guilherme e Benuto,linkado
 69,2020,10,Sentadão,"Pedro Sampaio, Felipe Original e JS o Mão de Ouro",RECONSTRUIDO,xHhQ9nVKra0,PEDRO SAMPAIO,linkado
 70,2019,10,Tijolão (Ao Vivo),Jorge & Mateus,RECONSTRUIDO,8eOrHFape5I,Jorge & Mateus Oficial,linkado
@@ -76,25 +76,25 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 75,2021,11,Troca de Calçada,Marília Mendonça,RECONSTRUIDO,WkYqQctOi9g,Marília Mendonça,linkado
 76,2020,11,Com ou Sem Mim,Gustavo Mioto,RECONSTRUIDO,GqR1MYm5o6U,Gustavo Mioto - Topic,linkado
 77,2019,11,Ciumeira (Ao Vivo),Marília Mendonça,RECONSTRUIDO,KbRtA_brCQ0,Marília Mendonça,linkado
-78,2025,12,Posso Até Não Te Dar Flores (Feat. Dj Davi Dogdog),"Dj Japa Nk, Mc Meno K, Mc Ryan Sp, Mc Jacaré",MEDIDO,ztC8bM-EYOg,MC Ryan SP,revisar
-79,2024,12,Quero Te Encontrar,"Dj Lg Prod, Dj Jz & Mc Mininin",MEDIDO,EQzM0PN4t2g,Humberto e Ronaldo,revisar
+78,2025,12,Posso Até Não Te Dar Flores (Feat. Dj Davi Dogdog),"Dj Japa Nk, Mc Meno K, Mc Ryan Sp, Mc Jacaré",MEDIDO,ztC8bM-EYOg,MC Ryan SP,linkado
+79,2024,12,Quero Te Encontrar,"Dj Lg Prod, Dj Jz & Mc Mininin",MEDIDO,EQzM0PN4t2g,Humberto e Ronaldo,linkado
 80,2023,12,Eu Gosto Assim (Ao Vivo),Gustavo Mioto & Mari Fernandez,MEDIDO,5dqvZ86VJlI,Gustavo Mioto - Topic,linkado
 81,2022,12,Haja Colírio (Ao Vivo),Guilherme & Benuto feat. Hugo & Guilherme,MEDIDO,G9Bi3DUyL6Y,Guilherme & Benuto - Topic,linkado
 82,2021,12,Foi Pá Pum,Simone & Simaria,RECONSTRUIDO,vsM_oNdHvG0,Simone & Simaria - Topic,linkado
-83,2020,12,Oh Juliana,MC Niack,RECONSTRUIDO,jFW7kJDs9GY,Niack - Topic,revisar
+83,2020,12,Oh Juliana,MC Niack,RECONSTRUIDO,jFW7kJDs9GY,Niack - Topic,linkado
 84,2019,12,Terremoto,Anitta e Kevinho,RECONSTRUIDO,O65FBF9RamQ,Anitta,linkado
 85,2025,13,Ama Um Maloqueiro,"Rafa & Junior, Hugo & Guilherme, Dj Ari Sl",MEDIDO,nclqEBJIxWk,Rafa e Junior,linkado
 86,2024,13,Canudinho (Ao Vivo),Gusttavo Lima & Ana Castela,MEDIDO,h09p0IGiKaE,Gusttavo Lima Oficial,linkado
-87,2023,13,Coração de Gelo,WIU,MEDIDO,YIAByYgAVKQ,WE4Sessions - Topic,revisar
+87,2023,13,Coração de Gelo,WIU,MEDIDO,YIAByYgAVKQ,WE4Sessions - Topic,linkado
 88,2022,13,Pipoco,"Ana Castela, Melody & DJ Chris No Beat",MEDIDO,69JAoslGYI8,Ana Castela,linkado
 89,2021,13,Tapão na Raba,Raí Saia Rodada,RECONSTRUIDO,FnjexNf7Pdo,Raí Saia Rodada,linkado
-90,2020,13,Pot-Pourri: Melhor Eu Ir / Ligando os Fatos / Sonho de Amor / Deixa Eu Te Querer (Ao Vivo),Grupo Menos É Mais,RECONSTRUIDO,u61tjpZGl_A,Grupo Menos é Mais,revisar
-91,2019,13,Ela É do Tipo,MC Kevin o Chris,RECONSTRUIDO,B_GrvIc0dak,Kevin O Chris,revisar
-92,2025,14,Die With A Smile,Lady Gaga & Bruno Mars,MEDIDO,zgaCZOQCpp8,7clouds,revisar
+90,2020,13,Pot-Pourri: Melhor Eu Ir / Ligando os Fatos / Sonho de Amor / Deixa Eu Te Querer (Ao Vivo),Grupo Menos É Mais,RECONSTRUIDO,u61tjpZGl_A,Grupo Menos é Mais,linkado
+91,2019,13,Ela É do Tipo,MC Kevin o Chris,RECONSTRUIDO,B_GrvIc0dak,Kevin O Chris,linkado
+92,2025,14,Die With A Smile,Lady Gaga & Bruno Mars,MEDIDO,kPa7bsKwL-c,LadyGagaVEVO,linkado
 93,2024,14,Coração Partido (Corazón Partío) (Ao Vivo),Grupo Menos É Mais,MEDIDO,n5wxZ_OBUXk,Grupo Menos é Mais,linkado
 94,2023,14,A Culpa É Nossa (Ao Vivo),Maiara & Maraisa,MEDIDO,sOgYk0iXNls,Maiara e Maraisa,linkado
 95,2022,14,No Ouvidinho,Felipe Amorim,MEDIDO,eYuI4krrKBM,Felipe Amorim,linkado
-96,2021,14,Bipolar,"MC Don Juan, MC Davi e MC Pedrinho",RECONSTRUIDO,IbHvHkas9oY,DETONA FUNK BR FC,revisar
+96,2021,14,Bipolar,"MC Don Juan, MC Davi e MC Pedrinho",RECONSTRUIDO,12-3ZAsO_xA,GR6 EXPLODE,linkado
 97,2020,14,Dance Monkey,Tones and I,RECONSTRUIDO,q0hyYWKXF0Q,Tones And I,linkado
 98,2019,14,Bola Rebola,"Tropkillaz, J Balvin e Anitta feat. MC Zaac",RECONSTRUIDO,MIXVQT4bmo4,Tropkillaz - Topic,linkado
 99,2025,15,Mãe Solteira (Feat. Mc G15),"Dg E Batidão Stronda, Mc Davi, J. Eskine",MEDIDO,UTFGs46geA0,DG e Batidão Stronda,linkado
@@ -118,8 +118,8 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 117,2021,17,Arranhão,Henrique & Juliano,RECONSTRUIDO,2_xBCeBmaS8,Henrique e Juliano,linkado
 118,2020,17,Aí Eu Bebo,Maiara & Maraisa,RECONSTRUIDO,KY_6FYsX6wo,Maiara e Maraisa,linkado
 119,2019,17,Jenifer,Gabriel Diniz,RECONSTRUIDO,W10ssxG3q9E,Gabriel Diniz - Topic,linkado
-120,2025,18,Entregador De Flor (Ao Vivo),Diego & Victor Hugo,MEDIDO,rOu5AGcg-nE,Diego e Victor Hugo,revisar
-121,2024,18,Bênçãos Que Não Têm Fim (Counting My Blessings),Isadora Pompeo,MEDIDO,cq8JMx_0pJY,𝗠𝗨𝗦𝗜𝗖 + 𝗟𝗬𝗥𝗜𝗖𝗦,revisar
+120,2025,18,Entregador De Flor (Ao Vivo),Diego & Victor Hugo,MEDIDO,TvgHPioJqAY,DiegoEVictorHugoVEVO,linkado
+121,2024,18,Bênçãos Que Não Têm Fim (Counting My Blessings),Isadora Pompeo,MEDIDO,Xq_07hEF2AQ,IsadoraPompeoVEVO,linkado
 122,2023,18,Zona de Perigo,Leo Santana,MEDIDO,pW9wY_OJpVc,Léo Santana - Topic,linkado
 123,2022,18,Abalo Emocional (Ao Vivo),Luan Santana,MEDIDO,cPGKKktrObc,Luan Santana,linkado
 124,2021,18,Último Beijo,Bruno & Marrone e Wesley Safadão,RECONSTRUIDO,NBKCS3VZBbM,Bruno & Marrone,linkado
@@ -131,14 +131,14 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 130,2022,19,Cê Tá Preparada (Ao Vivo),Tayrone feat. Marília Mendonça,MEDIDO,0KvXq8WQm2M,Tayrone - Topic,linkado
 131,2021,19,Moça do Caixa,Raffa Torres,RECONSTRUIDO,7ySR4h52cjo,Raffa Torres,linkado
 132,2020,19,Na Cama Que Eu Paguei,Wesley Safadão e Zé Neto & Cristiano,RECONSTRUIDO,Jtler_CFqHI,Wesley Safadão,linkado
-133,2019,19,Gaiola É o Troco,MC Du Black,RECONSTRUIDO,13hspXgLXto,R10 O Pinta,revisar
+133,2019,19,Gaiola É o Troco,MC Du Black,RECONSTRUIDO,VvkV_ZxwOig,Lifestyle ON,linkado
 134,2025,20,Resenha Do Arrocha,"J. Eskine, Alef Donk",MEDIDO,s-utR-ZEjh8,J. Eskine,linkado
 135,2024,20,Morena De Goiânia (Ao Vivo),"Hugo & Guilherme, Maiara & Maraisa",MEDIDO,rh7bpHMRrS4,Hugo e Guilherme,linkado
 136,2023,20,Quando Apaga a Luz (Ao Vivo),Gustavo Mioto & MC Don Juan,MEDIDO,8zxfo9HeCBc,Dennys Xavier Oficial ,linkado
 137,2022,20,Ai Preto,"L7NNON, DJ Biel do Furduncinho & Bianca",MEDIDO,NbB6qMA2lts,L7NNON,linkado
 138,2021,20,Desbloqueado,Diego & Victor Hugo,RECONSTRUIDO,ZqsSr6CNjUg,Diego & Victor Hugo - Topic,linkado
 139,2020,20,Mentira,Felipe Araújo,RECONSTRUIDO,6GYbyuwhhmA,Felipe Araújo - Topic,linkado
-140,2019,20,Surtada,"Dadá Boladão, Tati Zaqui e Oik",RECONSTRUIDO,,,nao_encontrado
+140,2019,20,Surtada,"Dadá Boladão, Tati Zaqui e Oik",RECONSTRUIDO,vhPhZbO7OXE,Canal KondZilla,linkado
 141,2025,21,Saudade De Quem Eu Sou (Ao Vivo),Henrique & Juliano,MEDIDO,,,pendente
 142,2024,21,Erro Gostoso (Ao Vivo),Simone Mendes,MEDIDO,,,pendente
 143,2023,21,Faz Um Vuk Vuk (Teto Espelhado),MC Kevin o Chris & DJ NK da Serra,MEDIDO,,,pendente
