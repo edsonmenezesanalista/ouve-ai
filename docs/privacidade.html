@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ouve Aí — Privacidade</title>
+<meta name="description" content="O que o Ouve Aí guarda, o que não guarda e como apagar.">
+<link rel="icon" href="icone.svg" type="image/svg+xml"><link rel="icon" href="icone-180.png" type="image/png" sizes="180x180"><link rel="apple-touch-icon" href="icone-180.png">
+<link rel="manifest" href="app.webmanifest"><meta name="theme-color" content="#17102e">
+<style>body{background:#0d0a1a;color:#eee;font-family:system-ui,sans-serif;max-width:760px;margin:auto;padding:32px 22px;line-height:1.65}
+h1{font-size:30px}h2{margin-top:30px;font-size:20px;color:#ffb37a}a{color:#ffb37a}li{margin:6px 0}
+button{border:0;border-radius:16px;padding:13px 20px;font-size:16px;font-weight:700;color:#fff;background:linear-gradient(90deg,#ff7a3d,#e83e8c);cursor:pointer}</style></head><body>
+<h1>Privacidade</h1>
+<p>Em poucas palavras: o Ouve Aí não tem cadastro, não pede seu nome nem seu
+e-mail e não recebe o que você escolhe aqui.</p>
+
+<h2>O que fica no seu aparelho</h2>
+<ul>
+<li><strong>Minha lista:</strong> o ano de nascimento e o tipo de música que você escolheu.</li>
+<li><strong>Favoritos:</strong> as músicas em que você tocou no coração.</li>
+</ul>
+<p>Isso fica guardado só neste navegador, para você encontrar tudo quando
+voltar. Não é enviado para nós. O Ouve Aí não cria cookies próprios.</p>
+<p><button onclick="apagar()">Apagar tudo deste aparelho</button></p>
+
+<h2>Quando você compartilha</h2>
+<p>O botão Compartilhar cria um link com o ano e o tipo de música da playlist.
+Quem receber o link vê esse ano. Só é enviado se você enviar.</p>
+
+<h2>YouTube</h2>
+<p>O Ouve Aí usa os serviços de API e o player oficial do YouTube. Ao abrir uma
+lista, as imagens das músicas vêm do YouTube, e, quando uma música começa, o
+player do YouTube é carregado. Nesses momentos o Google pode receber dados
+como endereço de IP, tipo de aparelho e vídeo assistido, e pode usar cookies,
+inclusive para anúncios. Isso segue as regras deles, não as nossas:</p>
+<ul>
+<li><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">Termos de Serviço do YouTube</a> (valem para quem usa o player)</li>
+<li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a></li>
+<li><a href="https://myadcenter.google.com/" target="_blank" rel="noopener">Escolher como o Google personaliza anúncios</a></li>
+</ul>
+
+<h2>Hospedagem</h2>
+<p>O site fica no GitHub Pages. Como qualquer hospedagem, o GitHub pode registrar
+o endereço de IP de quem visita, por segurança. Veja a
+<a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">declaração de privacidade do GitHub</a>.
+Nós não temos acesso a esses registros.</p>
+
+<h2>Dúvidas e pedidos</h2>
+<p>Como não guardamos dados seus, não há cadastro para consultar ou excluir: o
+botão acima apaga o que existe. Para falar com o projeto,
+<a href="https://github.com/edsonmenezesanalista/ouve-ai/issues" target="_blank" rel="noopener">abra um aviso na página do projeto</a>
+(os avisos são públicos; não escreva dados pessoais).</p>
+
+<p><small>Atualizada em 31 de dezembro de 2026. Se algo mudar, esta página muda junto.</small></p>
+<p><a href="creditos.html">Créditos e informações legais</a></p>
+<p><a href="./">← Voltar ao Ouve Aí</a></p>
+<script>
+function apagar(){
+ if(!confirm('Apagar sua lista e seus favoritos deste aparelho?'))return;
+ try{['ouveai-lista','ouveai-favoritos'].forEach(k=>localStorage.removeItem(k));alert('Pronto, tudo apagado.')}catch{alert('Seu navegador não deixou apagar. Limpe os dados do site nas configurações dele.')}}
+</script>
+</body></html>

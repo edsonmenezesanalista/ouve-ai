@@ -101,3 +101,8 @@ modificada ou removida. O robô do GitHub segue linkando sozinho.
   (2025).
 - Celular: tela das músicas compacta (atalhos em 3 colunas, player com título e
   símbolos numa linha). O clipe não pode ter menos de 200 px (regra do YouTube).
+- Vigia (`vigia.mjs`): roda no robô diário, antes da linkagem. Vídeo caído volta
+  para `pendente`; bloqueado no Brasil ou só para maiores vai para `revisar`.
+- `docs/privacidade.html` descreve o que o site guarda: se mudar o que é guardado
+  ou entrar contador de visitas, atualizar a página junto. Aplicativo:
+  `docs/app.webmanifest`. Mapa para o Google: `docs/sitemap.xml`.
