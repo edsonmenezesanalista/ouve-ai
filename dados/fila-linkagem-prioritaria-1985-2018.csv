@@ -248,7 +248,7 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 247,2010,8,Adrenalina,Luan Santana,RECONSTRUIDO,PgVSmr89Pvo,Luan Santana,linkado
 248,2009,8,Faz um Milagre em Mim,Regis Danese,RECONSTRUIDO,CUPqjgFXVDk,Flávio Fortunato - Oficial,linkado
 249,2008,8,Same Mistake,James Blunt,RECONSTRUIDO,b3c32wBYdU0,James Blunt,linkado
-250,2007,8,Irreplaceable,Beyoncé,MEDIDO,Nw8LyN21OO8,Beyoncé - Topic,linkado
+250,2007,8,Irreplaceable,Beyoncé,MEDIDO,Nw8LyN21OO8,Beyoncé - Topic,revisar
 251,2006,8,Hips Don't Lie,Shakira part. Wyclef Jean,RECONSTRUIDO,R5LNnbLeOXU,Wyclef Jean,linkado
 252,2005,8,Choram as Rosas,Bruno & Marrone,MEDIDO,QRBdpylZukg,Bruno & Marrone,linkado
 253,2004,8,Quer Casar Comigo?,Netinho de Paula,MEDIDO,izGGF65SSSg,Netinho de Paula,linkado
@@ -268,7 +268,7 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 267,1990,8,Lambada,Kaoma,RECONSTRUIDO,WMT5XzXFhUs,Kaoma - Topic,linkado
 268,1989,8,When I See You Smile,Bad English,RECONSTRUIDO,E7xQw54pVB4,bad english,linkado
 269,1988,8,Mordida de Amor,Yahoo,RECONSTRUIDO,_0tHVaXuSkU,Yahoo - Topic,linkado
-270,1987,8,Always,Atlantic Starr,RECONSTRUIDO,dM-CiPKZF4g,Atlantic Starr,linkado
+270,1987,8,Always,Atlantic Starr,RECONSTRUIDO,dM-CiPKZF4g,Atlantic Starr,revisar
 271,1986,8,Sina,Djavan,RECONSTRUIDO,vJTQFHtRTnw,Djavan - Topic,linkado
 272,1985,8,Exagerado,Cazuza,RECONSTRUIDO,szts-5Zs5_8,Cazuza,linkado
 273,2018,9,Amor de Verdade,MC Kekel & MC Rita,MEDIDO,8_oE-iQeFeE,Canal KondZilla,linkado
@@ -293,7 +293,7 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 292,1999,9,O Vento,Jota Quest,MEDIDO,OYte_qUUVdg,Jota Quest,linkado
 293,1998,9,Mineirinho,Só Pra Contrariar,RECONSTRUIDO,6ouKo5ycChs,Só Pra Contrariar - Topic,linkado
 294,1997,9,Vem Nhanha,Boquinha da Garrafa,RECONSTRUIDO,2ZuTE40FsDE,Boquinha Da Garrafa - Topic,linkado
-295,1996,9,À Primeira Vista,Daniela Mercury,RECONSTRUIDO,0dWI89ry9Xs,Daniela Mercury - Topic,linkado
+295,1996,9,À Primeira Vista,Daniela Mercury,RECONSTRUIDO,0dWI89ry9Xs,Daniela Mercury - Topic,revisar
 296,1995,9,Na Boquinha da Garrafa,Companhia do Pagode,RECONSTRUIDO,0NcPcuJBL44,Companhia do Pagode - Topic,linkado
 297,1994,9,I Swear,All-4-One,RECONSTRUIDO,25rL-ooWICU,All-4-One (Official Channel),linkado
 298,1993,9,Palavras (Words),Chitãozinho & Xororó e Bee Gees,RECONSTRUIDO,rAM3oJka_IY,Chitãozinho & Xororó,linkado
@@ -330,7 +330,7 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 329,1996,10,Eu Juro (I Swear),Leandro & Leonardo,RECONSTRUIDO,x9CxF0hfPXY,Leandro & Leonardo - Topic,linkado
 330,1995,10,Fantasy,Mariah Carey,RECONSTRUIDO,qq09UkPRdFY,MariahCareyVEVO,linkado
 331,1994,10,Without You,Mariah Carey,RECONSTRUIDO,v8H-MXjRB2Y,Mariah Carey - Topic,linkado
-332,1993,10,O Mais Belo dos Belos (A Verdade do Ilê),Daniela Mercury,RECONSTRUIDO,H2C5gzqkhE8,Daniela Mercury - Topic,linkado
+332,1993,10,O Mais Belo dos Belos (A Verdade do Ilê),Daniela Mercury,RECONSTRUIDO,H2C5gzqkhE8,Daniela Mercury - Topic,revisar
 333,1992,10,Olha Amor,Gian & Giovani,RECONSTRUIDO,HcY06EgggMM,Gian e Giovani Oficial,linkado
 334,1991,10,I've Been Thinking About You,Londonbeat,RECONSTRUIDO,eBTBnylycD0,LONDONBEAT,linkado
 335,1990,10,Vogue,Madonna,RECONSTRUIDO,QJ1LOC_4n0g,Madonna - Topic,linkado
@@ -345,106 +345,106 @@ ordem_fila,ano,posicao,titulo,artista,nivel_confianca,youtube_id,canal,status_li
 344,2015,11,Uptown Funk,Mark Ronson feat. Bruno Mars,MEDIDO,OPf0YbXqDm0,MarkRonsonVEVO,linkado
 345,2014,11,Dark Horse,Katy Perry feat. Juicy J,MEDIDO,gxTRx4uurxs,Katy Perry - Topic,linkado
 346,2013,11,Girl on Fire,Alicia Keys feat. Nicki Minaj,MEDIDO,mVuSfxqpZa4,Alicia Keys - Topic,linkado
-347,2012,11,Gatinha Assanhada,Gusttavo Lima,RECONSTRUIDO,,,pendente
-348,2011,11,Danza Kuduro,Don Omar & Lucenzo,RECONSTRUIDO,,,pendente
-349,2010,11,Madri,Fernando & Sorocaba,RECONSTRUIDO,,,pendente
-350,2009,11,Agenda,Belo & Ornella Di Santis,RECONSTRUIDO,,,pendente
-351,2008,11,Clumsy,Fergie,RECONSTRUIDO,,,pendente
-352,2007,11,Boa Sorte / Good Luck,Vanessa da Mata part. Ben Harper,MEDIDO,,,pendente
-353,2006,11,Quando a Chuva Passar,Ivete Sangalo,RECONSTRUIDO,,,pendente
-354,2005,11,Cadê Meu Amor?,Zeca Pagodinho,MEDIDO,,,pendente
-355,2004,11,Sorte Grande (Poeira),Ivete Sangalo,RECONSTRUIDO,,,pendente
-356,2003,11,Passe em Casa,Tribalistas,RECONSTRUIDO,,,pendente
-357,2002,11,Já Sei Namorar,Tribalistas,RECONSTRUIDO,,,pendente
-358,2001,11,O Amor Faz,Sandy & Junior,RECONSTRUIDO,,,pendente
-359,2000,11,Amor I Love You,Marisa Monte,RECONSTRUIDO,,,pendente
-360,1999,11,Pare,Zezé Di Camargo & Luciano,MEDIDO,,,pendente
-361,1998,11,Too Much,Spice Girls,RECONSTRUIDO,,,pendente
-362,1997,11,Don't Speak,No Doubt,RECONSTRUIDO,,,pendente
-363,1996,11,Killing Me Softly,Fugees,RECONSTRUIDO,,,pendente
-364,1995,11,Xô Satanás,Asa de Águia,RECONSTRUIDO,,,pendente
-365,1994,11,Onde Você Mora,Cidade Negra,RECONSTRUIDO,,,pendente
-366,1993,11,Faz Mais uma Vez Comigo,Zezé Di Camargo & Luciano,RECONSTRUIDO,,,pendente
-367,1992,11,Caruso,Lucio Dalla,RECONSTRUIDO,,,pendente
-368,1991,11,Get Here,Oleta Adams,RECONSTRUIDO,,,pendente
-369,1990,11,How Am I Supposed to Live Without You,Michael Bolton,RECONSTRUIDO,,,pendente
-370,1989,11,Tudo Que Se Quer,Emílio Santiago & Verônica Sabino,RECONSTRUIDO,,,pendente
-371,1988,11,Marvin,Titãs,RECONSTRUIDO,,,pendente
-372,1987,11,Kátia Flávia,Fausto Fawcett e os Robôs Efêmeros,RECONSTRUIDO,,,pendente
-373,1986,11,On My Own,Patti LaBelle & Michael McDonald,RECONSTRUIDO,,,pendente
-374,1985,11,Será,Legião Urbana,RECONSTRUIDO,,,pendente
-375,2018,12,Fuleragem,MC WM,MEDIDO,,,pendente
-376,2017,12,Você Partiu Meu Coração,Nego do Borel feat. Anitta & Wesley Safadão,MEDIDO,,,pendente
-377,2016,12,Romântico Anônimo,Marcos & Belutti feat. Fernando Zor,MEDIDO,,,pendente
-378,2015,12,See You Again,Wiz Khalifa feat. Charlie Puth,MEDIDO,,,pendente
-379,2014,12,All of Me,John Legend,RECONSTRUIDO,,,pendente
-380,2013,12,When I Was Your Man,Bruno Mars,MEDIDO,,,pendente
-381,2012,12,Você de Mim Não Sai,Luan Santana,RECONSTRUIDO,,,pendente
-382,2011,12,Rolling in the Deep,Adele,RECONSTRUIDO,,,pendente
-383,2010,12,Baby,Justin Bieber feat. Ludacris,RECONSTRUIDO,,,pendente
-384,2009,12,Deus e Eu no Sertão,Victor & Leo,RECONSTRUIDO,,,pendente
-385,2008,12,Low,Flo Rida part. T-Pain,RECONSTRUIDO,,,pendente
-386,2007,12,Livre pra Voar,Exaltasamba,MEDIDO,,,pendente
-387,2006,12,Desenho de Deus,Armandinho,RECONSTRUIDO,,,pendente
-388,2005,12,Um Minuto para o Fim do Mundo,CPM 22,MEDIDO,,,pendente
-389,2004,12,Equalize,Pitty,RECONSTRUIDO,,,pendente
-390,2003,12,Cara Valente,Maria Rita,RECONSTRUIDO,,,pendente
-391,2002,12,Ragatanga (Asereje),Rouge,RECONSTRUIDO,,,pendente
-392,2001,12,Cerol na Mão,Bonde do Tigrão,RECONSTRUIDO,,,pendente
-393,2000,12,Smooth,Santana part. Rob Thomas,RECONSTRUIDO,,,pendente
-394,1999,12,Interfone,Só Pra Contrariar,MEDIDO,,,pendente
-395,1998,12,Quando é Amor,Só Pra Contrariar,RECONSTRUIDO,,,pendente
-396,1997,12,Hard to Say I'm Sorry,Az Yet feat. Peter Cetera,RECONSTRUIDO,,,pendente
-397,1996,12,Jesus to a Child,George Michael,RECONSTRUIDO,,,pendente
-398,1995,12,O que é que a Gente Não Faz por Amor,Gian & Giovani,RECONSTRUIDO,,,pendente
-399,1994,12,Música de Rua,Daniela Mercury,RECONSTRUIDO,,,pendente
-400,1993,12,Ordinary World,Duran Duran,RECONSTRUIDO,,,pendente
-401,1992,12,Brincar de Ser Feliz,Chitãozinho & Xororó,RECONSTRUIDO,,,pendente
-402,1991,12,W/Brasil (Chama o Síndico),Jorge Benjor,RECONSTRUIDO,,,pendente
-403,1990,12,It Must Have Been Love,Roxette,RECONSTRUIDO,,,pendente
-404,1989,12,The Living Years,Mike + The Mechanics,RECONSTRUIDO,,,pendente
-405,1988,12,Where Do Broken Hearts Go,Whitney Houston,RECONSTRUIDO,,,pendente
-406,1987,12,Esquece e Vem,Nico Rezende,RECONSTRUIDO,,,pendente
-407,1986,12,AA UU,Titãs,RECONSTRUIDO,,,pendente
-408,1985,12,I Want to Know What Love Is,Foreigner,RECONSTRUIDO,,,pendente
-409,2018,13,Amor da Sua Cama,Felipe Araújo,MEDIDO,,,pendente
-410,2017,13,Raspão,Henrique & Diego feat. Simone & Simaria,MEDIDO,,,pendente
-411,2016,13,Medo Bobo,Maiara & Maraisa,MEDIDO,,,pendente
-412,2015,13,Sugar,Maroon 5,MEDIDO,,,pendente
-413,2014,13,Stay with Me,Sam Smith,RECONSTRUIDO,,,pendente
-414,2013,13,Get Lucky,Daft Punk feat. Pharrell Williams,MEDIDO,,,pendente
-415,2012,13,Fiorino,Gabriel Gava,RECONSTRUIDO,,,pendente
-416,2011,13,Moves Like Jagger,Maroon 5 feat. Christina Aguilera,RECONSTRUIDO,,,pendente
-417,2010,13,Waka Waka (This Time for Africa),Shakira,RECONSTRUIDO,,,pendente
-418,2009,13,Circus,Britney Spears,RECONSTRUIDO,,,pendente
-419,2008,13,Bubbly,Colbie Caillat,RECONSTRUIDO,,,pendente
-420,2007,13,Depois do Amor,Perlla part. Belo,MEDIDO,,,pendente
-421,2006,13,So Sick,Ne-Yo,RECONSTRUIDO,,,pendente
-422,2005,13,Eu Quero Sempre Mais,Ira! part. Pitty,MEDIDO,,,pendente
-423,2004,13,Hey Ya!,Outkast,RECONSTRUIDO,,,pendente
-424,2003,13,Máscara,Pitty,RECONSTRUIDO,,,pendente
-425,2002,13,Asereje,Las Ketchup,RECONSTRUIDO,,,pendente
-426,2001,13,Xote dos Milagres,Falamansa,RECONSTRUIDO,,,pendente
-427,2000,13,Papo de Jacaré,P.O. Box,RECONSTRUIDO,,,pendente
-428,1999,13,Xereta,Claudinho & Buchecha,MEDIDO,,,pendente
-429,1998,13,É Preciso Saber Viver,Titãs,RECONSTRUIDO,,,pendente
-430,1997,13,Conquista,Claudinho & Buchecha,RECONSTRUIDO,,,pendente
-431,1996,13,One of Us,Joan Osborne,RECONSTRUIDO,,,pendente
-432,1995,13,Foi a Primeira Vez,Zezé Di Camargo & Luciano,RECONSTRUIDO,,,pendente
-433,1994,13,Solidão que Nada,Kid Abelha,RECONSTRUIDO,,,pendente
-434,1993,13,Olhos Vermelhos,Negritude Júnior,RECONSTRUIDO,,,pendente
-435,1992,13,Temporal do Amor,Leandro & Leonardo,RECONSTRUIDO,,,pendente
-436,1991,13,Sadeness (Part I),Enigma,RECONSTRUIDO,,,pendente
-437,1990,13,Hold On,Wilson Phillips,RECONSTRUIDO,,,pendente
-438,1989,13,"Baby, I Love Your Way",Will to Power,RECONSTRUIDO,,,pendente
-439,1988,13,Kissing a Fool,George Michael,RECONSTRUIDO,,,pendente
-440,1987,13,Flores em Você,Ira!,RECONSTRUIDO,,,pendente
-441,1986,13,Só pro Meu Prazer,Heróis da Resistência,RECONSTRUIDO,,,pendente
-442,1985,13,Nós Vamos Invadir Sua Praia,Ultraje a Rigor,RECONSTRUIDO,,,pendente
-443,2018,14,Tô com Moral no Céu,Matheus & Kauan,MEDIDO,,,pendente
-444,2017,14,Olha a Explosão,MC Kevinho,MEDIDO,,,pendente
-445,2016,14,50 Reais,Naiara Azevedo feat. Maiara & Maraisa,MEDIDO,,,pendente
-446,2015,14,Love Me Like You Do,Ellie Goulding,MEDIDO,,,pendente
+347,2012,11,Gatinha Assanhada,Gusttavo Lima,RECONSTRUIDO,N1EwYpfUFQU,Gusttavo Lima Oficial,linkado
+348,2011,11,Danza Kuduro,Don Omar & Lucenzo,RECONSTRUIDO,ZESyq7kvjeE,Musica Milagrosa,revisar
+349,2010,11,Madri,Fernando & Sorocaba,RECONSTRUIDO,VNTyvhRdZns,Fernando e Sorocaba,linkado
+350,2009,11,Agenda,Belo & Ornella Di Santis,RECONSTRUIDO,r0apAJdC79s,Belo Nostalgia,linkado
+351,2008,11,Clumsy,Fergie,RECONSTRUIDO,R2FVFWVGFTs,Fergiefannumba1,linkado
+352,2007,11,Boa Sorte / Good Luck,Vanessa da Mata part. Ben Harper,MEDIDO,fZHRu1Cacqo,Vanessa da Mata - Topic,linkado
+353,2006,11,Quando a Chuva Passar,Ivete Sangalo,RECONSTRUIDO,OZI1hC5A_2M,Ivete Sangalo - Topic,linkado
+354,2005,11,Cadê Meu Amor?,Zeca Pagodinho,MEDIDO,eo1LDlQSbvI,Zeca Pagodinho,linkado
+355,2004,11,Sorte Grande (Poeira),Ivete Sangalo,RECONSTRUIDO,FlXBVqj4MJw,Ivete Sangalo - Topic,linkado
+356,2003,11,Passe em Casa,Tribalistas,RECONSTRUIDO,pF1sNcFmXcc,Arnaldo Antunes,revisar
+357,2002,11,Já Sei Namorar,Tribalistas,RECONSTRUIDO,wCGVle2e-Zg,Artrix86,revisar
+358,2001,11,O Amor Faz,Sandy & Junior,RECONSTRUIDO,USNbOfWPZH8,Sandy - Topic,linkado
+359,2000,11,Amor I Love You,Marisa Monte,RECONSTRUIDO,2CPHbEIC6EM,MARISAMONTE,linkado
+360,1999,11,Pare,Zezé Di Camargo & Luciano,MEDIDO,PAdEZZPlwV4,Zezé Di Camargo & Luciano - Topic,linkado
+361,1998,11,Too Much,Spice Girls,RECONSTRUIDO,j5AVgbe95EY,Spice Girls - Topic,linkado
+362,1997,11,Don't Speak,No Doubt,RECONSTRUIDO,CkhmpC5SVmU,7clouds Indie,revisar
+363,1996,11,Killing Me Softly,Fugees,RECONSTRUIDO,IXl0nMLIUsU,Fugees - Topic,linkado
+364,1995,11,Xô Satanás,Asa de Águia,RECONSTRUIDO,wzW6_RrLw7Q,Asa De Águia - Topic,linkado
+365,1994,11,Onde Você Mora,Cidade Negra,RECONSTRUIDO,2tvZZPb1_FE,Cidade Negra Oficial,linkado
+366,1993,11,Faz Mais uma Vez Comigo,Zezé Di Camargo & Luciano,RECONSTRUIDO,WcebJIqZoM0,Zezé Di Camargo,linkado
+367,1992,11,Caruso,Lucio Dalla,RECONSTRUIDO,1qa_TMy3m7c,7clouds Italy,revisar
+368,1991,11,Get Here,Oleta Adams,RECONSTRUIDO,JzS-INaPNJw,Oleta Adams - Topic,linkado
+369,1990,11,How Am I Supposed to Live Without You,Michael Bolton,RECONSTRUIDO,YZRWEbCOdpE,7clouds Rock,revisar
+370,1989,11,Tudo Que Se Quer,Emílio Santiago & Verônica Sabino,RECONSTRUIDO,9wxYQfOSL3I,Verônica Sabino,linkado
+371,1988,11,Marvin,Titãs,RECONSTRUIDO,iQT9_6zLOTw,Musicalidade,revisar
+372,1987,11,Kátia Flávia,Fausto Fawcett e os Robôs Efêmeros,RECONSTRUIDO,Pak9hMmweyc,Fausto Fawcett e Os Robôs Efêmeros - Topic,linkado
+373,1986,11,On My Own,Patti LaBelle & Michael McDonald,RECONSTRUIDO,hf6mxXVpmDo,Patti LaBelle - Topic,linkado
+374,1985,11,Será,Legião Urbana,RECONSTRUIDO,2CnxonDrhdE,Legiao Urbana - Topic,linkado
+375,2018,12,Fuleragem,MC WM,MEDIDO,FZmiiYF4Mu8,Raul Gil Oficial,linkado
+376,2017,12,Você Partiu Meu Coração,Nego do Borel feat. Anitta & Wesley Safadão,MEDIDO,Mlpo9WWkJTM,Nego Do Borel - Topic,linkado
+377,2016,12,Romântico Anônimo,Marcos & Belutti feat. Fernando Zor,MEDIDO,Ack_3EAZLlE,Marcos e Belutti,linkado
+378,2015,12,See You Again,Wiz Khalifa feat. Charlie Puth,MEDIDO,RgKAFK5djSk,Wiz Khalifa Music,linkado
+379,2014,12,All of Me,John Legend,RECONSTRUIDO,sQtnhwU2R9Y,John Legend - Topic,linkado
+380,2013,12,When I Was Your Man,Bruno Mars,MEDIDO,ekzHIouo8Q4,Bruno Mars,linkado
+381,2012,12,Você de Mim Não Sai,Luan Santana,RECONSTRUIDO,adfw1YthAOQ,Luan Santana - Topic,linkado
+382,2011,12,Rolling in the Deep,Adele,RECONSTRUIDO,bDtjO-R0QSo,Adele - Topic,linkado
+383,2010,12,Baby,Justin Bieber feat. Ludacris,RECONSTRUIDO,GqWYJT-iMTw,Justin Bieber - Topic,linkado
+384,2009,12,Deus e Eu no Sertão,Victor & Leo,RECONSTRUIDO,vDk40TVKpSQ,Victor & Leo - Topic,linkado
+385,2008,12,Low,Flo Rida part. T-Pain,RECONSTRUIDO,U2waT9TxPU0,Flo Rida Videos,linkado
+386,2007,12,Livre pra Voar,Exaltasamba,MEDIDO,IDFcBZjY87M,Exaltasamba - Topic,linkado
+387,2006,12,Desenho de Deus,Armandinho,RECONSTRUIDO,GDac6Lxy5uY,Armandinho e Banda,linkado
+388,2005,12,Um Minuto para o Fim do Mundo,CPM 22,MEDIDO,2Z8Fyuj-gxo,CPM 22 - Topic,linkado
+389,2004,12,Equalize,Pitty,RECONSTRUIDO,x7WHL-o5tMo,Pitty,linkado
+390,2003,12,Cara Valente,Maria Rita,RECONSTRUIDO,QFG9T2F30yU,Maria Rita Oficial,linkado
+391,2002,12,Ragatanga (Asereje),Rouge,RECONSTRUIDO,A3nR9GHXJhM,Rouge - Topic,linkado
+392,2001,12,Cerol na Mão,Bonde do Tigrão,RECONSTRUIDO,10YzTRCDqaQ,Bonde do Tigrão,linkado
+393,2000,12,Smooth,Santana part. Rob Thomas,RECONSTRUIDO,guG1JbozB2E,Timeless Tracks,revisar
+394,1999,12,Interfone,Só Pra Contrariar,MEDIDO,5UjnTEuI9dA,Só Pra Contrariar - Topic,linkado
+395,1998,12,Quando é Amor,Só Pra Contrariar,RECONSTRUIDO,Pjyy0ZCv-H4,Só Pra Contrariar - Topic,linkado
+396,1997,12,Hard to Say I'm Sorry,Az Yet feat. Peter Cetera,RECONSTRUIDO,dAUCGzAwBso,Hip Hop/R&B Lyrics,revisar
+397,1996,12,Jesus to a Child,George Michael,RECONSTRUIDO,SXDofh8KecE,George Michael - Topic,linkado
+398,1995,12,O que é que a Gente Não Faz por Amor,Gian & Giovani,RECONSTRUIDO,CPjCV3BmEeo,Gian & Giovani - Topic,linkado
+399,1994,12,Música de Rua,Daniela Mercury,RECONSTRUIDO,M0pkdlmeXb0,Daniela Mercury - Topic,linkado
+400,1993,12,Ordinary World,Duran Duran,RECONSTRUIDO,FqIACCH20JU,DuranDuranVEVO,linkado
+401,1992,12,Brincar de Ser Feliz,Chitãozinho & Xororó,RECONSTRUIDO,sTuQovueuw4,Radar Records Oficial,linkado
+402,1991,12,W/Brasil (Chama o Síndico),Jorge Benjor,RECONSTRUIDO,bkM1u4GxHzw,Jorge Ben Jor,linkado
+403,1990,12,It Must Have Been Love,Roxette,RECONSTRUIDO,k2C5TjS2sh4,Roxette,linkado
+404,1989,12,The Living Years,Mike + The Mechanics,RECONSTRUIDO,9kschjyWurU,Mike + The Mechanics - Topic,linkado
+405,1988,12,Where Do Broken Hearts Go,Whitney Houston,RECONSTRUIDO,AykhQVR-rTY,Job Covers - Topic,revisar
+406,1987,12,Esquece e Vem,Nico Rezende,RECONSTRUIDO,pADV30EWv14,Nico Rezende,linkado
+407,1986,12,AA UU,Titãs,RECONSTRUIDO,L-tEKyKS01A,Titãs - Topic,linkado
+408,1985,12,I Want to Know What Love Is,Foreigner,RECONSTRUIDO,qVOd3umzelg,Foreigner - Topic,linkado
+409,2018,13,Amor da Sua Cama,Felipe Araújo,MEDIDO,v4eeD0Mns-c,Felipe Araújo,linkado
+410,2017,13,Raspão,Henrique & Diego feat. Simone & Simaria,MEDIDO,3G2Dwa0qXH8,Henrique & Diego - Topic,linkado
+411,2016,13,Medo Bobo,Maiara & Maraisa,MEDIDO,EQx0-ebx9ag,Maiara e Maraisa,linkado
+412,2015,13,Sugar,Maroon 5,MEDIDO,MozAXGgC1Mc,Maroon 5 - Topic,linkado
+413,2014,13,Stay with Me,Sam Smith,RECONSTRUIDO,bXDSR4GggUU,SAM SMITH,linkado
+414,2013,13,Get Lucky,Daft Punk feat. Pharrell Williams,MEDIDO,XPFJOMBmn0E,Daft Punk – Archives,linkado
+415,2012,13,Fiorino,Gabriel Gava,RECONSTRUIDO,CN5FEqnJdmc,Gabriel Gava,linkado
+416,2011,13,Moves Like Jagger,Maroon 5 feat. Christina Aguilera,RECONSTRUIDO,suRsxpoAc5w,Maroon 5,linkado
+417,2010,13,Waka Waka (This Time for Africa),Shakira,RECONSTRUIDO,czWcyZRAMtk,7clouds,revisar
+418,2009,13,Circus,Britney Spears,RECONSTRUIDO,RcsUoC6DO-Y,Britney Spears - Topic,linkado
+419,2008,13,Bubbly,Colbie Caillat,RECONSTRUIDO,N5uQj3kIO84,Colbie Caillat - Topic,linkado
+420,2007,13,Depois do Amor,Perlla part. Belo,MEDIDO,lzmqTb8-nBo,Perlla - Topic,linkado
+421,2006,13,So Sick,Ne-Yo,RECONSTRUIDO,c610JhPElxc,Ne-Yo - Topic,linkado
+422,2005,13,Eu Quero Sempre Mais,Ira! part. Pitty,MEDIDO,2Zt0yPmC0fM,Rosemiro Formentin,revisar
+423,2004,13,Hey Ya!,Outkast,RECONSTRUIDO,RqIRp4QE-1k,7clouds,revisar
+424,2003,13,Máscara,Pitty,RECONSTRUIDO,W4-G-itMgjI,Pitty,linkado
+425,2002,13,Asereje,Las Ketchup,RECONSTRUIDO,V0PisGe66mY,Altra Moda Music,revisar
+426,2001,13,Xote dos Milagres,Falamansa,RECONSTRUIDO,,,nao_encontrado
+427,2000,13,Papo de Jacaré,P.O. Box,RECONSTRUIDO,hLnr0Tq0Qa0,Carlinhos P. O. Box - Topic,linkado
+428,1999,13,Xereta,Claudinho & Buchecha,MEDIDO,qQd8pMTCyQA,Claudinho & Buchecha - Topic,linkado
+429,1998,13,É Preciso Saber Viver,Titãs,RECONSTRUIDO,tIUBzJ7p1e0,Titãs - Topic,linkado
+430,1997,13,Conquista,Claudinho & Buchecha,RECONSTRUIDO,okPjGrMLmRE,Buchecha,linkado
+431,1996,13,One of Us,Joan Osborne,RECONSTRUIDO,NJhBiJnG83M,Joan Osborne - Topic,linkado
+432,1995,13,Foi a Primeira Vez,Zezé Di Camargo & Luciano,RECONSTRUIDO,jr0lzoU_nfc,Zezé Di Camargo & Luciano - Topic,linkado
+433,1994,13,Solidão que Nada,Kid Abelha,RECONSTRUIDO,21v4gsLXoV8,Kid Abelha - Topic,linkado
+434,1993,13,Olhos Vermelhos,Negritude Júnior,RECONSTRUIDO,SvdvViK4osY,Negritude Junior - Topic,linkado
+435,1992,13,Temporal do Amor,Leandro & Leonardo,RECONSTRUIDO,3Rik4-6ikRg,Leandro & Leonardo - Topic,revisar
+436,1991,13,Sadeness (Part I),Enigma,RECONSTRUIDO,rCElGHuHDwY,Enigma - Topic,linkado
+437,1990,13,Hold On,Wilson Phillips,RECONSTRUIDO,1SNGwgGoBVg,Wilson Phillips - Topic,linkado
+438,1989,13,"Baby, I Love Your Way",Will to Power,RECONSTRUIDO,tbVDsYHAqNI,Tcold7,revisar
+439,1988,13,Kissing a Fool,George Michael,RECONSTRUIDO,2jD36M5XTEQ,George Michael - Topic,linkado
+440,1987,13,Flores em Você,Ira!,RECONSTRUIDO,scjUsBHvlJI,IRA - Topic,linkado
+441,1986,13,Só pro Meu Prazer,Heróis da Resistência,RECONSTRUIDO,BHJYLjyjSZI,Heróis da Resistência - Topic,linkado
+442,1985,13,Nós Vamos Invadir Sua Praia,Ultraje a Rigor,RECONSTRUIDO,bsqQvxeUAbE,Ultraje a Rigor - Topic,linkado
+443,2018,14,Tô com Moral no Céu,Matheus & Kauan,MEDIDO,5MWiNed9JAk,Séries & Letras,revisar
+444,2017,14,Olha a Explosão,MC Kevinho,MEDIDO,7ONTP92Nm4Q,MC Kevinho - Topic,linkado
+445,2016,14,50 Reais,Naiara Azevedo feat. Maiara & Maraisa,MEDIDO,yjLz5bPhCoI,Naiara Azevedo,linkado
+446,2015,14,Love Me Like You Do,Ellie Goulding,MEDIDO,6eW99oNNRvI,Ellie Goulding - Topic,linkado
 447,2014,14,Rather Be,Clean Bandit feat. Jess Glynne,MEDIDO,,,pendente
 448,2013,14,Blurred Lines,Robin Thicke feat. T.I. & Pharrell Williams,RECONSTRUIDO,,,pendente
 449,2012,14,Plaquê de 100,MC Guimê,RECONSTRUIDO,,,pendente
